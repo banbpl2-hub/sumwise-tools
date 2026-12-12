@@ -16,12 +16,12 @@ export default {
   h1: 'Paycheck Calculator',
   lede: 'Work out your take-home pay for 2027 from a salary or an hourly wage. The calculator uses the IRS withholding method employers use, the 2027 Social Security wage base, and state withholding rules for the states listed.',
   script: '/assets/js/ui/paycheck.js',
-  related: ['time-card-calculator', 'paycheck-calculator/virginia', 'paycheck-calculator/utah'],
+  related: ['time-card-calculator', 'paycheck-calculator/georgia', 'paycheck-calculator/virginia'],
   calculator: paycheckForm(null),
   content: `
 <h2>State paycheck calculators</h2>
 <p>Each state page uses that state's own withholding formula, explains its rules and has worked examples:</p>
-<div class="state-links"><a class="btn ghost small" href="/paycheck-calculator/virginia">Virginia</a><a class="btn ghost small" href="/paycheck-calculator/utah">Utah</a></div>
+<div class="state-links"><a class="btn ghost small" href="/paycheck-calculator/alabama">Alabama</a><a class="btn ghost small" href="/paycheck-calculator/georgia">Georgia</a><a class="btn ghost small" href="/paycheck-calculator/utah">Utah</a><a class="btn ghost small" href="/paycheck-calculator/virginia">Virginia</a></div>
 <p>We add a state only after checking every rate against that state's tax department. If you live in a state without a wage income tax, such as Texas or Florida, choose "Federal only" above.</p>
 
 <h2>How to use the paycheck calculator</h2>
@@ -56,7 +56,7 @@ export default {
 <tr><td>Social Security</td><td class="num">−$143.08</td></tr>
 <tr><td>Medicare</td><td class="num">−$33.46</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,940.69</th></tr></tbody></table></div>
-<p>That is about $50,458 a year, with 15.9% of gross pay going to taxes. In Virginia the same salary takes home $1,840.30 per paycheck. In Utah it is $1,838.00.</p>
+<p>That is about $50,458 a year, with 15.9% of gross pay going to taxes. Through our state calculators, the same salary takes home $1,854.32 per paycheck in Georgia, $1,844.06 in Alabama, $1,840.30 in Virginia and $1,838.00 in Utah.</p>
 
 <h2>Salary vs. hourly</h2>
 <p>For hourly workers, gross pay per paycheck is your rate times regular hours, plus overtime hours at 1.5× the rate. Someone earning $22 an hour for 80 hours every two weeks grosses $1,760 and, filing single with no state tax, takes home about $1,500.62. If you track hours on a time sheet, our <a href="/time-card-calculator">time card calculator</a> totals your week, including overtime, before you estimate taxes here.</p>

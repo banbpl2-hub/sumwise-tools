@@ -42,3 +42,19 @@ test('paycheck: 401(k) cuts income tax not FICA; health cuts both', () => {
 });
 test('paycheck rejects pre-tax above gross', () => assert.throws(() => paycheck({ gross: 100, retirement: 200 })));
 test('hourly gross with overtime', () => close(grossFromHourly({ rate: 20, hours: 80, overtimeHours: 4 }), 1720));
+test('Georgia: $60,000 single, no allowances', () => close(stateIncomeTax('georgia', 60000, { gaStatus: 'single' }), 2245.5));
+test('Georgia: $80,000 MFJ one earner, 2 dependents', () => close(stateIncomeTax('georgia', 80000, { gaStatus: 'mfj1', allowances: 2 }), 1996));
+test('Georgia never negative', () => assert.equal(stateIncomeTax('georgia', 10000, { gaStatus: 'single' }), 0));
+test('Alabama: $60,000 S, federal $4,952 deducted', () => close(stateIncomeTax('alabama', 60000, { alStatus: 'S', federal: 4952 }), 2512.4));
+test('Alabama: $30,000 M, 2 dependents, sliding standard deduction', () => close(stateIncomeTax('alabama', 30000, { alStatus: 'M', dependents: 2, federal: 0 }), 823.75));
+test('Alabama standard deduction floors and maximums', () => {
+  // S at $25,000 → $3,000 max; tax on 25,000−3,000−1,500 = 20,500 → 110 + 5% × 17,500 = 985
+  close(stateIncomeTax('alabama', 25000, { alStatus: 'S', federal: 0 }), 985);
+  // MS at $20,000 → floor $2,500; 20,000−2,500−1,500 = 16,000 → 110 + 5% × 13,000 = 760
+  close(stateIncomeTax('alabama', 20000, { alStatus: 'MS', federal: 0 }), 760);
+});
+test('paycheck: Alabama uses federal withholding and local occupational tax', () => {
+  const r = paycheck({ gross: 60000 / 26, periods: 26, state: 'alabama', stateOpts: { alStatus: 'S', localRate: 1 } });
+  close(r.annual.state, stateIncomeTax('alabama', 60000, { alStatus: 'S', federal: r.annual.federal }), 0.01);
+  close(r.per.local, 600 / 26, 0.01);
+});

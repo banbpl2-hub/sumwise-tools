@@ -104,7 +104,7 @@ Gross pay       = regular × wage + overtime × wage × 1.5 + double time × wag
 </ul>
 
 <h2>From gross pay to take-home pay</h2>
-<p>Once you know your hours and gross pay, the next question is usually what lands in the bank. Our <a href="/paycheck-calculator">paycheck calculator</a> takes the gross figure and subtracts 2027 federal income tax, Social Security, Medicare and state tax, with dedicated pages for <a href="/paycheck-calculator/virginia">Virginia</a> and <a href="/paycheck-calculator/utah">Utah</a>.</p>
+<p>Once you know your hours and gross pay, the next question is usually what lands in the bank. Our <a href="/paycheck-calculator">paycheck calculator</a> takes the gross figure and subtracts 2027 federal income tax, Social Security, Medicare and state tax, with dedicated state pages such as <a href="/paycheck-calculator/georgia">Georgia</a> and <a href="/paycheck-calculator/virginia">Virginia</a>.</p>
 
 <h2>Limitations</h2>
 <p>This calculator estimates <em>gross</em> pay only. It does not withhold federal or state income tax, Social Security, Medicare or benefits. It assumes one hourly rate. If an employee earns different rates or non-discretionary bonuses, the FLSA “regular rate” used for overtime may be higher than the base wage. It is a record-keeping and estimating aid, not legal or payroll advice.</p>`,

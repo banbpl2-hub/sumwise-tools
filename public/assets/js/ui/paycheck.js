@@ -17,10 +17,12 @@ function run() {
     gross, periods, status: $('#pc-status').value, step2: $('#pc-step2').checked,
     credits: opt('pc-credits'), otherIncome: opt('pc-other'), deductions: opt('pc-deduct'), extraWithholding: opt('pc-extra'),
     retirement: opt('pc-401k'), health: opt('pc-health'), postTax: opt('pc-post'),
-    state, stateOpts: state === 'virginia' ? { exemptions: opt('pc-va-ex'), ageBlind: opt('pc-va-ab') } : {},
+    state, stateOpts: state === 'virginia' ? { exemptions: opt('pc-va-ex'), ageBlind: opt('pc-va-ab') }
+      : state === 'georgia' ? { gaStatus: $('#pc-ga-status').value, allowances: opt('pc-ga-allow') }
+      : state === 'alabama' ? { alStatus: $('#pc-al-status').value, dependents: opt('pc-al-deps'), localRate: opt('pc-local') } : {},
   };
   const err = $('#pc-err');
-  if (Object.values(inputs).some((v) => typeof v === 'number' && Number.isNaN(v)) || Object.values(inputs.stateOpts).some(Number.isNaN)) {
+  if (Object.values(inputs).some((v) => typeof v === 'number' && Number.isNaN(v)) || Object.values(inputs.stateOpts).some((v) => typeof v === 'number' && Number.isNaN(v))) {
     err.textContent = 'Please check the highlighted fields.'; return;
   }
   let r;
@@ -36,14 +38,15 @@ function run() {
     ['Medicare (1.45%)', `− ${m2(p.medicare)}`],
   ];
   if (state) rows.push([`${STATES[state].name} income tax`, `− ${m2(p.state)}`]);
+  if (p.local) rows.push(['City occupational tax', `− ${m2(p.local)}`]);
   if (p.retirement) rows.push(['401(k) / 403(b)', `− ${m2(p.retirement)}`]);
   if (p.health) rows.push(['Pre-tax benefits', `− ${m2(p.health)}`]);
   if (p.postTax) rows.push(['After-tax deductions', `− ${m2(p.postTax)}`]);
   rows.push(['Take-home pay', `<strong>${m2(p.net)}</strong>`]);
   $('#pc-kv').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
-  const parts = [['net', p.net], ['federal', p.federal], ['fica', p.socialSecurity + p.medicare], ['state', p.state], ['deductions', p.retirement + p.health + p.postTax]];
+  const parts = [['net', p.net], ['federal', p.federal], ['fica', p.socialSecurity + p.medicare], ['state', p.state + p.local], ['deductions', p.retirement + p.health + p.postTax]];
   $('#pc-bar').innerHTML = p.gross > 0 ? parts.filter(([, v]) => v > 0).map(([k, v]) => `<span style="width:${(v / p.gross * 100).toFixed(2)}%;background:${COLORS[k]}" title="${k}"></span>`).join('') : '';
-  const labels = { net: 'Take-home', federal: 'Federal tax', fica: 'Social Security + Medicare', state: 'State tax', deductions: 'Deductions' };
+  const labels = { net: 'Take-home', federal: 'Federal tax', fica: 'Social Security + Medicare', state: 'State + local tax', deductions: 'Deductions' };
   $('#pc-legend').innerHTML = parts.filter(([, v]) => v > 0).map(([k]) => `<span><i style="background:${COLORS[k]};height:8px;width:8px;border-radius:2px"></i>${labels[k]}</span>`).join('');
   $('#pc-note').textContent = `Estimate for ${TAX_YEAR} using the IRS percentage method${state ? ` and ${STATES[state].name}'s withholding formula` : ''}. Social Security is averaged over the year; it stops once wages pass $192,300. Your employer's payroll may differ by a few dollars.`;
 }

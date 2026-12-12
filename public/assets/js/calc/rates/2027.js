@@ -68,4 +68,37 @@ export const STATES = {
     rate: 0.0445, phaseoutRate: 0.013,
     allowance: { single: 485, married: 970 }, threshold: { single: 9348, married: 18696 },
   },
+  // Georgia DOR Employer's Withholding Tax Guide (2026, revised June 2026), percentage method:
+  // (annual wages − standard deduction − $5,000 × dependents/additional allowances) × 4.99%.
+  // HB 463 allows a further 0.125-point cut and higher deductions from 1 Jan 2027 only if revenue
+  // triggers are met; DOR had not announced 2027 figures on 12 Dec 2026.
+  georgia: {
+    name: 'Georgia', abbr: 'GA', type: 'flat-deduction',
+    meta: {
+      source: "Georgia Department of Revenue, Employer's Withholding Tax Guide 2026 (revised June 2026)",
+      urls: ['https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-june-2026/download', 'https://www.legis.ga.gov/api/legislation/document/20252026/249080'],
+      verified: '2026-12-12', reviewBy: '2027-01-31',
+      note: 'Uses the 2026 rate and deductions. HB 463 may cut the rate and raise deductions for 2027 if revenue triggers are met.',
+    },
+    rate: 0.0499, allowance: 5000,
+    standardDeduction: { single: 15000, mfs: 15000, mfj1: 30000 },
+  },
+  // Alabama DOR Withholding Tax Tables and Instructions (revised January 2026), annualized formula.
+  alabama: {
+    name: 'Alabama', abbr: 'AL', type: 'alabama',
+    meta: {
+      source: 'Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers (revised January 2026)',
+      urls: ['https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf'],
+      verified: '2026-12-12', reviewBy: '2027-02-28',
+      note: 'ALDOR usually republishes the booklet each January; check the 2027 edition.',
+    },
+    // [max, maxAtOrBelow, step, cutPerStep, floor, floorFrom]
+    standardDeduction: {
+      '0': [3000, 25999, 500, 25, 2500, 35500], S: [3000, 25999, 500, 25, 2500, 35500],
+      MS: [4250, 12999, 250, 88, 2500, 17750], M: [8500, 25999, 500, 175, 5000, 35500], H: [5200, 25999, 500, 135, 2500, 35500],
+    },
+    personalExemption: { '0': 0, S: 1500, MS: 1500, M: 3000, H: 3000 },
+    dependent: [[50000, 1000], [100000, 500], [Infinity, 300]],
+    brackets: { single: [[0, 0, 0.02], [500, 10, 0.04], [3000, 110, 0.05]], married: [[0, 0, 0.02], [1000, 20, 0.04], [6000, 220, 0.05]] },
+  },
 };

@@ -35,6 +35,19 @@ export function stateIncomeTax(stateKey, wages, opts = {}) {
     const taxable = Math.max(0, wages - (s.standardDeduction + (opts.exemptions || 0) * s.personalExemption + (opts.ageBlind || 0) * s.ageBlindExemption));
     return fromSchedule(s.brackets, taxable);
   }
+  if (s.type === 'flat-deduction') { // Georgia
+    const std = s.standardDeduction[opts.gaStatus || 'single'];
+    return Math.max(0, wages - std - (opts.allowances || 0) * s.allowance) * s.rate;
+  }
+  if (s.type === 'alabama') {
+    const st = opts.alStatus || 'S';
+    const [max, upTo, step, cut, floor, floorFrom] = s.standardDeduction[st];
+    const gi = Math.round(wages);
+    const std = gi <= upTo ? max : gi >= floorFrom ? floor : Math.max(floor, max - cut * Math.ceil((gi - upTo) / step));
+    const perDep = s.dependent.find(([lim]) => gi <= lim)[1];
+    const taxable = Math.max(0, gi - (std + (opts.federal || 0) + s.personalExemption[st] + (opts.dependents || 0) * perDep));
+    return fromSchedule(s.brackets[st === 'M' ? 'married' : 'single'], taxable);
+  }
   if (s.type === 'utah') {
     const k = opts.status === 'mfj' ? 'married' : 'single';
     const allowance = Math.max(0, s.allowance[k] - Math.max(0, wages - s.threshold[k]) * s.phaseoutRate);
@@ -59,20 +72,23 @@ export function paycheck({
   const ficaWages = (gross - health) * periods;                 // only section 125 benefits reduce FICA wages
   const fedAnnual = federalIncomeTax({ wages: incomeWages, status, step2, credits, otherIncome, deductions });
   const { ss, medicare } = ficaTaxes(ficaWages);
-  const stateAnnual = state ? stateIncomeTax(state, incomeWages, { status, ...stateOpts }) : 0;
+  const fedWithheldAnnual = fedAnnual + extraWithholding * periods;
+  const stateAnnual = state ? stateIncomeTax(state, incomeWages, { status, federal: fedWithheldAnnual, ...stateOpts }) : 0;
+  const localAnnual = (stateOpts.localRate || 0) / 100 * annualGross; // e.g. Alabama city occupational tax on gross wages
   const per = {
     gross: round2(gross),
     federal: round2(fedAnnual / periods + extraWithholding),
     socialSecurity: round2(ss / periods),
     medicare: round2(medicare / periods),
     state: round2(stateAnnual / periods),
+    local: round2(localAnnual / periods),
     retirement: round2(retirement), health: round2(health), postTax: round2(postTax),
   };
-  per.totalTaxes = round2(per.federal + per.socialSecurity + per.medicare + per.state);
+  per.totalTaxes = round2(per.federal + per.socialSecurity + per.medicare + per.state + per.local);
   per.net = round2(per.gross - per.totalTaxes - per.retirement - per.health - per.postTax);
   return {
     taxYear: TAX_YEAR, periods, per,
-    annual: { gross: annualGross, federal: fedAnnual + extraWithholding * periods, socialSecurity: ss, medicare, state: stateAnnual,
+    annual: { gross: annualGross, federal: fedAnnual + extraWithholding * periods, socialSecurity: ss, medicare, state: stateAnnual, local: localAnnual,
       net: per.net * periods, incomeWages, ficaWages },
     effectiveRate: annualGross > 0 ? (per.totalTaxes * periods) / annualGross : 0,
   };

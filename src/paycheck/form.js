@@ -7,11 +7,23 @@ export function paycheckForm(state = null) {
     ? `<input type="hidden" id="pc-state" value="${state}">`
     : `<div class="field"><label for="pc-state">State</label><select id="pc-state">
         <option value="">Federal only (no state income tax)</option>
-        <option value="virginia">Virginia</option><option value="utah">Utah</option></select>
+        <option value="alabama">Alabama</option><option value="georgia">Georgia</option><option value="utah">Utah</option><option value="virginia">Virginia</option></select>
         <span class="hint">Choose "Federal only" for states without a wage income tax, such as Texas or Florida.</span></div>`;
   const vaFields = `<div class="row2" data-state-only="virginia"${state === 'virginia' ? '' : ' hidden'}>
       <div class="field"><label for="pc-va-ex">Virginia exemptions (Form VA-4)</label><input id="pc-va-ex" type="number" min="0" max="20" step="1" value="1"><span class="hint">You, spouse, dependents</span></div>
       <div class="field"><label for="pc-va-ab">Age 65+ / blind exemptions</label><input id="pc-va-ab" type="number" min="0" max="4" step="1" value="0"></div></div>`;
+  const show = (k) => (state === k ? '' : ' hidden');
+  const gaFields = `<div class="row2" data-state-only="georgia"${show('georgia')}>
+      <div class="field"><label for="pc-ga-status">Georgia filing status (Form G-4)</label><select id="pc-ga-status">
+        <option value="single">Single or head of household</option><option value="mfs">Married, both spouses working, or filing separately</option><option value="mfj1">Married filing jointly, one spouse working</option></select></div>
+      <div class="field"><label for="pc-ga-allow">Dependents + additional allowances (G-4)</label><input id="pc-ga-allow" type="number" min="0" max="30" step="1" value="0"><span class="hint">$5,000 each</span></div></div>`;
+  const alFields = `<div data-state-only="alabama"${show('alabama')}>
+    <div class="row2">
+      <div class="field"><label for="pc-al-status">Alabama exemption (Form A-4)</label><select id="pc-al-status">
+        <option value="S">S: single</option><option value="M">M: married</option><option value="MS">MS: married filing separately</option><option value="H">H: head of family</option><option value="0">0: no personal exemption</option></select></div>
+      <div class="field"><label for="pc-al-deps">Dependents (A-4)</label><input id="pc-al-deps" type="number" min="0" max="20" step="1" value="0"></div></div>
+    <div class="field"><label for="pc-local">City occupational tax</label><div class="affix post"><input id="pc-local" type="number" inputmode="decimal" min="0" max="5" step="0.05" value="0"><span class="suf">%</span></div>
+      <span class="hint">About two dozen Alabama cities tax wages, e.g. Birmingham 1%. Check your city's current rate.</span></div></div>`;
   return `
 <form class="panel" id="pc-form" novalidate aria-labelledby="pc-in">
   <h2 id="pc-in">Your pay</h2>
@@ -33,6 +45,8 @@ export function paycheckForm(state = null) {
       <option value="single">Single or married filing separately</option><option value="mfj">Married filing jointly</option><option value="hoh">Head of household</option></select></div>
   </div>
   ${vaFields}
+  ${gaFields}
+  ${alFields}
   <details class="data-table" style="margin:4px 0 12px"><summary>Deductions and W-4 details (optional)</summary>
     <div style="padding-top:10px">
       <div class="row2">${money('pc-401k', '401(k) / 403(b) per paycheck', '', 'Traditional (pre-tax) only')}${money('pc-health', 'Health, dental, FSA, HSA per paycheck', '', 'Pre-tax (section 125) benefits')}</div>

@@ -110,7 +110,7 @@ export const categories = [
 <tr><td>Estimate gross pay before deductions</td><td><a href="/time-card-calculator">Time card calculator</a> with hourly wage</td><td>Regular pay, overtime pay, total</td></tr>
 <tr><td>Keep a record for payroll</td><td>Print or CSV export</td><td>Printable time card, spreadsheet file</td></tr>
 <tr><td>See take-home pay after taxes</td><td><a href="/paycheck-calculator">Paycheck calculator</a></td><td>Net pay after federal, FICA and state tax</td></tr>
-<tr><td>Take-home pay in a specific state</td><td><a href="/paycheck-calculator/virginia">Virginia</a> and <a href="/paycheck-calculator/utah">Utah</a> paycheck calculators</td><td>State withholding with official formulas</td></tr>
+<tr><td>Take-home pay in a specific state</td><td>State paycheck calculators: <a href="/paycheck-calculator/alabama">Alabama</a>, <a href="/paycheck-calculator/georgia">Georgia</a>, <a href="/paycheck-calculator/utah">Utah</a>, <a href="/paycheck-calculator/virginia">Virginia</a></td><td>State withholding with official formulas</td></tr>
 </tbody></table></div>
 
 <h2>Record-keeping best practices for small employers</h2>
