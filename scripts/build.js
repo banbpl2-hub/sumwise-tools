@@ -1,0 +1,172 @@
+// Static site generator. Zero dependencies: `node scripts/build.js` → ./dist
+import { readdirSync, mkdirSync, writeFileSync, readFileSync, cpSync, rmSync, statSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { createHash } from 'node:crypto';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import config from '../site.config.js';
+import { page, esc, abs, adSlot, faqSchema, assetVersions } from '../src/layout.js';
+import { categories } from '../src/categories/index.js';
+import { pages } from '../src/pages/index.js';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dist = join(root, 'dist');
+const errors = [], warnings = [];
+
+// 1. Load tools
+const toolDir = join(root, 'src/tools');
+const tools = [];
+for (const f of readdirSync(toolDir).filter((f) => f.endsWith('.js')).sort()) {
+  tools.push((await import(pathToFileURL(join(toolDir, f)))).default);
+}
+const toolBySlug = Object.fromEntries(tools.map((t) => [t.slug, t]));
+const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
+
+// 2. Copy static assets + content hashes for cache busting
+rmSync(dist, { recursive: true, force: true });
+cpSync(join(root, 'public'), dist, { recursive: true });
+const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
+for (const file of walk(join(dist, 'assets'))) {
+  assetVersions[file.slice(dist.length).replace(/\\/g, '/')] = createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 10);
+}
+// ES module imports inside JS are relative (./format.js); bump them with the same hashes.
+for (const file of walk(join(dist, 'assets/js'))) {
+  const src = readFileSync(file, 'utf8').replace(/from '(\.{1,2}\/[^']+\.js)'/g, (m, rel) => {
+    const absPath = new URL(rel, 'file://' + file.slice(dist.length).replace(/\\/g, '/')).pathname;
+    return `from '${rel}?v=${assetVersions[absPath] || '1'}'`;
+  });
+  writeFileSync(file, src);
+}
+
+const out = (path, html) => {
+  const file = path === '/' ? join(dist, 'index.html') : join(dist, path.slice(1) + '.html');
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, html);
+};
+const text = (html) => html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
+const words = (html) => text(html).split(' ').filter((w) => /[a-z0-9]/i.test(w)).length;
+const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const faqHtml = (faqs) => !faqs?.length ? '' : `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>${
+  faqs.map((f) => `<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p></div></details>`).join('')}</section>`;
+const card = (t, kicker) => `<a class="card" href="/${t.slug}"><span class="card-k">${esc(kicker)}</span><h3>${esc(t.name)}</h3><p>${esc(t.blurb || t.description)}</p></a>`;
+const registry = [];
+
+// 3. Tool pages
+for (const t of tools) {
+  const cat = catBySlug[t.category];
+  if (!cat) { errors.push(`${t.slug}: unknown category ${t.category}`); continue; }
+  for (const r of t.related) if (!toolBySlug[r]) errors.push(`${t.slug}: related tool "${r}" does not exist`);
+  const path = `/${t.slug}`;
+  const crumbs = [{ name: 'Home', path: '/' }, { name: cat.name, path: `/${cat.slug}` }, { name: t.name, path }];
+  const related = t.related.filter((r) => toolBySlug[r]).map((r) => card(toolBySlug[r], catBySlug[toolBySlug[r].category].navLabel)).join('');
+  const sources = t.sources?.length ? `<h2>Sources</h2><ul class="sources">${t.sources.map((s) => `<li><a href="${s.url}" rel="noopener" target="_blank">${esc(s.name)}</a></li>`).join('')}</ul>` : '';
+  const body = `<div class="wrap">
+<header class="tool-head">
+  <h1>${esc(t.h1)}</h1>
+  <p class="lede">${esc(t.lede)}</p>
+  <p class="meta-line"><span>Last updated <time datetime="${t.updated}">${fmtDate(t.updated)}</time></span><span>${t.country === 'US' ? 'United States' : 'Works in ' + esc(t.country)}</span><span><a href="/editorial-policy">How we check our calculators</a></span></p>
+</header>
+<div class="calc${t.layout === 'wide' ? ' tc-wide' : ''}">${t.calculator}</div>
+${adSlot('below-tool')}
+<article class="content">
+${t.content}
+${faqHtml(t.faqs)}
+${sources}
+<div class="note-box small">Results are estimates for education and planning, not financial, tax or legal advice. See our <a href="/disclaimer">disclaimer</a>.</div>
+</article>
+<section aria-labelledby="rel-h"><h2 id="rel-h">Related calculators</h2><div class="cards">${related}</div>
+<p><a href="/${cat.slug}">Browse all ${esc(cat.navLabel)} calculators</a></p></section>
+</div>`;
+  const schema = [{
+    '@context': 'https://schema.org', '@type': 'WebApplication', name: t.name, url: abs(path), description: t.description,
+    applicationCategory: t.category === 'education-calculators' ? 'EducationalApplication' : 'FinanceApplication',
+    operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, datePublished: t.published, dateModified: t.updated,
+    publisher: { '@type': 'Organization', name: config.name, url: config.url },
+  }];
+  if (t.faqs?.length) schema.push(faqSchema(t.faqs));
+  out(path, page({ title: t.title, description: t.description, path, crumbs, body, schema, scripts: [t.script] }));
+  const wc = words(t.content) + words(faqHtml(t.faqs));
+  if (wc < 500) errors.push(`${t.slug}: only ${wc} words of content (min 500)`);
+  registry.push({ type: 'tool', name: t.name, url: path, category: cat.name, primaryKeyword: t.primaryKeyword, secondaryKeywords: t.secondaryKeywords.join('; '),
+    country: t.country, status: 'built – awaiting deploy', published: t.published, updated: t.updated, review: t.reviewCycle, words: wc, title: t.title, description: t.description });
+}
+
+// 4. Category pages
+for (const c of categories) {
+  const path = `/${c.slug}`;
+  const list = tools.filter((t) => t.category === c.slug);
+  const crumbs = [{ name: 'Home', path: '/' }, { name: c.name, path }];
+  const body = `<div class="wrap">
+<header class="tool-head"><h1>${esc(c.name)}</h1><p class="lede">${esc(c.intro)}</p></header>
+<section aria-label="Calculators in this category"><div class="cards">${list.map((t) => card(t, `${t.country === 'US' ? 'US' : 'US · UK · CA · AU'}`)).join('')}</div></section>
+<article class="content">${c.content}${faqHtml(c.faqs)}</article>
+</div>`;
+  const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.name, url: abs(path), description: c.description,
+    hasPart: list.map((t) => ({ '@type': 'WebApplication', name: t.name, url: abs('/' + t.slug) })) }];
+  if (c.faqs?.length) schema.push(faqSchema(c.faqs));
+  out(path, page({ title: c.title, description: c.description, path, crumbs, body, schema }));
+  const wc = words(c.content) + words(faqHtml(c.faqs)) + words(c.intro);
+  if (wc < 1000) errors.push(`category ${c.slug}: only ${wc} words (min 1000)`);
+  if (!list.length) warnings.push(`category ${c.slug} has no tools`);
+  registry.push({ type: 'category', name: c.name, url: path, category: c.name, primaryKeyword: c.slug.replace(/-/g, ' '), country: '', status: 'built – awaiting deploy', words: wc, title: c.title, description: c.description });
+}
+
+// 5. Static pages
+for (const p of pages) {
+  const path = `/${p.slug}`;
+  out(path, page({ title: p.title, description: p.description, path, crumbs: [{ name: 'Home', path: '/' }, { name: p.h1, path }],
+    body: `<div class="wrap narrow"><h1>${esc(p.h1)}</h1><article class="content">${p.body}</article></div>` }));
+  registry.push({ type: 'page', name: p.title, url: path, status: 'built – awaiting deploy', words: words(p.body), title: p.title, description: p.description });
+}
+
+// 6. Home
+{
+  const groups = categories.map((c) => {
+    const list = tools.filter((t) => t.category === c.slug);
+    return list.length ? `<h2 style="margin-top:1.6rem"><a href="/${c.slug}" style="color:inherit;text-decoration:none">${esc(c.name)}</a></h2><div class="cards">${list.map((t) => card(t, c.navLabel)).join('')}</div>` : '';
+  }).join('');
+  const body = `<section class="hero"><div class="wrap">
+<h1>Money calculators that show their work</h1>
+<p class="lede">Free, fast tools for retirement, payroll, taxes and test scores. Every result comes with the formula, the assumptions and the sources behind it, so you can trust the number or challenge it.</p>
+<div class="pill-row"><span class="pill">No sign-up</span><span class="pill">Formulas on every page</span><span class="pill">Runs in your browser</span><span class="pill">US · UK · Canada · Australia</span></div>
+</div></section>
+<div class="wrap">
+<section class="section" aria-label="Calculators">${groups}</section>
+<section class="section"><h2>Built to be checked, not just trusted</h2>
+<div class="principles">
+<div><h3>Transparent math</h3><p class="muted">Each calculator prints its formula and a worked example, so you can follow every step from input to result.</p></div>
+<div><h3>Real sources</h3><p class="muted">Rules come from the Department of Labor, College Board, the SEC and similar official sources, linked on every page.</p></div>
+<div><h3>Honest estimates</h3><p class="muted">Where official data does not exist, we say so. We never fill gaps with made-up rates or conversion tables.</p></div>
+</div></section>
+</div>`;
+  const schema = [
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: config.name, url: config.url + '/' },
+    { '@context': 'https://schema.org', '@type': 'Organization', name: config.name, url: config.url + '/', logo: abs('/favicon.svg'), email: config.contactEmail },
+  ];
+  out('/', page({ title: `${config.name}: Free Financial Calculators That Show Their Work`, description: 'Free financial calculators with formulas you can check: Coast FIRE, annuity, time card, property tax and SAT score calculators for the US, UK, Canada and Australia.', path: '/', body, schema }));
+  registry.unshift({ type: 'home', name: 'Homepage', url: '/', status: 'built – awaiting deploy' });
+}
+
+// 7. 404 (noindex, not in sitemap)
+writeFileSync(join(dist, '404.html'), page({ title: 'Page not found', description: 'The page you were looking for could not be found.', path: '/404', noindex: true,
+  body: `<div class="wrap narrow"><h1>We couldn’t find that page</h1><p>It may have moved, or the link may be wrong. Try one of these:</p><ul>${categories.map((c) => `<li><a href="/${c.slug}">${esc(c.name)}</a></li>`).join('')}</ul><p><a class="btn" href="/">Go to the homepage</a></p></div>` }));
+
+// 8. Sitemap, robots, ads.txt, favicon, registry
+const indexable = registry.filter((r) => r.url);
+const lastmod = (r) => r.updated || tools.map((t) => t.updated).sort().at(-1);
+writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
+  indexable.map((r) => `  <url><loc>${abs(r.url)}</loc><lastmod>${lastmod(r)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${config.url}/sitemap.xml\n`);
+if (config.adsenseClient) writeFileSync(join(dist, 'ads.txt'), `google.com, ${config.adsenseClient.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
+writeFileSync(join(dist, 'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0f5c4d"/><text x="32" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#fff">Σ</text></svg>`);
+writeFileSync(join(root, 'registry.json'), JSON.stringify(registry, null, 2));
+
+// 9. Uniqueness checks
+const dup = (key) => { const seen = {}; for (const r of indexable) if (r[key]) { if (seen[r[key]]) errors.push(`duplicate ${key}: "${r[key]}" (${seen[r[key]]} & ${r.url})`); seen[r[key]] = r.url; } };
+dup('title'); dup('description');
+for (const r of indexable) if (r.description && (r.description.length < 70 || r.description.length > 170)) warnings.push(`${r.url}: meta description ${r.description.length} chars`);
+
+console.log(`Built ${indexable.length} pages → dist/`);
+for (const r of registry.filter((r) => r.words)) console.log(`  ${r.url.padEnd(28)} ${String(r.words).padStart(5)} words`);
+warnings.forEach((w) => console.warn('WARN', w));
+if (errors.length) { errors.forEach((e) => console.error('ERROR', e)); process.exit(1); }

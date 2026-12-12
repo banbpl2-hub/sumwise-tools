@@ -1,0 +1,248 @@
+// Category hubs. Tool lists are filled in by the build from each tool's `category` field.
+export const categories = [
+  {
+    slug: 'retirement-calculators',
+    navLabel: 'Retirement & FIRE',
+    name: 'Retirement and FIRE Calculators',
+    title: 'Retirement and FIRE Calculators: Coast FIRE, Annuities and More',
+    description: 'Free retirement calculators for financial independence: Coast FIRE numbers, annuity payouts and safe withdrawal rate math, with formulas shown.',
+    intro: 'Plan when you can stop saving, how much income a lump sum can pay and what your retirement target really is. Every tool shows its formula, so you can check the math yourself.',
+    content: `
+<h2>What retirement planning really comes down to</h2>
+<p>Retirement planning sounds complicated, but nearly every question reduces to three numbers: how much you will spend each year, how much you need invested to support that spending, and how fast your money can grow between now and then. The calculators in this section turn those three ideas into concrete figures you can act on. They are built for people in the United States, the United Kingdom, Canada and Australia. The math is the same everywhere, and you can switch currencies where it matters.</p>
+<p>We focus on transparency. Each calculator lists its inputs, explains its assumptions and prints the formula it uses. Retirement projections run for decades, so a small change in one assumption, especially the return rate, can move the answer a lot. Seeing the formula helps you understand why.</p>
+
+<h2>The FIRE movement in one paragraph</h2>
+<p>FIRE stands for <strong>Financial Independence, Retire Early</strong>. The idea is to save and invest a large share of income until your investments can cover your living costs indefinitely. That target is called your <strong>FIRE number</strong>, and it is usually your annual spending divided by a safe withdrawal rate. At a 4% withdrawal rate, the FIRE number is 25 times annual spending. The 4% figure traces back to financial planner William Bengen’s 1994 research, which tested withdrawals against historical U.S. market returns over 30-year retirements. People planning longer retirements often use 3% to 3.5% to leave a wider safety margin.</p>
+<p>FIRE has several variations. <strong>Lean FIRE</strong> targets a frugal budget. <strong>Fat FIRE</strong> targets a generous one. <strong>Barista FIRE</strong> means leaving full-time work while part-time income covers part of your costs. <strong>Coast FIRE</strong> means you have already invested enough that, with no further contributions, growth alone should reach your FIRE number by a traditional retirement age. Coast FIRE is popular because it is reachable much earlier than full FIRE, and it frees you to take a lower-paying or lower-stress job.</p>
+
+<h2>Annuities: turning savings into income</h2>
+<p>An annuity is a series of equal payments over time. In everyday retirement language, “buying an annuity” means giving an insurance company a lump sum in exchange for guaranteed income, either for a fixed period or for life. Annuities appeal to retirees who worry about outliving their savings, because they move longevity and market risk to the insurer. The trade-offs are less flexibility, possible surrender charges for early withdrawals, fees, and in many cases no protection against inflation unless you pay for it.</p>
+<p>Under every annuity, from a pension to a lottery payout, sits the same time-value-of-money math. If you know the balance, the interest rate and the number of payments, you can work out the payment. Our annuity calculator does exactly that, for immediate and deferred annuities, and also runs it in reverse to show how regular deposits grow. It is a mathematical estimate. A real insurer’s quote also prices in life expectancy, costs and current interest rates. Use the calculator to understand an offer and to compare it with what your savings could pay on their own.</p>
+
+<h2>Key ideas that affect every result</h2>
+<h3>Real vs. nominal returns</h3>
+<p>A nominal return is what your account statement shows. A real return subtracts inflation. If investments earn 7% while prices rise 3%, your purchasing power grows only about 3.9% a year. Our Coast FIRE calculator works in real terms, so every result is in today’s money and easy to compare with your current budget.</p>
+<h3>Withdrawal rate</h3>
+<p>The withdrawal rate is the share of your portfolio you take out in the first year of retirement, usually adjusted for inflation afterwards. A lower rate needs a bigger portfolio but is more resilient. Moving from 4% to 3.5% raises the target by about 14%.</p>
+<h3>Sequence-of-returns risk</h3>
+<p>Two retirees with the same average return can have very different results if one hits a market crash early in retirement. Calculators that assume a constant return, including ours, cannot show this risk directly. Build in a margin of safety, and consider flexible spending rules.</p>
+<h3>Government pensions</h3>
+<p>Social Security in the U.S., the State Pension in the UK, CPP and OAS in Canada and the Age Pension in Australia can cover a meaningful share of retirement spending. Subtract your expected benefit from your spending before you calculate your FIRE number. Your portfolio then only has to fund the gap.</p>
+<h3>Taxes and account types</h3>
+<p>Money in tax-deferred accounts, such as a traditional 401(k), IRA, RRSP or UK pension, is usually taxed when withdrawn, while Roth, ISA and TFSA withdrawals generally are not. Access ages also differ by account and country. Your spending input should be the amount you need <em>before</em> tax if most of your savings sit in tax-deferred accounts.</p>
+
+<h2>Which calculator should you use?</h2>
+<div class="table-scroll"><table><thead><tr><th>Your question</th><th>Best tool</th><th>What you get</th></tr></thead><tbody>
+<tr><td>Have I saved enough to stop contributing?</td><td><a href="/coast-fire-calculator">Coast FIRE calculator</a></td><td>Coast FIRE number, the age you could stop saving, a projection chart</td></tr>
+<tr><td>What will my full retirement target be?</td><td><a href="/coast-fire-calculator">Coast FIRE calculator</a> (FIRE number line)</td><td>Spending ÷ withdrawal rate, in today’s money</td></tr>
+<tr><td>How much monthly income can a lump sum pay?</td><td><a href="/annuity-calculator">Annuity calculator</a>, income mode</td><td>Level payment, total paid, interest earned</td></tr>
+<tr><td>What if payouts start in 10 years?</td><td><a href="/annuity-calculator">Annuity calculator</a>, deferral setting</td><td>Balance at payout start and the higher payment</td></tr>
+<tr><td>What will regular deposits grow to?</td><td><a href="/annuity-calculator">Annuity calculator</a>, growth mode</td><td>Future value and present value of the deposits</td></tr>
+</tbody></table></div>
+
+<h2>A simple retirement planning routine</h2>
+<ol>
+<li><strong>Estimate spending.</strong> Start from your current budget, remove costs that will end (commuting, mortgage, saving for retirement itself) and add costs that may grow (travel, healthcare).</li>
+<li><strong>Subtract guaranteed income.</strong> Take off any pension or government benefit you expect.</li>
+<li><strong>Set your target.</strong> Divide the remaining spending by a withdrawal rate you are comfortable with.</li>
+<li><strong>Check your trajectory.</strong> Use the Coast FIRE calculator to see whether today’s portfolio can reach the target on its own, and when.</li>
+<li><strong>Decide on income products.</strong> If guaranteed income matters to you, compare annuity quotes with what the annuity calculator says your savings could pay at a given rate.</li>
+<li><strong>Revisit once a year.</strong> Update balances and assumptions. Small course corrections early are far cheaper than big ones late.</li>
+</ol>
+
+<h2>How we keep these calculators accurate</h2>
+<p>Retirement math uses standard, well-documented formulas such as compound growth, present value and annuity payments. We test each calculator against textbook examples before publishing, and we show the formulas on every page. Where a figure depends on research or regulation, we link to the original source. Read our <a href="/editorial-policy">editorial policy</a> to see how pages are reviewed and updated.</p>
+<p class="small muted">These tools are educational and do not provide personalised financial advice. For decisions about your retirement, consider a qualified, fee-only financial planner.</p>`,
+    faqs: [
+      { q: 'What is a good retirement calculator to start with?', a: 'Start with the Coast FIRE calculator. It shows your full retirement target (FIRE number), what you need invested today to coast to it, and the age at which you could stop saving.' },
+      { q: 'How much do I need to retire?', a: 'A common rule of thumb is 25 times your annual spending after subtracting pensions and government benefits, which matches a 4% withdrawal rate. A longer retirement or a lower risk tolerance points to 28–33 times.' },
+      { q: 'Are annuities a good idea?', a: 'They can be for people who value guaranteed lifetime income, but they reduce flexibility and can carry fees and surrender charges. Compare quotes and read the contract. Our calculator helps you understand the math, not choose a product.' },
+      { q: 'Do these calculators work outside the US?', a: 'Yes. The formulas are universal, and the Coast FIRE calculator supports USD, GBP, CAD, AUD and EUR. Adjust for your country’s pension ages and tax rules.' },
+    ],
+  },
+  {
+    slug: 'payroll-calculators',
+    navLabel: 'Payroll & Time',
+    name: 'Payroll and Time Card Calculators',
+    title: 'Payroll and Time Card Calculators for Hours, Overtime and Pay',
+    description: 'Free payroll calculators for US employers and workers: weekly time cards, overtime under the FLSA, decimal hours and gross pay. Print or export, with no sign-up.',
+    intro: 'Accurate hours are the foundation of accurate pay. These tools help small businesses and hourly workers total time cards, apply overtime rules and estimate gross pay, without spreadsheets or sign-ups.',
+    content: `
+<h2>Why time tracking matters</h2>
+<p>For hourly employees, every paycheck starts with a count of hours worked. Mistakes are common. People forget to subtract an unpaid lunch, mishandle a shift that crosses midnight or convert minutes to decimals incorrectly. Each error can mean underpaying a worker, which carries legal risk, or overpaying, which hurts a small business’s margins. Clear, consistent time records also protect both sides if a pay dispute ever arises.</p>
+<p>The calculators in this section are designed for <strong>United States</strong> rules, starting with the federal Fair Labor Standards Act (FLSA). They run entirely in your browser. Nothing you type is uploaded, and you can print or export the results for your records or your payroll provider.</p>
+
+<h2>The federal rules in plain English</h2>
+<h3>Who is covered</h3>
+<p>The FLSA sets the federal minimum wage, overtime pay, record-keeping and youth employment standards for most private and public employers. Employees are either <strong>non-exempt</strong>, meaning entitled to overtime, or <strong>exempt</strong>, typically salaried executive, administrative and professional staff who meet specific salary and duties tests. Most hourly workers are non-exempt.</p>
+<h3>Overtime</h3>
+<p>Covered non-exempt employees must receive at least one and one-half times their regular rate of pay for hours worked over 40 in a workweek. The workweek is any fixed, regularly recurring period of 168 hours (seven consecutive 24-hour periods). It does not have to match the calendar week, but it cannot be changed to avoid overtime. Federal law does not require premium pay for weekends, holidays or nights, unless those hours take the week past 40. Each workweek stands alone, so hours cannot be averaged across two weeks.</p>
+<h3>State rules can be stricter</h3>
+<p>Many states set a higher minimum wage, and some require <strong>daily overtime</strong>. California, for example, generally requires overtime after 8 hours in a day and double time after 12. When federal and state law differ, employers must follow whichever is more generous to the employee. Our time card calculator lets you add daily overtime and double-time thresholds for exactly this reason.</p>
+<h3>What counts as hours worked</h3>
+<p>Short rest breaks, generally 5 to 20 minutes, are normally counted as working time under federal rules. Bona fide meal periods, typically 30 minutes or more when the employee is completely relieved from duty, usually do not need to be paid. Time spent on duty, on the premises or at a prescribed workplace generally counts. When you enter breaks in a time card calculator, include only the unpaid meal time.</p>
+
+<h2>Turning hours into pay</h2>
+<p>Payroll systems need hours in <strong>decimal</strong> form. Divide the minutes by 60: 7 hours 45 minutes is 7.75 hours, not 7.45. Gross pay for an hourly worker is then regular hours × rate, plus overtime hours × rate × 1.5, plus any double time at 2×. Gross pay is before deductions. Net pay is what remains after federal and state income tax withholding, Social Security and Medicare (FICA), and benefits such as health insurance or 401(k) contributions.</p>
+<div class="table-scroll"><table><thead><tr><th>Minutes</th><th class="num">Decimal hours</th><th>Minutes</th><th class="num">Decimal hours</th></tr></thead><tbody>
+<tr><td>5</td><td class="num">0.08</td><td>35</td><td class="num">0.58</td></tr>
+<tr><td>10</td><td class="num">0.17</td><td>40</td><td class="num">0.67</td></tr>
+<tr><td>15</td><td class="num">0.25</td><td>45</td><td class="num">0.75</td></tr>
+<tr><td>20</td><td class="num">0.33</td><td>50</td><td class="num">0.83</td></tr>
+<tr><td>25</td><td class="num">0.42</td><td>55</td><td class="num">0.92</td></tr>
+<tr><td>30</td><td class="num">0.50</td><td>60</td><td class="num">1.00</td></tr></tbody></table></div>
+
+<h2>Pay frequencies at a glance</h2>
+<p>How often you run payroll changes how hours and overtime appear on each paycheck, but not the weekly overtime test itself:</p>
+<ul>
+<li><strong>Weekly:</strong> 52 paychecks a year. Overtime lines up neatly with each check.</li>
+<li><strong>Biweekly:</strong> 26 paychecks a year. Each check covers two separate workweeks, and overtime must be calculated for each week on its own.</li>
+<li><strong>Semi-monthly:</strong> 24 paychecks a year, often on the 15th and the last day of the month. Workweeks split across pay periods, so careful tracking is essential.</li>
+<li><strong>Monthly:</strong> 12 paychecks a year. Less common for hourly staff, and some states restrict it.</li>
+</ul>
+
+<h2>Our payroll tools</h2>
+<p>The <a href="/time-card-calculator">time card calculator</a> totals a full week of shifts, including split shifts, unpaid breaks and overnight work. It applies weekly and, optionally, daily overtime, and shows hours in both h:mm and decimal formats with an estimated gross pay. It is built for owners of small businesses such as restaurants, retail shops, salons, cleaning companies and trades, and for employees who want to check their own paychecks.</p>
+<div class="table-scroll"><table><thead><tr><th>Task</th><th>Tool</th><th>Output</th></tr></thead><tbody>
+<tr><td>Add up a week of clock-in and clock-out times</td><td><a href="/time-card-calculator">Time card calculator</a></td><td>Total hours, h:mm and decimal</td></tr>
+<tr><td>Check overtime for a 40+ hour week</td><td><a href="/time-card-calculator">Time card calculator</a></td><td>Regular, overtime and double-time split</td></tr>
+<tr><td>Estimate gross pay before deductions</td><td><a href="/time-card-calculator">Time card calculator</a> with hourly wage</td><td>Regular pay, overtime pay, total</td></tr>
+<tr><td>Keep a record for payroll</td><td>Print or CSV export</td><td>Printable time card, spreadsheet file</td></tr>
+</tbody></table></div>
+
+<h2>Record-keeping best practices for small employers</h2>
+<ol>
+<li><strong>Record actual times.</strong> Note the real clock-in and clock-out times each day, not just the planned schedule.</li>
+<li><strong>Define your workweek in writing</strong> and keep it the same.</li>
+<li><strong>Get sign-off.</strong> Have employees review and confirm their weekly hours. A printed time card works well for this.</li>
+<li><strong>Keep records</strong> for at least as long as federal and state law require. Exported CSV files make storage easy.</li>
+<li><strong>Review edge cases</strong> such as overnight shifts, split shifts, travel time and on-call time against Department of Labor guidance.</li>
+</ol>
+<p class="small muted">Our payroll tools estimate hours and gross pay. They are not legal advice and do not calculate tax withholding. For complex situations, check with the U.S. Department of Labor, your state labor agency or a payroll professional.</p>`,
+    faqs: [
+      { q: 'Is overtime calculated daily or weekly?', a: 'Under federal law it is weekly: hours over 40 in a workweek. Some states, such as California, also require daily overtime, which our time card calculator can apply.' },
+      { q: 'Do salaried employees get overtime?', a: 'Salaried employees who meet the FLSA exemption tests for salary level and duties are exempt. Salaried employees who do not meet those tests are non-exempt and must receive overtime.' },
+      { q: 'How do I convert hours and minutes to decimal?', a: 'Divide the minutes by 60 and add the result to the hours. 8 hours 20 minutes is 8 + 20/60 = 8.33 hours.' },
+      { q: 'Are lunch breaks paid?', a: 'Under federal rules, bona fide meal periods, usually 30 minutes or more with the employee completely relieved of duty, are generally unpaid. Short rest breaks are usually paid. State law may add requirements.' },
+    ],
+  },
+  {
+    slug: 'education-calculators',
+    navLabel: 'Education',
+    name: 'Education and Test Score Calculators',
+    title: 'Education and Test Score Calculators: SAT Scores and More',
+    description: 'Free education calculators: total and understand SAT section scores, check College Board benchmarks and estimate practice-test results honestly.',
+    intro: 'Make sense of standardized test scores and plan your next step. These calculators explain exactly what is official and what is an estimate, because test scoring is often misunderstood.',
+    content: `
+<h2>Understanding test scores before you rely on them</h2>
+<p>Standardized tests such as the SAT play a role in college admissions, scholarships and course placement in the United States. Students and parents often want to know where a practice score is heading, what a score means, or how two section scores combine. The calculators in this section answer those questions and say clearly which parts are exact and which are estimates.</p>
+<p>That distinction matters more than ever. Since the SAT went digital, the old method of converting a raw score to a scaled score with a printed table no longer applies. Many websites still offer a “conversion chart” for the digital SAT, but College Board has not published one, because the test is adaptive and scored with Item Response Theory. We would rather tell you that plainly than give you a falsely precise number.</p>
+
+<h2>How the digital SAT is built</h2>
+<p>The SAT has two sections, <strong>Reading and Writing</strong> and <strong>Math</strong>, each scored from 200 to 800. The total score runs from 400 to 1600. The test takes about 2 hours and 14 minutes and is taken in College Board’s Bluebook app. Each section has two modules, and each module contains scored questions plus two unscored pretest questions. Reading and Writing has 54 questions in all and Math has 44.</p>
+<p>The test is <strong>multistage adaptive</strong>. Your performance in the first module of a section decides whether the second module is easier or harder. A range of scores is possible on either path. Your final section score is calculated with Item Response Theory, which considers the difficulty of each question you answered correctly or incorrectly. Two students with the same number of correct answers can therefore receive different scores.</p>
+
+<h2>Exact results vs. estimates</h2>
+<div class="table-scroll"><table><thead><tr><th>What you know</th><th>What our calculator gives</th><th>How reliable</th></tr></thead><tbody>
+<tr><td>Both section scores (from a score report or Bluebook practice test)</td><td>Total score and benchmark check</td><td>Exact</td></tr>
+<tr><td>Number of correct answers per section</td><td>Rough score range for each section and the total</td><td>Unofficial estimate, ±50 per section</td></tr>
+</tbody></table></div>
+<p>For the most reliable practice scores, take College Board’s full-length practice tests in Bluebook. They are adaptive like the real exam and produce a scaled score. Use our estimate mode for quick checks, such as a partial practice set or a printed question bank, where no scaled score is available.</p>
+
+<h2>Benchmarks, percentiles and what counts as a good score</h2>
+<p>College Board publishes <strong>college and career readiness benchmarks</strong> of 480 for Reading and Writing and 530 for Math. Meeting a benchmark suggests a student has a good chance of succeeding in related first-year college courses. Benchmarks are not admission cut-offs. A “good” score depends on the colleges you are considering. Most colleges publish the middle 50% SAT range of their admitted students: a score in or above that range makes your application competitive on testing.</p>
+<p>Score reports also include <strong>percentiles</strong>, which show the share of test takers who scored at or below your score. Percentiles change over time and depend on the comparison group, so use the figures on your official score report instead of numbers from older tables.</p>
+
+<h2>Superscoring and test-optional policies</h2>
+<p>Many colleges <strong>superscore</strong> the SAT. They take your highest Reading and Writing score and your highest Math score from different test dates and add them together. If your schools superscore, our calculator can give you that combined total: just enter your best section from each sitting. Policies vary, so check each college’s admissions page. Testing requirements also vary widely. Some colleges require scores, some are test-optional and some do not consider scores at all, and several have changed their policies in recent years.</p>
+
+<h2>SAT or ACT?</h2>
+<p>Nearly all U.S. colleges that consider test scores accept either the SAT or the ACT and do not prefer one over the other. The tests differ in format and pacing. The digital SAT is shorter and adaptive, and the ACT has its own section structure and timing. Many students take an official practice test of each and focus on the one where they score relatively higher. College Board and ACT have published concordance tables that relate scores on the two tests. Use those official tables, not unofficial converters, if you need to compare results.</p>
+
+<h2>Our education tools</h2>
+<ul>
+<li><a href="/sat-score-calculator">SAT score calculator</a>: adds section scores, checks College Board benchmarks and gives a clearly labelled estimate from correct answers.</li>
+</ul>
+
+<h2>A smarter SAT prep routine</h2>
+<ol>
+<li><strong>Take a baseline test</strong> in Bluebook under timed conditions.</li>
+<li><strong>Record section scores</strong>, not just raw counts, and use the calculator to track your total.</li>
+<li><strong>Find your target</strong> from the middle 50% ranges of the colleges on your list.</li>
+<li><strong>Work on the weaker section first.</strong> Gains are usually quicker where you have more room to improve.</li>
+<li><strong>Retest every few weeks</strong> with a full adaptive practice test to measure real progress.</li>
+<li><strong>Plan test dates</strong> so you have time for a retake before application deadlines.</li>
+</ol>
+
+<h2>Our approach to accuracy</h2>
+<p>For every education tool we separate official rules from our own estimates. We link to College Board’s published explanations and label any approximation on the page itself. When testing organizations change their formats or scoring, we review and update the affected calculators. You can see each page’s last-updated date under its title, and our <a href="/editorial-policy">editorial policy</a> explains the review process.</p>
+<p class="small muted">We are independent and not affiliated with or endorsed by College Board. SAT and Bluebook are trademarks of College Board.</p>`,
+    faqs: [
+      { q: 'Is there an official SAT raw score conversion chart?', a: 'Not for the digital SAT. College Board scores it with Item Response Theory and has not published a universal raw-to-scaled table. Our raw-answer mode is a clearly labelled estimate.' },
+      { q: 'What is the highest SAT score?', a: '1600, made up of 800 in Reading and Writing and 800 in Math.' },
+      { q: 'What are the SAT benchmarks?', a: '480 for Reading and Writing and 530 for Math, according to College Board.' },
+      { q: 'Can I calculate my superscore here?', a: 'Yes. Enter your best Reading and Writing score and your best Math score from different test dates into the section-score mode.' },
+    ],
+  },
+  {
+    slug: 'tax-calculators',
+    navLabel: 'Tax',
+    name: 'Tax Calculators',
+    title: 'Tax Calculators: Property Tax Estimates and More',
+    description: 'Free US tax calculators that show their work, starting with property tax: assessed value, exemptions, mill rates and effective rates compared with national data.',
+    intro: 'Estimate the taxes that shape your housing and household budget. We show every formula and source, and we never invent rates: you enter the figures from your own bill or local government.',
+    content: `
+<h2>Tax estimates you can trust</h2>
+<p>Tax rules are detailed, local and frequently updated, which is exactly why many online tax calculators get them wrong. They hide outdated rates or quietly assume averages that do not match your bill. Our tax calculators take a different approach. We show the formula, explain every input, cite official or research sources for any figure we provide, and let you enter the specific rate that applies to you. Each tax page carries a last-updated date and is reviewed on a regular schedule.</p>
+
+<h2>Property tax: the local tax on your home</h2>
+<p>In the United States, property tax is the main way local governments pay for schools, police and fire services, roads, parks and libraries. Unlike income tax, it is not set nationally. Your bill is the combined result of rates from your county, city or town, school district and sometimes special districts, for example for water, hospitals or community colleges. Two homes of equal value in neighboring towns can pay very different amounts.</p>
+<h3>How a property tax bill is built</h3>
+<ol>
+<li><strong>Valuation.</strong> The local assessor estimates your property’s market value, usually on a regular cycle.</li>
+<li><strong>Assessment.</strong> Some states tax the full market value. Others apply an <em>assessment ratio</em>, so only a percentage of value is taxed. Some cap annual increases in assessed value.</li>
+<li><strong>Exemptions.</strong> Homestead, senior, veteran and disability exemptions can lower taxable value, often only if you apply.</li>
+<li><strong>Rates.</strong> Each taxing district sets a rate, expressed as a percentage or in <em>mills</em> (dollars per $1,000 of taxable value).</li>
+<li><strong>Bill.</strong> Taxable value × combined rate, plus any special assessments or flat fees.</li>
+</ol>
+
+<h3>Nominal rate vs. effective rate</h3>
+<p>The rate on your bill is the <strong>nominal</strong> rate. It applies to the taxed portion of value. The <strong>effective</strong> rate is your annual tax divided by the home’s market value. It is the fairest way to compare places, because it accounts for assessment ratios, caps and exemptions. A town with a 3% nominal rate but a 35% assessment ratio has an effective rate of only about 1.05%.</p>
+<h3>How states compare</h3>
+<p>The National Association of Home Builders’ analysis of the 2025 American Community Survey found an average effective rate of about <strong>0.89%</strong>, or $8.90 per $1,000 of home value. Illinois (about 1.77%) and New Jersey (about 1.60%) had the highest effective rates, while Hawaii had the lowest (about 0.30%), helped by very high home values. New Jersey also had the highest average tax actually paid, around $10,114 a year. Averages hide big differences within each state, though, which is why our calculator asks for your local rate.</p>
+
+<h2>When and how property tax is paid</h2>
+<p>Payment schedules are set locally. Some counties bill once a year and others in two or four instalments, and due dates differ from place to place. Homeowners with a mortgage often pay through an <strong>escrow account</strong>: the lender collects about one-twelfth of the estimated annual tax with each monthly payment and pays the bill when it is due. Lenders review escrow accounts regularly, so if your assessment or rate rises, your monthly payment can rise too, sometimes with a catch-up amount for any shortfall. Homeowners without escrow should set money aside each month so a large bill is not a surprise.</p>
+
+<h2>Practical ways to manage property tax</h2>
+<ul>
+<li><strong>Claim your exemptions.</strong> Homestead and similar exemptions are among the easiest savings, but many require a one-time application.</li>
+<li><strong>Read your assessment notice.</strong> Check square footage, bedroom count and lot size. Factual errors are common and easy to correct.</li>
+<li><strong>Appeal when it’s justified.</strong> If comparable homes are assessed lower, you can usually appeal. Deadlines are often short.</li>
+<li><strong>Budget monthly.</strong> If your lender escrows taxes, your mortgage payment includes about one-twelfth of the annual bill, and a reassessment can change it.</li>
+<li><strong>Before you buy,</strong> estimate taxes at the purchase price, not the seller’s current bill. In some states a sale triggers reassessment.</li>
+</ul>
+
+<h2>Our tax tools</h2>
+<div class="table-scroll"><table><thead><tr><th>Question</th><th>Tool</th><th>What you get</th></tr></thead><tbody>
+<tr><td>What will my yearly property tax be?</td><td><a href="/property-tax-calculator">Property tax calculator</a></td><td>Annual and monthly estimate</td></tr>
+<tr><td>How do assessment ratios and exemptions change my bill?</td><td><a href="/property-tax-calculator">Property tax calculator</a></td><td>Assessed value and taxable value</td></tr>
+<tr><td>My rate is in mills. What does that mean?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, mills mode</td><td>Automatic mills-to-percent conversion</td></tr>
+<tr><td>Is my tax high or low?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, comparison</td><td>Your effective rate vs. the US average</td></tr>
+</tbody></table></div>
+
+<h2>Keeping tax pages current</h2>
+<p>Tax figures change. Local rates are reset every year, exemption amounts are adjusted and national studies are updated when new Census data is released. Every tax calculator on this site has a review date. When a source publishes new data, we update the figures, note the change and refresh the page’s last-updated date. If you spot something out of date, please <a href="/contact">tell us</a>. Corrections are a priority, as our <a href="/editorial-policy">editorial policy</a> explains.</p>
+
+<h2>Related concepts</h2>
+<p>Property tax interacts with other parts of your finances. Your mortgage payment often includes escrowed taxes and insurance, so a higher tax bill raises your monthly housing cost. In the U.S., state and local taxes, including property tax, may be deductible on a federal return if you itemize, within the federal cap on that deduction. Rules change, so check current IRS guidance. In retirement, property tax is a recurring cost to include in your spending estimate. Our <a href="/retirement-calculators">retirement calculators</a> can help you see how it fits into a long-term plan.</p>
+<p class="small muted">Our tax calculators provide estimates for education and planning. They are not tax or legal advice. For a binding figure, contact your local assessor or tax collector, or a qualified tax professional.</p>`,
+    faqs: [
+      { q: 'How is property tax calculated in the US?', a: 'Assessed value (market value × assessment ratio) minus exemptions, multiplied by the combined local tax rate, plus any special assessments.' },
+      { q: 'What is the average property tax rate?', a: 'About 0.89% of home value nationally in 2025, according to NAHB’s analysis of Census American Community Survey data. Local rates vary widely.' },
+      { q: 'Why do you ask me to enter my tax rate?', a: 'Because property tax rates are set locally and change every year, any default rate could be far from your real bill. Your tax bill or county website has the exact figure.' },
+      { q: 'Can I deduct property taxes?', a: 'In the US, state and local taxes may be deductible if you itemize on your federal return, subject to a cap. Check current IRS guidance or a tax professional.' },
+    ],
+  },
+];
