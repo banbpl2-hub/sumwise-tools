@@ -170,3 +170,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .row2>*,.row3>*,.calc>*{min-width:0}
 .tc-table{min-width:560px}
 .table-scroll{position:relative}
+.facts{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:16px 20px;margin:18px 0;max-width:760px}
+.facts h2{margin:0 0 8px;font-size:1.15rem}.facts ul{margin:0;padding-left:1.2rem}.facts li{margin:.3rem 0}
+.state-links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.breakdown-bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:12px 0 6px;background:#eeece4}
+.breakdown-bar span{display:block;height:100%}
+[hidden]{display:none!important}

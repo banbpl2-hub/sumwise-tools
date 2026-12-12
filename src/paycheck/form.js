@@ -1,0 +1,56 @@
+// Shared paycheck calculator markup. `state` = 'virginia' | 'utah' | null (national page with selector).
+const money = (id, label, value = '', hint = '') => `<div class="field"><label for="${id}">${label}</label>
+  <div class="affix"><span class="pre">$</span><input id="${id}" type="number" inputmode="decimal" min="0" step="0.01" value="${value}" placeholder="0"></div>${hint ? `<span class="hint">${hint}</span>` : ''}</div>`;
+
+export function paycheckForm(state = null) {
+  const stateField = state
+    ? `<input type="hidden" id="pc-state" value="${state}">`
+    : `<div class="field"><label for="pc-state">State</label><select id="pc-state">
+        <option value="">Federal only (no state income tax)</option>
+        <option value="virginia">Virginia</option><option value="utah">Utah</option></select>
+        <span class="hint">Choose "Federal only" for states without a wage income tax, such as Texas or Florida.</span></div>`;
+  const vaFields = `<div class="row2" data-state-only="virginia"${state === 'virginia' ? '' : ' hidden'}>
+      <div class="field"><label for="pc-va-ex">Virginia exemptions (Form VA-4)</label><input id="pc-va-ex" type="number" min="0" max="20" step="1" value="1"><span class="hint">You, spouse, dependents</span></div>
+      <div class="field"><label for="pc-va-ab">Age 65+ / blind exemptions</label><input id="pc-va-ab" type="number" min="0" max="4" step="1" value="0"></div></div>`;
+  return `
+<form class="panel" id="pc-form" novalidate aria-labelledby="pc-in">
+  <h2 id="pc-in">Your pay</h2>
+  ${stateField}
+  <fieldset class="field" style="border:0;padding:0;margin:0 0 14px"><legend class="legend">I'm paid</legend>
+    <div class="seg"><label><input type="radio" name="pc-mode" value="salary" checked><span>A salary</span></label><label><input type="radio" name="pc-mode" value="hourly"><span>By the hour</span></label></div></fieldset>
+  <div data-mode="salary">${money('pc-salary', 'Annual salary', '60000')}</div>
+  <div data-mode="hourly" hidden>
+    <div class="row3">
+      <div class="field"><label for="pc-rate">Hourly rate</label><div class="affix"><span class="pre">$</span><input id="pc-rate" type="number" inputmode="decimal" min="0" step="0.01" value="22"></div></div>
+      <div class="field"><label for="pc-hours">Regular hours per paycheck</label><input id="pc-hours" type="number" min="0" max="400" step="0.25" value="80"></div>
+      <div class="field"><label for="pc-ot">Overtime hours per paycheck</label><input id="pc-ot" type="number" min="0" max="200" step="0.25" value="0"><span class="hint">Paid at 1.5×</span></div>
+    </div>
+  </div>
+  <div class="row2">
+    <div class="field"><label for="pc-freq">Pay frequency</label><select id="pc-freq">
+      <option value="26">Every two weeks (26)</option><option value="52">Weekly (52)</option><option value="24">Twice a month (24)</option><option value="12">Monthly (12)</option></select></div>
+    <div class="field"><label for="pc-status">Federal filing status (Form W-4)</label><select id="pc-status">
+      <option value="single">Single or married filing separately</option><option value="mfj">Married filing jointly</option><option value="hoh">Head of household</option></select></div>
+  </div>
+  ${vaFields}
+  <details class="data-table" style="margin:4px 0 12px"><summary>Deductions and W-4 details (optional)</summary>
+    <div style="padding-top:10px">
+      <div class="row2">${money('pc-401k', '401(k) / 403(b) per paycheck', '', 'Traditional (pre-tax) only')}${money('pc-health', 'Health, dental, FSA, HSA per paycheck', '', 'Pre-tax (section 125) benefits')}</div>
+      <div class="row2">${money('pc-post', 'After-tax deductions per paycheck', '', 'Roth 401(k), union dues, etc.')}${money('pc-extra', 'Extra federal withholding per paycheck', '', 'W-4 Step 4(c)')}</div>
+      <div class="row2">${money('pc-credits', 'Dependent credits (yearly)', '', 'W-4 Step 3 amount')}${money('pc-deduct', 'Extra deductions (yearly)', '', 'W-4 Step 4(b)')}</div>
+      <div class="row2">${money('pc-other', 'Other income (yearly)', '', 'W-4 Step 4(a)')}
+        <div class="field"><label><input type="checkbox" id="pc-step2"> W-4 Step 2 box checked</label><span class="hint">Two jobs, or both spouses work</span></div></div>
+    </div></details>
+  <p class="error" id="pc-err" role="alert"></p>
+</form>
+<section class="panel results" aria-live="polite" aria-labelledby="pc-out">
+  <h2 id="pc-out">Your take-home pay</h2>
+  <p class="big-label" id="pc-big-l">Take-home pay per paycheck</p>
+  <p class="big" id="pc-net">—</p>
+  <p class="muted small" id="pc-sub"></p>
+  <div class="breakdown-bar" id="pc-bar" role="img" aria-label="Breakdown of gross pay"></div>
+  <div class="legend-row" id="pc-legend" style="margin-bottom:8px"></div>
+  <dl class="kv" id="pc-kv"></dl>
+  <p class="small muted" id="pc-note" style="margin-top:10px"></p>
+</section>`;
+}

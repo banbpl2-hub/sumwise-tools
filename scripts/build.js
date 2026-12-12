@@ -19,6 +19,28 @@ for (const f of readdirSync(toolDir).filter((f) => f.endsWith('.js')).sort()) {
   tools.push((await import(pathToFileURL(join(toolDir, f)))).default);
 }
 const toolBySlug = Object.fromEntries(tools.map((t) => [t.slug, t]));
+
+// 1b. KEYWORD REGISTER — every keyword belongs to exactly one page (prevents cannibalization).
+const register = {};
+for (const t of tools) {
+  for (const raw of [t.primaryKeyword, ...(t.secondaryKeywords || [])]) {
+    const k = String(raw).toLowerCase().replace(/\s+/g, ' ').trim();
+    if (register[k] && register[k] !== t.slug) errors.push(`keyword "${k}" is claimed by both /${register[k]} and /${t.slug} (cannibalization)`);
+    register[k] = t.slug;
+  }
+  if (!t.primaryKeyword) errors.push(`${t.slug}: missing primaryKeyword`);
+}
+
+// 1c. RATE TABLE REVIEW DATES — regulated data must be re-checked on schedule.
+const today = new Date().toISOString().slice(0, 10);
+{
+  const rates = await import(pathToFileURL(join(root, 'public/assets/js/calc/rates/2027.js')));
+  const metas = [['federal', rates.FEDERAL.meta], ['fica', rates.FICA.meta], ...Object.entries(rates.STATES).map(([k, v]) => [k, v.meta])];
+  for (const [k, m] of metas) {
+    if (!m || !m.verified || !m.reviewBy || !(m.url || m.urls)) errors.push(`rate table ${k}: missing source, verified or reviewBy`);
+    else if (m.reviewBy < today) warnings.push(`rate table ${k} passed its review date (${m.reviewBy}): re-verify against ${m.url || m.urls[0]}`);
+  }
+}
 const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
 
 // 2. Copy static assets + content hashes for cache busting
@@ -56,7 +78,10 @@ for (const t of tools) {
   if (!cat) { errors.push(`${t.slug}: unknown category ${t.category}`); continue; }
   for (const r of t.related) if (!toolBySlug[r]) errors.push(`${t.slug}: related tool "${r}" does not exist`);
   const path = `/${t.slug}`;
-  const crumbs = [{ name: 'Home', path: '/' }, { name: cat.name, path: `/${cat.slug}` }, { name: t.name, path }];
+  const crumbs = [{ name: 'Home', path: '/' }, { name: cat.name, path: `/${cat.slug}` }];
+  if (t.parent && toolBySlug[t.parent]) crumbs.push({ name: toolBySlug[t.parent].name, path: `/${t.parent}` });
+  else if (t.parent) errors.push(`${t.slug}: parent "${t.parent}" does not exist`);
+  crumbs.push({ name: t.name, path });
   const related = t.related.filter((r) => toolBySlug[r]).map((r) => card(toolBySlug[r], catBySlug[toolBySlug[r].category].navLabel)).join('');
   const sources = t.sources?.length ? `<h2>Sources</h2><ul class="sources">${t.sources.map((s) => `<li><a href="${s.url}" rel="noopener" target="_blank">${esc(s.name)}</a></li>`).join('')}</ul>` : '';
   const body = `<div class="wrap">
@@ -66,6 +91,7 @@ for (const t of tools) {
   <p class="meta-line"><span>Last updated <time datetime="${t.updated}">${fmtDate(t.updated)}</time></span><span>${t.country === 'US' ? 'United States' : 'Works in ' + esc(t.country)}</span><span><a href="/editorial-policy">How we check our calculators</a></span></p>
 </header>
 <div class="calc${t.layout === 'wide' ? ' tc-wide' : ''}">${t.calculator}</div>
+${t.stateFacts ? `<section class="facts" aria-labelledby="facts-h"><h2 id="facts-h">${esc(t.factsTitle || 'At a glance')}</h2><ul>${t.stateFacts.map((f) => `<li>${f}</li>`).join('')}</ul></section>` : ''}
 ${adSlot('below-tool')}
 <article class="content">
 ${t.content}
@@ -87,6 +113,13 @@ ${sources}
   out(path, page({ title: t.title, description: t.description, path, crumbs, body, schema, scripts: [t.script] }));
   const wc = words(t.content) + words(faqHtml(t.faqs));
   if (wc < 500) errors.push(`${t.slug}: only ${wc} words of content (min 500)`);
+  if (t.kind === 'state-page') {
+    // THIN-PAGE GUARD: a state page only publishes with real state-specific substance.
+    if (wc < 700) errors.push(`${t.slug}: state page has ${wc} words (min 700)`);
+    if ((t.stateFacts || []).length < 3) errors.push(`${t.slug}: needs at least 3 stateFacts`);
+    if ((t.sources || []).length < 2) errors.push(`${t.slug}: needs at least 2 official sources`);
+    if ((t.faqs || []).length < 4) errors.push(`${t.slug}: needs at least 4 FAQs`);
+  }
   registry.push({ type: 'tool', name: t.name, url: path, category: cat.name, primaryKeyword: t.primaryKeyword, secondaryKeywords: t.secondaryKeywords.join('; '),
     country: t.country, status: 'built – awaiting deploy', published: t.published, updated: t.updated, review: t.reviewCycle, words: wc, title: t.title, description: t.description });
 }
@@ -160,6 +193,7 @@ writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${c
 if (config.adsenseClient) writeFileSync(join(dist, 'ads.txt'), `google.com, ${config.adsenseClient.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
 writeFileSync(join(dist, 'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0f5c4d"/><text x="32" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#fff">Σ</text></svg>`);
 writeFileSync(join(root, 'registry.json'), JSON.stringify(registry, null, 2));
+writeFileSync(join(root, 'keyword-register.json'), JSON.stringify(Object.fromEntries(Object.entries(register).sort()), null, 2));
 
 // 9. Uniqueness checks
 const dup = (key) => { const seen = {}; for (const r of indexable) if (r[key]) { if (seen[r[key]]) errors.push(`duplicate ${key}: "${r[key]}" (${seen[r[key]]} & ${r.url})`); seen[r[key]] = r.url; } };

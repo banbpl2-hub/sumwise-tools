@@ -84,7 +84,7 @@ export const categories = [
 <p>Short rest breaks, generally 5 to 20 minutes, are normally counted as working time under federal rules. Bona fide meal periods, typically 30 minutes or more when the employee is completely relieved from duty, usually do not need to be paid. Time spent on duty, on the premises or at a prescribed workplace generally counts. When you enter breaks in a time card calculator, include only the unpaid meal time.</p>
 
 <h2>Turning hours into pay</h2>
-<p>Payroll systems need hours in <strong>decimal</strong> form. Divide the minutes by 60: 7 hours 45 minutes is 7.75 hours, not 7.45. Gross pay for an hourly worker is then regular hours × rate, plus overtime hours × rate × 1.5, plus any double time at 2×. Gross pay is before deductions. Net pay is what remains after federal and state income tax withholding, Social Security and Medicare (FICA), and benefits such as health insurance or 401(k) contributions.</p>
+<p>Payroll systems need hours in <strong>decimal</strong> form. Divide the minutes by 60: 7 hours 45 minutes is 7.75 hours, not 7.45. Gross pay for an hourly worker is then regular hours × rate, plus overtime hours × rate × 1.5, plus any double time at 2×. Gross pay is before deductions. Net pay is what remains after federal and state income tax withholding, Social Security and Medicare (FICA), and benefits such as health insurance or 401(k) contributions. Our <a href="/paycheck-calculator">paycheck calculator</a> works out net pay for 2027.</p>
 <div class="table-scroll"><table><thead><tr><th>Minutes</th><th class="num">Decimal hours</th><th>Minutes</th><th class="num">Decimal hours</th></tr></thead><tbody>
 <tr><td>5</td><td class="num">0.08</td><td>35</td><td class="num">0.58</td></tr>
 <tr><td>10</td><td class="num">0.17</td><td>40</td><td class="num">0.67</td></tr>
@@ -109,6 +109,8 @@ export const categories = [
 <tr><td>Check overtime for a 40+ hour week</td><td><a href="/time-card-calculator">Time card calculator</a></td><td>Regular, overtime and double-time split</td></tr>
 <tr><td>Estimate gross pay before deductions</td><td><a href="/time-card-calculator">Time card calculator</a> with hourly wage</td><td>Regular pay, overtime pay, total</td></tr>
 <tr><td>Keep a record for payroll</td><td>Print or CSV export</td><td>Printable time card, spreadsheet file</td></tr>
+<tr><td>See take-home pay after taxes</td><td><a href="/paycheck-calculator">Paycheck calculator</a></td><td>Net pay after federal, FICA and state tax</td></tr>
+<tr><td>Take-home pay in a specific state</td><td><a href="/paycheck-calculator/virginia">Virginia</a> and <a href="/paycheck-calculator/utah">Utah</a> paycheck calculators</td><td>State withholding with official formulas</td></tr>
 </tbody></table></div>
 
 <h2>Record-keeping best practices for small employers</h2>

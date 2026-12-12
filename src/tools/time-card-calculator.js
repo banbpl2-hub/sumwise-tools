@@ -15,7 +15,7 @@ export default {
   h1: 'Time Card Calculator',
   lede: 'Add up a week of shifts, including split shifts, unpaid breaks and overnight work, and see regular hours, overtime and estimated gross pay. It uses the federal 40-hour overtime rule by default, and you can add daily overtime rules.',
   script: '/assets/js/ui/timecard.js',
-  related: ['annuity-calculator', 'property-tax-calculator', 'coast-fire-calculator'],
+  related: ['paycheck-calculator', 'annuity-calculator', 'property-tax-calculator'],
   calculator: `
 <div class="panel" id="tc-app">
   <div class="row3">
@@ -102,6 +102,9 @@ Gross pay       = regular × wage + overtime × wage × 1.5 + double time × wag
 <li><strong>Short breaks are usually paid.</strong> Under federal rules, rest breaks of about 5–20 minutes generally count as hours worked. Only bona fide meal periods, typically 30 minutes or more with the employee fully relieved of duty, are normally unpaid. Enter only unpaid time in the break column.</li>
 <li><strong>Check your state.</strong> Many states have their own minimum wage, break and overtime rules that can be stricter than federal law.</li>
 </ul>
+
+<h2>From gross pay to take-home pay</h2>
+<p>Once you know your hours and gross pay, the next question is usually what lands in the bank. Our <a href="/paycheck-calculator">paycheck calculator</a> takes the gross figure and subtracts 2027 federal income tax, Social Security, Medicare and state tax, with dedicated pages for <a href="/paycheck-calculator/virginia">Virginia</a> and <a href="/paycheck-calculator/utah">Utah</a>.</p>
 
 <h2>Limitations</h2>
 <p>This calculator estimates <em>gross</em> pay only. It does not withhold federal or state income tax, Social Security, Medicare or benefits. It assumes one hourly rate. If an employee earns different rates or non-discretionary bonuses, the FLSA “regular rate” used for overtime may be higher than the base wage. It is a record-keeping and estimating aid, not legal or payroll advice.</p>`,
