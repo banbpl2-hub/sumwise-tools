@@ -25,3 +25,9 @@ Only let a URL 404 when no relevant replacement exists.
 
 ## Logs
 Vercel dashboard → Project → Logs (filter by status code 404/500, user agent "Googlebot"). For long-term retention add a Log Drain (Pro plan). Cross-check with Search Console → Settings → Crawl stats.
+
+## Adding a timer page
+Follow `docs/timer-plan.md` (keyword clusters, build queue, checklist).
+1. `node scripts/timer-art.js <seconds>` → illustration in `public/assets/img/timers/`.
+2. Copy `src/tools/timer-15-minute.js` to `src/tools/timer-<n>-<unit>.js`; change slug, keywords, copy and sources. Write new content; never reuse paragraphs from another timer page.
+3. `npm test && npm run build`, then mark the row `built YYYY-MM-DD` in `docs/timer-plan.md`.

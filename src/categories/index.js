@@ -320,4 +320,70 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
       { q: 'Can I deduct property taxes?', a: 'In the US, state and local taxes may be deductible if you itemize on your federal return, subject to a cap. Check current IRS guidance or a tax professional.' },
     ],
   },
+  {
+    slug: 'timers',
+    navLabel: 'Timers',
+    name: 'Online Timers',
+    title: 'Online Timers: Free Countdown Timers With Alarm',
+    description: 'Free online countdown timers with alarm: 5, 10 and 15 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up.',
+    intro: 'Free countdown timers that start with one click, stay accurate in a background tab and ring a clear alarm when time is up. Full screen mode, big digits and keyboard shortcuts make them easy to use in a classroom, a meeting, a kitchen or a gym.',
+    relatedTitle: 'Related timers and tools',
+    browseLabel: 'Browse all online timers',
+    note: 'Timers run in your browser and depend on your device. Keep the tab open and the sound on. For safety-critical timing, such as medication or cooking food to a safe temperature, use a dedicated device as well.',
+    content: `
+<h2>How our online timers work</h2>
+<p>Every timer on this site is a simple countdown. You open the page for the length of time you need, press <strong>Start</strong> or the space bar, and the clock counts down to zero. When it gets there, an alarm plays, the display flashes and, on phones that support it, the device vibrates. There is nothing to install and no account to create. The timer runs entirely in your browser, so it keeps working on slow connections once the page has loaded.</p>
+<p>Many free timers drift when you switch tabs, because browsers slow down background pages to save battery. Ours avoids that problem. When you press Start, the timer records the exact clock time at which it should finish, and every update compares the current time with that finish time. Even if your browser pauses the animation in a background tab, the remaining time is recalculated from the real clock as soon as it runs again, and the alarm still fires on time.</p>
+
+<h2>Features on every timer page</h2>
+<ul>
+<li><strong>One-click start.</strong> The timer is ready the moment the page loads. Press Start, or tap the space bar on a keyboard.</li>
+<li><strong>Big, readable digits.</strong> The countdown is sized to be read from across a room, and full screen mode makes it even larger for projectors and shared screens.</li>
+<li><strong>Progress ring.</strong> A ring around the time shrinks as the countdown runs, so you can judge how much time is left at a glance.</li>
+<li><strong>Alarm choices.</strong> Pick a chime, a beep or a bell, or choose silent mode with a flashing display for libraries, exams and sleeping babies.</li>
+<li><strong>Add time on the fly.</strong> Press <em>+1 min</em> or the plus key to extend a running timer without restarting it.</li>
+<li><strong>Custom times and labels.</strong> Type any duration, such as 7:30, 90s or 1h 15m, and add a label like “Quiz” or “Tea”. The label shows above the countdown and in the browser tab.</li>
+<li><strong>Shareable links.</strong> Copy a link that opens the timer with your custom time and label already set. Teachers and meeting hosts can send it to a whole group.</li>
+<li><strong>Screen stays on.</strong> On supported browsers the timer asks your device not to dim the screen while it runs, so you can always see the time left.</li>
+</ul>
+
+<h2>Keyboard shortcuts</h2>
+<div class="table-scroll"><table><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>Space</td><td>Start, pause or resume the timer</td></tr>
+<tr><td>R</td><td>Reset to the starting time</td></tr>
+<tr><td>F</td><td>Enter or leave full screen</td></tr>
+<tr><td>+ or =</td><td>Add one minute</td></tr>
+<tr><td>−</td><td>Remove one minute</td></tr>
+</tbody></table></div>
+
+<h2>Choosing the right length of timer</h2>
+<p>Different tasks suit different lengths of time. Short timers of one to five minutes are ideal for quick, repeated tasks: brushing teeth, resting between exercise sets, steeping tea or giving students a fast brain break. Timers of ten to twenty minutes fit focused activities with a clear end, such as a reading session, a short quiz, a power nap or a burst of tidying. Longer timers of thirty minutes to an hour work well for study blocks, baking and meetings, where you want a firm stop without watching the clock.</p>
+<p>If you are trying to build a habit, start shorter than you think you need. A five-minute timer feels easy to begin, and once you have started, it is often easy to keep going. If you are trying to limit something, such as screen time or a meeting that tends to overrun, set the timer before you start and agree in advance what happens when it rings.</p>
+
+<h2>Timers for focus and productivity</h2>
+<p>Working in timed blocks is one of the most widely used productivity techniques. The best known is the <strong>Pomodoro Technique</strong>, created by Francesco Cirillo in the late 1980s. It uses 25 minutes of focused work followed by a five-minute break, with a longer break after four rounds. The point is not the exact number. A visible deadline makes it easier to start, discourages switching between tasks and builds in regular rest. Many people adapt the idea with 15, 45 or 50 minute work blocks depending on the task and their attention span.</p>
+<p>A few practical tips make timed work more effective:</p>
+<ol>
+<li><strong>Decide the task before you start the clock.</strong> Write it down in one line.</li>
+<li><strong>Remove obvious distractions</strong>, such as notifications and open chat windows, for the length of the timer.</li>
+<li><strong>Stop when the alarm rings</strong>, even if you are mid-flow, and take the break. Short, regular breaks help you keep going for longer.</li>
+<li><strong>Adjust the length</strong> after a few days. If you keep finishing early, lengthen the block. If you keep drifting, shorten it.</li>
+</ol>
+
+<h2>Timers in classrooms and meetings</h2>
+<p>A countdown that everyone can see changes how a group uses time. In a classroom, a visible timer tells students exactly how long an activity will last, which reduces “how much longer?” questions and helps them pace their work. Full screen mode on a projector or interactive whiteboard works well, and the silent flash option is useful during tests. In meetings, a timer keeps agenda items and presentations to their slot. Speakers can see the time left without checking a phone, and the host does not need to interrupt.</p>
+
+<h2>Timers for exercise and the kitchen</h2>
+<p>For workouts, short timers help with rest periods between sets, planks and other timed holds, and interval training. Keep your phone or laptop where you can see it, and use the beep sound, which cuts through background music. In the kitchen, timers help with steeping tea, boiling eggs, resting dough and timing side dishes. The repeating alarm keeps ringing for up to about a minute until you stop it, so you will not miss it if you step away.</p>
+
+<h2>Accuracy and limitations</h2>
+<p>The countdown is calculated from your device clock, so it is as accurate as your computer or phone. Sound depends on your device volume and settings, and some phones mute web audio in silent mode. Browsers may also block sound until you have interacted with the page, which is why the alarm is prepared when you press Start. For anything where a missed alarm could cause harm, such as medication schedules or food safety, use a dedicated timer or your phone’s built-in clock app as a backup.</p>`,
+    faqs: [
+      { q: 'Do these timers work when I switch tabs?', a: 'Yes. The timer stores the exact time it should finish and checks the real clock, so it stays accurate in a background tab and the alarm still rings on time. Keep the tab open and your sound on.' },
+      { q: 'Can I use the timers on a phone?', a: 'Yes. The pages work on phones and tablets. On many phones the device also vibrates when time is up. Check that your phone is not in silent mode if you want to hear the alarm.' },
+      { q: 'How do I set a custom time?', a: 'Open Settings under the timer, type a time such as 7:30, 90s or 1h 15m, and press Enter. A plain number like 12 means 12 minutes.' },
+      { q: 'Is there a silent timer option?', a: 'Yes. Choose “Silent (flash only)” as the alarm sound. When time is up, the display flashes instead of playing a sound.' },
+      { q: 'Do I need to sign up or install anything?', a: 'No. The timers are free, need no account and run in your browser. Your sound and alarm settings are remembered on your device only.' },
+    ],
+  },
 ];

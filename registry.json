@@ -198,6 +198,54 @@
     "description": "Free weekly time card calculator with breaks, overnight shifts and overtime. Get regular hours, decimal hours and gross pay. Print or export to CSV."
   },
   {
+    "type": "tool",
+    "name": "15 Minute Timer",
+    "url": "/timers/15-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "15 minute timer",
+    "secondaryKeywords": "15 minutes timer; fifteen minute timer; timer 15 minutes; timer for 15 minutes; time for 15 minutes; set a 15 minute timer; set a timer for 15 minutes; set timer for 15 minutes; set timer 15 minutes; set 15 minutes timer; 15 minute countdown; 15 min timer",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "review": "stable",
+    "words": 763,
+    "title": "15 Minute Timer: Free Countdown With Alarm",
+    "description": "Free 15 minute timer with alarm. Start a 15 minute countdown in one click, go full screen, pick a sound and add time. Works in any browser, no sign-up."
+  },
+  {
+    "type": "tool",
+    "name": "2 Minute Timer",
+    "url": "/timers/2-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "2 minute timer",
+    "secondaryKeywords": "2 minutes timer; two minute timer; timer 2 minutes; timer for 2 minutes; time for 2 minutes; time 2 minutes; timer of 2 minutes; set a timer for 2 minutes; set timer 2 minutes; 2 minute timer online; 2 minute online timer; online timer 2 minutes; timer 2 minutes online; 2 min timer; 2 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "review": "stable",
+    "words": 639,
+    "title": "2 Minute Timer: Free Online Countdown With Alarm",
+    "description": "Free 2 minute timer with alarm. Start a two minute countdown in one click for brushing teeth, quick tasks or speeches. Full screen, no sign-up."
+  },
+  {
+    "type": "tool",
+    "name": "25 Minute Timer",
+    "url": "/timers/25-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "25 minute timer",
+    "secondaryKeywords": "25 minutes timer; timer 25 minutes; timer for 25 minutes; twenty five minute timer; set a timer for 25 minutes; 25 min timer; 25 minute countdown; 25 minute study timer; 25 minute focus timer",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "review": "stable",
+    "words": 692,
+    "title": "25 Minute Timer: Free Focus Timer for Pomodoro Sessions",
+    "description": "Free 25 minute timer with alarm for Pomodoro-style study and work sessions. One-click start, full screen, custom sounds and a 5 minute break preset."
+  },
+  {
     "type": "category",
     "name": "Retirement and FIRE Calculators",
     "url": "/retirement-calculators",
@@ -256,6 +304,18 @@
     "words": 1175,
     "title": "Tax Calculators: Property Tax Estimates and More",
     "description": "Free US tax calculators that show their work, starting with property tax: assessed value, exemptions, mill rates and effective rates compared with national data."
+  },
+  {
+    "type": "category",
+    "name": "Online Timers",
+    "url": "/timers",
+    "category": "Online Timers",
+    "primaryKeyword": "timers",
+    "country": "",
+    "status": "built – awaiting deploy",
+    "words": 1249,
+    "title": "Online Timers: Free Countdown Timers With Alarm",
+    "description": "Free online countdown timers with alarm: 5, 10 and 15 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up."
   },
   {
     "type": "page",

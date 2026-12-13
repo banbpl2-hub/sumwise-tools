@@ -97,14 +97,14 @@ ${adSlot('below-tool')}
 ${t.content}
 ${faqHtml(t.faqs)}
 ${sources}
-<div class="note-box small">Results are estimates for education and planning, not financial, tax or legal advice. See our <a href="/disclaimer">disclaimer</a>.</div>
+<div class="note-box small">${cat.note || 'Results are estimates for education and planning, not financial, tax or legal advice. See our <a href="/disclaimer">disclaimer</a>.'}</div>
 </article>
-<section aria-labelledby="rel-h"><h2 id="rel-h">Related calculators</h2><div class="cards">${related}</div>
-<p><a href="/${cat.slug}">Browse all ${esc(cat.navLabel)} calculators</a></p></section>
+<section aria-labelledby="rel-h"><h2 id="rel-h">${esc(cat.relatedTitle || 'Related calculators')}</h2><div class="cards">${related}</div>
+<p><a href="/${cat.slug}">${esc(cat.browseLabel || `Browse all ${cat.navLabel} calculators`)}</a></p></section>
 </div>`;
   const schema = [{
     '@context': 'https://schema.org', '@type': 'WebApplication', name: t.name, url: abs(path), description: t.description,
-    applicationCategory: t.category === 'education-calculators' ? 'EducationalApplication' : 'FinanceApplication',
+    applicationCategory: t.appCategory || (t.category === 'education-calculators' ? 'EducationalApplication' : 'FinanceApplication'),
     operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, datePublished: t.published, dateModified: t.updated,
     publisher: { '@type': 'Organization', name: config.name, url: config.url },
@@ -131,7 +131,7 @@ for (const c of categories) {
   const crumbs = [{ name: 'Home', path: '/' }, { name: c.name, path }];
   const body = `<div class="wrap">
 <header class="tool-head"><h1>${esc(c.name)}</h1><p class="lede">${esc(c.intro)}</p></header>
-<section aria-label="Calculators in this category"><div class="cards">${list.map((t) => card(t, `${t.country === 'US' ? 'US' : 'US · UK · CA · AU'}`)).join('')}</div></section>
+<section aria-label="Tools in this category"><div class="cards">${list.map((t) => card(t, `${t.country === 'US' ? 'US' : 'US · UK · CA · AU'}`)).join('')}</div></section>
 <article class="content">${c.content}${faqHtml(c.faqs)}</article>
 </div>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.name, url: abs(path), description: c.description,
@@ -160,7 +160,7 @@ for (const p of pages) {
   }).join('');
   const body = `<section class="hero"><div class="wrap">
 <h1>Money calculators that show their work</h1>
-<p class="lede">Free, fast tools for retirement, payroll, taxes and test scores. Every result comes with the formula, the assumptions and the sources behind it, so you can trust the number or challenge it.</p>
+<p class="lede">Free, fast tools for retirement, payroll, taxes, test scores and everyday timing. Every result comes with the formula, the assumptions and the sources behind it, so you can trust the number or challenge it.</p>
 <div class="pill-row"><span class="pill">No sign-up</span><span class="pill">Formulas on every page</span><span class="pill">Runs in your browser</span><span class="pill">US · UK · Canada · Australia</span></div>
 </div></section>
 <div class="wrap">
