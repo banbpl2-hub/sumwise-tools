@@ -11,7 +11,9 @@ export function timerWidget({ seconds, name }) {
   return `
 <div class="panel timer-app" id="tm-app" data-seconds="${seconds}" data-name="${name}">
   <div class="tm-face">
+    <div class="tm-disc" aria-hidden="true"></div>
     <svg class="tm-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="tm-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d77"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
       <circle class="tm-track" cx="60" cy="60" r="54"/>
       <circle class="tm-bar" id="tm-bar" cx="60" cy="60" r="54" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="0"/>
     </svg>

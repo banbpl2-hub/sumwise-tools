@@ -69,7 +69,8 @@ const words = (html) => text(html).split(' ').filter((w) => /[a-z0-9]/i.test(w))
 const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const faqHtml = (faqs) => !faqs?.length ? '' : `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>${
   faqs.map((f) => `<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p></div></details>`).join('')}</section>`;
-const card = (t, kicker) => `<a class="card" href="/${t.slug}"><span class="card-k">${esc(kicker)}</span><h3>${esc(t.name)}</h3><p>${esc(t.blurb || t.description)}</p></a>`;
+const CAT_ICON = { 'retirement-calculators': '🏖️', 'payroll-calculators': '🧾', 'education-calculators': '🎓', 'mortgage-calculators': '🏠', 'tax-calculators': '💰', timers: '⏱️' };
+const card = (t, kicker) => `<a class="card" data-cat="${t.category}" href="/${t.slug}"><span class="card-ico" aria-hidden="true">${CAT_ICON[t.category] || '🧮'}</span><span class="card-k">${esc(kicker)}</span><h3>${esc(t.name)}</h3><p>${esc(t.blurb || t.description)}</p></a>`;
 const registry = [];
 
 // 3. Tool pages
@@ -84,7 +85,7 @@ for (const t of tools) {
   crumbs.push({ name: t.name, path });
   const related = t.related.filter((r) => toolBySlug[r]).map((r) => card(toolBySlug[r], catBySlug[toolBySlug[r].category].navLabel)).join('');
   const sources = t.sources?.length ? `<h2>Sources</h2><ul class="sources">${t.sources.map((s) => `<li><a href="${s.url}" rel="noopener" target="_blank">${esc(s.name)}</a></li>`).join('')}</ul>` : '';
-  const body = `<div class="wrap">
+  const body = `<div class="wrap" data-cat="${t.category}">
 <header class="tool-head">
   <h1>${esc(t.h1)}</h1>
   <p class="lede">${esc(t.lede)}</p>
@@ -129,7 +130,7 @@ for (const c of categories) {
   const path = `/${c.slug}`;
   const list = tools.filter((t) => t.category === c.slug);
   const crumbs = [{ name: 'Home', path: '/' }, { name: c.name, path }];
-  const body = `<div class="wrap">
+  const body = `<div class="wrap" data-cat="${c.slug}">
 <header class="tool-head"><h1>${esc(c.name)}</h1><p class="lede">${esc(c.intro)}</p></header>
 <section aria-label="Tools in this category"><div class="cards">${list.map((t) => card(t, `${t.country === 'US' ? 'US' : 'US · UK · CA · AU'}`)).join('')}</div></section>
 <article class="content">${c.content}${faqHtml(c.faqs)}</article>

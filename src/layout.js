@@ -40,7 +40,7 @@ export function adSlot(name) {
 
 function header(activePath) {
   const links = categories.map((c) =>
-    `<li><a href="/${c.slug}"${activePath.startsWith('/' + c.slug) ? ' aria-current="page"' : ''}>${esc(c.navLabel)}</a></li>`).join('');
+    `<li><a data-cat="${c.slug}" href="/${c.slug}"${activePath.startsWith('/' + c.slug) ? ' aria-current="page"' : ''}>${esc(c.navLabel)}</a></li>`).join('');
   return `<header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="${esc(config.name)} home"><span class="brand-mark" aria-hidden="true">Σ</span>${esc(config.name)}</a>
