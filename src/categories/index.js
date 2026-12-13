@@ -341,9 +341,10 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
 <li><strong>Big, readable digits.</strong> The countdown is sized to be read from across a room, and full screen mode makes it even larger for projectors and shared screens.</li>
 <li><strong>Progress ring.</strong> A ring around the time shrinks as the countdown runs, so you can judge how much time is left at a glance.</li>
 <li><strong>Alarm choices.</strong> Pick a chime, a beep or a bell, or choose silent mode with a flashing display for libraries, exams and sleeping babies.</li>
+<li><strong>Start sound and mute button.</strong> A short tone confirms the timer has started. One tap on <em>Mute</em>, or the M key, silences every sound, and the setting is remembered next time.</li>
 <li><strong>Add time on the fly.</strong> Press <em>+1 min</em> or the plus key to extend a running timer without restarting it.</li>
 <li><strong>Custom times and labels.</strong> Type any duration, such as 7:30, 90s or 1h 15m, and add a label like “Quiz” or “Tea”. The label shows above the countdown and in the browser tab.</li>
-<li><strong>Shareable links.</strong> Copy a link that opens the timer with your custom time and label already set. Teachers and meeting hosts can send it to a whole group.</li>
+<li><strong>Share button.</strong> Send a link by WhatsApp, Facebook, X or email, or copy it. On phones, Share opens your phone’s own share menu. The link opens the timer with your custom time and label already set, so teachers and meeting hosts can send it to a whole group.</li>
 <li><strong>Screen stays on.</strong> On supported browsers the timer asks your device not to dim the screen while it runs, so you can always see the time left.</li>
 </ul>
 
@@ -352,6 +353,7 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
 <tr><td>Space</td><td>Start, pause or resume the timer</td></tr>
 <tr><td>R</td><td>Reset to the starting time</td></tr>
 <tr><td>F</td><td>Enter or leave full screen</td></tr>
+<tr><td>M</td><td>Mute or unmute all sounds</td></tr>
 <tr><td>+ or =</td><td>Add one minute</td></tr>
 <tr><td>−</td><td>Remove one minute</td></tr>
 </tbody></table></div>

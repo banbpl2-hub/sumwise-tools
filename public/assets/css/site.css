@@ -224,3 +224,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .content figure.art img{width:180px;height:180px;flex:none}
 .content figure.art figcaption{flex:1 1 220px;color:var(--muted);font-size:.93rem}
 @media (max-width:600px){.timer-app{padding:18px 12px}.tm-face{width:min(100%,250px);margin-bottom:10px}.tm-time{font-size:clamp(3rem,17vw,4.4rem)}}
+.tm-icon{gap:6px}
+.tm-icon[aria-pressed=true]{background:var(--accent-tint);border-color:var(--accent);color:var(--warn)}
+.tm-sharebox{margin:14px auto 0;max-width:560px;padding:14px;border:1px solid var(--line);border-radius:var(--radius-sm);background:#fbfaf6}
+.tm-sharebox[hidden]{display:none}
+.timer-app:fullscreen .tm-sharebox{display:none}

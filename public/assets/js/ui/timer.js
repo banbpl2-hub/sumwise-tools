@@ -7,8 +7,12 @@ function init(app) {
   const $ = (id) => document.getElementById(id);
   const el = { time: $('tm-time'), sub: $('tm-sub'), label: $('tm-label'), bar: $('tm-bar'), start: $('tm-start'), reset: $('tm-reset'),
     plus: $('tm-plus'), full: $('tm-full'), done: $('tm-done'), stop: $('tm-stop'), again: $('tm-again'), set: $('tm-set'),
-    name: $('tm-name'), sound: $('tm-sound'), repeat: $('tm-repeat'), test: $('tm-test'), link: $('tm-link'), copied: $('tm-copied') };
+    name: $('tm-name'), sound: $('tm-sound'), repeat: $('tm-repeat'), test: $('tm-test'), startSound: $('tm-startsound'),
+    mute: $('tm-mute'), muteI: $('tm-mute-i'), muteT: $('tm-mute-t'), share: $('tm-share'), shareBox: $('tm-sharebox'),
+    copy: $('tm-copy'), wa: $('tm-wa'), fb: $('tm-fb'), x: $('tm-x'), mail: $('tm-mail'), shared: $('tm-shared') };
   const baseTitle = document.title;
+  const idleHint = matchMedia('(pointer:coarse)').matches ? 'Tap Start to begin' : 'Press Start or the space bar';
+  el.sub.textContent = idleHint;
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
     set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* storage unavailable */ } } };
 
@@ -23,6 +27,16 @@ function init(app) {
   if (q.get('label')) el.name.value = q.get('label').slice(0, 40);
   el.sound.value = store.get('tm-sound') || 'chime';
   el.repeat.checked = store.get('tm-repeat') !== '0';
+  el.startSound.checked = store.get('tm-startsound') !== '0';
+  let muted = store.get('tm-muted') === '1';
+  function setMuted(v) {
+    muted = v;
+    store.set('tm-muted', v ? '1' : '0');
+    el.mute.setAttribute('aria-pressed', String(v));
+    el.muteI.textContent = v ? '🔇' : '🔊';
+    el.muteT.textContent = v ? 'Muted' : 'Sound on';
+    if (v && ctx) { try { ctx.suspend(); } catch { /* ignore */ } } else if (!v && ctx) { try { ctx.resume(); } catch { /* ignore */ } }
+  }
 
   function render() {
     const ms = running ? remainingMs(endAt, Date.now()) : remaining;
@@ -39,8 +53,10 @@ function init(app) {
     if (running) return;
     if (remaining <= 0) remaining = total * 1000;
     unlockAudio();
+    const fresh = remaining === total * 1000;
     endAt = Date.now() + remaining;
     running = true;
+    if (el.startSound.checked) playStart(fresh);
     el.start.textContent = 'Pause';
     el.sub.textContent = `Ends at ${finishTime(Date.now(), remaining / 1000)}`;
     app.classList.add('is-running');
@@ -65,7 +81,7 @@ function init(app) {
     running = false; clearInterval(tick); cancelAnimationFrame(raf);
     remaining = total * 1000;
     el.start.textContent = 'Start';
-    el.sub.textContent = 'Press Start or the space bar';
+    el.sub.textContent = idleHint;
     app.classList.remove('is-running', 'is-done');
     el.done.hidden = true;
     releaseWakeLock();
@@ -122,9 +138,16 @@ function init(app) {
     g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + dur + 0.05);
   }
+  // Short rising two-note cue on start, a single soft note on resume.
+  function playStart(fresh) {
+    if (muted) return;
+    unlockAudio(); if (!ctx) return;
+    if (fresh) { tone(660, 0, 0.16, 'sine', 0.25); tone(990, 0.13, 0.22, 'sine', 0.25); }
+    else tone(880, 0, 0.14, 'sine', 0.2);
+  }
   function playAlarm() {
     const kind = el.sound.value;
-    if (kind === 'none') return;
+    if (kind === 'none' || muted) return;
     unlockAudio(); if (!ctx) return;
     if (kind === 'beep') [0, 0.25, 0.5, 0.75].forEach((s) => tone(880, s, 0.18, 'square', 0.15));
     else if (kind === 'bell') [0, 0.9].forEach((s) => { tone(660, s, 1.6, 'triangle', 0.5); tone(1320, s, 1.2, 'sine', 0.15); });
@@ -150,7 +173,7 @@ function init(app) {
   el.full.addEventListener('click', toggleFull);
   el.stop.addEventListener('click', () => { stopAlarm(); el.done.hidden = true; app.classList.remove('is-done'); reset(); });
   el.again.addEventListener('click', () => { reset(); start(); });
-  el.test.addEventListener('click', () => { unlockAudio(); playAlarm(); });
+  el.test.addEventListener('click', () => { unlockAudio(); if (muted) setMuted(false); playAlarm(); });
   el.sound.addEventListener('change', () => store.set('tm-sound', el.sound.value));
   el.repeat.addEventListener('change', () => store.set('tm-repeat', el.repeat.checked ? '1' : '0'));
   el.name.addEventListener('input', render);
@@ -161,21 +184,53 @@ function init(app) {
     el.set.setAttribute('aria-invalid', ok ? 'false' : 'true');
   });
   app.querySelectorAll('.tm-preset').forEach((b) => b.addEventListener('click', () => setDuration(Number(b.dataset.sec))));
-  el.link.addEventListener('click', async () => {
-    const u = new URL(location.href.split('?')[0]);
+  function shareUrl() {
+    const u = new URL(location.href.split('?')[0].split('#')[0]);
     if (total !== Number(app.dataset.seconds)) u.searchParams.set('t', formatClock(total));
     if (el.name.value.trim()) u.searchParams.set('label', el.name.value.trim());
-    try { await navigator.clipboard.writeText(u.toString()); el.copied.textContent = 'Link copied'; }
-    catch { el.copied.textContent = u.toString(); }
+    return u.toString();
+  }
+  function shareText() {
+    const what = el.name.value.trim() ? `${el.name.value.trim()} timer (${formatClock(total)})` : `${formatClock(total)} timer`;
+    return `Free online ${what} with alarm`;
+  }
+  function fillShareLinks() {
+    const url = encodeURIComponent(shareUrl()), text = encodeURIComponent(shareText());
+    el.wa.href = `https://wa.me/?text=${text}%20${url}`;
+    el.fb.href = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+    el.x.href = `https://twitter.com/intent/tweet?text=${text}&url=${url}`;
+    el.mail.href = `mailto:?subject=${text}&body=${text}%3A%20${url}`;
+  }
+  el.share.addEventListener('click', async () => {
+    // Phones and some desktops: the device's own share sheet.
+    if (navigator.share && matchMedia('(pointer:coarse)').matches) {
+      try { await navigator.share({ title: document.title, text: shareText(), url: shareUrl() }); return; }
+      catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    const open = el.shareBox.hidden;
+    if (open) fillShareLinks();
+    el.shareBox.hidden = !open;
+    el.share.setAttribute('aria-expanded', String(open));
+    el.shared.textContent = '';
   });
+  el.copy.addEventListener('click', async () => {
+    const u = shareUrl();
+    try { await navigator.clipboard.writeText(u); el.shared.textContent = 'Link copied.'; }
+    catch { el.shared.textContent = u; }
+  });
+  el.mute.addEventListener('click', () => setMuted(!muted));
+  el.startSound.addEventListener('change', () => store.set('tm-startsound', el.startSound.checked ? '1' : '0'));
+  el.name.addEventListener('input', () => { if (!el.shareBox.hidden) fillShareLinks(); });
   document.addEventListener('keydown', (e) => {
     if (e.target.closest('input, select, textarea, button, summary') || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.code === 'Space') { e.preventDefault(); running ? pause() : start(); }
     else if (e.key === 'r' || e.key === 'R') reset();
     else if (e.key === 'f' || e.key === 'F') toggleFull();
+    else if (e.key === 'm' || e.key === 'M') setMuted(!muted);
     else if (e.key === '+' || e.key === '=') addMinute(1);
     else if (e.key === '-' || e.key === '_') addMinute(-1);
   });
 
+  setMuted(muted);
   render();
 }

@@ -26,6 +26,19 @@ export function timerWidget({ seconds, name }) {
     <button type="button" class="btn ghost" id="tm-reset" aria-keyshortcuts="R">Reset</button>
     <button type="button" class="btn ghost" id="tm-plus" aria-keyshortcuts="+">+1 min</button>
     <button type="button" class="btn ghost" id="tm-full" aria-keyshortcuts="F">Full screen</button>
+    <button type="button" class="btn ghost tm-icon" id="tm-mute" aria-pressed="false" aria-keyshortcuts="M" title="Mute (M)"><span aria-hidden="true" id="tm-mute-i">🔊</span><span id="tm-mute-t">Sound on</span></button>
+    <button type="button" class="btn ghost tm-icon" id="tm-share" aria-expanded="false" aria-controls="tm-sharebox"><span aria-hidden="true">↗</span>Share</button>
+  </div>
+  <div class="tm-sharebox" id="tm-sharebox" hidden>
+    <p class="small muted" style="margin:0 0 8px">Share this timer. Your custom time and label are included in the link.</p>
+    <div class="btn-row" style="justify-content:center;margin:0">
+      <button type="button" class="btn small" id="tm-copy">Copy link</button>
+      <a class="btn ghost small" id="tm-wa" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn ghost small" id="tm-fb" target="_blank" rel="noopener">Facebook</a>
+      <a class="btn ghost small" id="tm-x" target="_blank" rel="noopener">X</a>
+      <a class="btn ghost small" id="tm-mail">Email</a>
+    </div>
+    <p class="small" id="tm-shared" aria-live="polite" style="margin:8px 0 0"></p>
   </div>
   <div class="tm-done" id="tm-done" role="alert" hidden>
     <strong>Time’s up!</strong>
@@ -42,11 +55,10 @@ export function timerWidget({ seconds, name }) {
     </div>
     <div class="btn-row">
       <label class="tm-check"><input type="checkbox" id="tm-repeat" checked> Repeat alarm until stopped</label>
+      <label class="tm-check"><input type="checkbox" id="tm-startsound" checked> Sound when the timer starts</label>
       <button type="button" class="btn ghost small" id="tm-test">Test sound</button>
-      <button type="button" class="btn ghost small" id="tm-link">Copy link to this timer</button>
-      <span class="small muted" id="tm-copied" aria-live="polite"></span>
     </div>
   </details>
-  <p class="tm-keys small muted">Shortcuts: <kbd>Space</kbd> start/pause · <kbd>R</kbd> reset · <kbd>F</kbd> full screen · <kbd>+</kbd>/<kbd>−</kbd> add or remove a minute</p>
+  <p class="tm-keys small muted">Shortcuts: <kbd>Space</kbd> start/pause · <kbd>R</kbd> reset · <kbd>F</kbd> full screen · <kbd>M</kbd> mute · <kbd>+</kbd>/<kbd>−</kbd> add or remove a minute</p>
 </div>`;
 }
