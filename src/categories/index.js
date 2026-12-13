@@ -188,6 +188,75 @@ export const categories = [
     ],
   },
   {
+    slug: 'mortgage-calculators',
+    navLabel: 'Mortgage & Loans',
+    name: 'Mortgage and Loan Calculators',
+    title: 'Mortgage and Loan Calculators: Blended Rates, Refinancing and More',
+    description: 'Free mortgage and loan calculators that show their formulas: blended interest rates, refinance comparisons and the true cost of borrowing.',
+    intro: 'Compare loans on the numbers that matter: interest cost, monthly payment and total cost over time. Each calculator explains its formula, so you can check a lender’s quote yourself.',
+    content: `
+<h2>Borrowing decisions are interest-rate decisions</h2>
+<p>For most households, a mortgage is the largest debt they will ever take on, and small differences in rate add up to large sums. On a $350,000 balance, one percentage point is about $3,500 of interest in the first year alone. The calculators in this section help you compare borrowing options on a like-for-like basis. They use standard amortisation and weighted-average maths and show every formula, so you can understand an offer before you sign it.</p>
+
+<h2>Key ideas behind every loan comparison</h2>
+<h3>Interest rate vs. APR</h3>
+<p>The <strong>interest rate</strong> is what the lender charges on the balance. The <strong>annual percentage rate (APR)</strong> folds in certain fees and points, so it is usually higher and is the better number for comparing offers from different lenders. When you compare loans, check whether you are looking at rates or APRs, and compare like with like.</p>
+<h3>Amortisation</h3>
+<p>Most mortgages and installment loans are <em>amortising</em>: each payment covers that month's interest first, and the rest reduces the balance. Early payments are mostly interest, later payments mostly principal. The standard payment formula is:</p>
+<div class="formula">Monthly payment = balance × i ÷ (1 − (1 + i)^−n)
+where i = annual rate ÷ 12 and n = number of monthly payments</div>
+<p>A $200,000 loan at 6% over 30 years costs $1,199.10 a month. That formula sits behind every payment figure in this section.</p>
+<h3>Term length</h3>
+<p>A longer term lowers the monthly payment but raises total interest, because the balance stays high for longer. Refinancing into a new 30-year loan can make a payment look cheaper while costing more over the life of the debt. Always compare both the monthly payment and the total interest.</p>
+<p>For example, the same $200,000 at 6% costs $1,687.71 a month over 15 years instead of $1,199.10 over 30, but total interest falls from about $231,676 to about $103,788.</p>
+<h3>Blended rates</h3>
+<p>When you hold more than one loan, such as a first mortgage and a home equity line of credit, the <strong>blended rate</strong> is the balance-weighted average of their rates. It is the fairest single number to compare against a refinance that would replace them all. Our <a href="/blended-rate-calculator">blended rate calculator</a> works it out for up to eight loans.</p>
+
+<h2>HELOC, home equity loan or cash-out refinance?</h2>
+<p>Homeowners who need cash usually choose between three routes:</p>
+<div class="table-scroll"><table><thead><tr><th>Option</th><th>How it works</th><th>Rate type</th><th>Best when</th></tr></thead><tbody>
+<tr><td>Home equity line of credit (HELOC)</td><td>A revolving line secured on your home that you draw and repay</td><td>Usually variable</td><td>You have a low first-mortgage rate and need flexible amounts</td></tr>
+<tr><td>Home equity loan</td><td>A lump-sum second mortgage repaid in fixed instalments</td><td>Often fixed</td><td>You need a known amount and want predictable payments</td></tr>
+<tr><td>Cash-out refinance</td><td>A new, larger first mortgage that pays off the old one and gives you the difference</td><td>Fixed or adjustable</td><td>Today's rate is close to or below your current rate</td></tr>
+</tbody></table></div>
+<p>The deciding question is usually whether replacing your existing mortgage rate is worth it. If your first mortgage carries a low rate, a cash-out refinance re-prices the <em>whole</em> balance at today's rate. A second loan only re-prices the new money. A blended-rate comparison shows which costs less interest, and closing costs and terms complete the picture.</p>
+
+<h2>Costs beyond the interest rate</h2>
+<ul>
+<li><strong>Closing costs:</strong> appraisal, origination and title fees can run to thousands of dollars on a refinance or home equity loan. Divide them by your monthly saving to estimate the break-even point.</li>
+<li><strong>Property taxes and insurance:</strong> many mortgage payments include escrow for these. Our <a href="/property-tax-calculator">property tax calculator</a> estimates the tax part.</li>
+<li><strong>Variable-rate risk:</strong> a HELOC that looks cheap today can become expensive if rates rise. Test a higher rate before relying on the savings.</li>
+<li><strong>Your home is the collateral:</strong> secured loans carry the risk of foreclosure if payments are missed, so borrow only what you can comfortably repay.</li>
+</ul>
+
+<h2>Our mortgage and loan tools</h2>
+<div class="table-scroll"><table><thead><tr><th>Question</th><th>Tool</th><th>What you get</th></tr></thead><tbody>
+<tr><td>What is my overall rate across several loans?</td><td><a href="/blended-rate-calculator">Blended rate calculator</a></td><td>Weighted average rate and first-year interest</td></tr>
+<tr><td>Is a cash-out refinance cheaper than adding a HELOC?</td><td><a href="/blended-rate-calculator">Blended rate calculator</a>, comparison field</td><td>First-year interest difference</td></tr>
+<tr><td>Should I consolidate debts into one loan?</td><td><a href="/blended-rate-calculator">Blended rate calculator</a></td><td>Your current weighted rate to compare with the offer</td></tr>
+</tbody></table></div>
+
+<h2>A sensible way to compare loan offers</h2>
+<ol>
+<li><strong>List what you owe now:</strong> each balance, rate and remaining term.</li>
+<li><strong>Find your blended rate</strong> so you know the number a new loan has to beat.</li>
+<li><strong>Get written quotes</strong> with the APR and an itemised list of closing costs.</li>
+<li><strong>Compare three things:</strong> first-year interest, monthly payment, and total interest over the time you expect to keep the loan.</li>
+<li><strong>Stress-test variable rates</strong> by re-running the numbers at a rate one or two points higher.</li>
+</ol>
+<p>The Consumer Financial Protection Bureau publishes free, plain-English guides to HELOCs, home equity loans and refinancing that are worth reading before you apply.</p>
+
+<h2>How we build these calculators</h2>
+<p>Loan maths is well established: weighted averages and the standard amortisation formula. We test each calculator against textbook examples before publishing and show the formula on every page. Where a rule depends on regulation, we link to official sources such as the CFPB. See our <a href="/editorial-policy">editorial policy</a> for how pages are reviewed.</p>
+<p class="small muted">These calculators are educational and do not replace a lender’s official Loan Estimate or advice from a qualified professional.</p>`,
+    faqs: [
+      { q: 'What is the best way to compare two mortgage offers?', a: 'Compare APRs, which include certain fees, plus the monthly payment and the total interest over the time you expect to keep the loan. Get closing costs in writing.' },
+      { q: 'What is a blended mortgage rate?', a: 'The balance-weighted average rate across a first mortgage and any second mortgage or HELOC. It is the rate a single refinance would need to beat.' },
+      { q: 'Does a longer loan term save money?', a: 'It lowers the monthly payment but usually increases total interest, because the balance is repaid more slowly.' },
+      { q: 'Are HELOC rates fixed?', a: 'Usually not. Most HELOCs have variable rates, though some let you lock part of the balance at a fixed rate, typically a higher one.' },
+    ],
+  },
+  {
     slug: 'tax-calculators',
     navLabel: 'Tax',
     name: 'Tax Calculators',
@@ -232,7 +301,11 @@ export const categories = [
 <tr><td>How do assessment ratios and exemptions change my bill?</td><td><a href="/property-tax-calculator">Property tax calculator</a></td><td>Assessed value and taxable value</td></tr>
 <tr><td>My rate is in mills. What does that mean?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, mills mode</td><td>Automatic mills-to-percent conversion</td></tr>
 <tr><td>Is my tax high or low?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, comparison</td><td>Your effective rate vs. the US average</td></tr>
+<tr><td>Is a muni bond or Treasury better than a taxable bond for me?</td><td><a href="/tax-equivalent-yield-calculator">Tax-equivalent yield calculator</a></td><td>The taxable yield needed to match it after tax</td></tr>
 </tbody></table></div>
+
+<h2>Taxes on investment income</h2>
+<p>Tax also decides which investments pay best. Municipal bond interest is generally free of federal income tax, Treasury interest is free of state income tax, and high earners pay an extra 3.8% net investment income tax on taxable interest. Comparing yields without adjusting for tax can point you to the wrong choice. Our <a href="/tax-equivalent-yield-calculator">tax-equivalent yield calculator</a> converts a tax-advantaged yield into the taxable yield that would match it.</p>
 
 <h2>Keeping tax pages current</h2>
 <p>Tax figures change. Local rates are reset every year, exemption amounts are adjusted and national studies are updated when new Census data is released. Every tax calculator on this site has a review date. When a source publishes new data, we update the figures, note the change and refresh the page’s last-updated date. If you spot something out of date, please <a href="/contact">tell us</a>. Corrections are a priority, as our <a href="/editorial-policy">editorial policy</a> explains.</p>

@@ -176,3 +176,14 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .breakdown-bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:12px 0 6px;background:#eeece4}
 .breakdown-bar span{display:block;height:100%}
 [hidden]{display:none!important}
+.tc-table .affix input{padding-left:26px}
+.tc-table .affix.post input{padding-left:8px;padding-right:30px}
+.br-table{min-width:520px}
+@media (max-width:600px){
+  .br-table{min-width:0}
+  .br-table thead{display:none}
+  .br-table,.br-table tbody{display:block}
+  .br-table tr{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .br-table td{border:0;padding:0}
+  .br-table td:first-child{grid-column:1/-1}
+}

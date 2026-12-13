@@ -8,6 +8,10 @@
   "annuity payment calculator": "annuity-calculator",
   "annuity payout calculator": "annuity-calculator",
   "assessed value calculator": "property-tax-calculator",
+  "blended interest rate calculator": "blended-rate-calculator",
+  "blended mortgage rate calculator": "blended-rate-calculator",
+  "blended rate calculator": "blended-rate-calculator",
+  "blended rate mortgage calculator": "blended-rate-calculator",
   "coast fi calculator": "coast-fire-calculator",
   "coast fire calc": "coast-fire-calculator",
   "coast fire calculator for couples": "coast-fire-calculator",
@@ -29,6 +33,7 @@
   "how to calculate property tax": "property-tax-calculator",
   "mill rate calculator": "property-tax-calculator",
   "monthly property tax": "property-tax-calculator",
+  "municipal bond tax equivalent yield calculator": "tax-equivalent-yield-calculator",
   "net pay calculator": "paycheck-calculator",
   "paycheck calculator": "paycheck-calculator",
   "paycheck tax calculator": "paycheck-calculator",
@@ -40,6 +45,10 @@
   "sat score calculator": "sat-score-calculator",
   "sat score range": "sat-score-calculator",
   "take home pay calculator": "paycheck-calculator",
+  "tax equivalent yield calculator": "tax-equivalent-yield-calculator",
+  "tax equivalent yield formula": "tax-equivalent-yield-calculator",
+  "tax equivalent yield": "tax-equivalent-yield-calculator",
+  "taxable equivalent yield calculator": "tax-equivalent-yield-calculator",
   "time card calculator overtime": "time-card-calculator",
   "time card calculator with lunch": "time-card-calculator",
   "time card calculator": "time-card-calculator",
@@ -54,5 +63,6 @@
   "virginia payroll calculator": "paycheck-calculator/virginia",
   "virginia salary calculator": "paycheck-calculator/virginia",
   "virginia take home pay calculator": "paycheck-calculator/virginia",
-  "weekly time card calculator": "time-card-calculator"
+  "weekly time card calculator": "time-card-calculator",
+  "weighted average interest rate calculator": "blended-rate-calculator"
 }
