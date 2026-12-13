@@ -20,7 +20,7 @@ export default {
   h1: '25 Minute Timer',
   lede: 'Press Start for a 25 minute countdown, the classic length of a Pomodoro-style focus session. When the alarm rings, take a short break, then start again.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/15-minute-timer', 'timers/2-minute-timer', 'time-card-calculator'],
+  related: ['timers/15-minute-timer', 'timers/45-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 1500, name: '25 Minute Timer' }),
   content: `
 <h2>How to use the 25 minute timer</h2>

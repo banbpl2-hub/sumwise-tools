@@ -19,18 +19,18 @@ cluster shares one volume; do not add variant volumes together.
 | 2026-12-13 | /timers/15-minute-timer | 15 minute timer (450,000 / 18) | 550,000 |
 | 2026-12-13 | /timers/2-minute-timer | 2 minute timer (201,000 / 29) | 301,000 |
 | 2026-12-13 | /timers/25-minute-timer | 25 minute timer (74,000 / 25) | 110,000 |
+| 2026-12-14 | /timers/45-minute-timer | 45 minute timer (40,500 / 27) | 60,500 |
+| 2026-12-14 | /timers/30-minute-timer | timer 30 minutes (60,500 / 28); "30 minute timer" (KD 51) is a secondary | 368,000 |
+| 2026-12-14 | /timers/8-minute-timer | 8 minute timer (60,500 / 29, checked 2026-12-14) | 90,500 |
 
 ## Queue (build top to bottom, 3 a day)
 
-Status: `todo` → `built YYYY-MM-DD`. Check the primary's Semrush KD before building any row marked
+Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Check the primary's Semrush KD before building any row marked
 "unverified"; if it is above 29, move the row to "Blocked".
 
 | # | Page slug | Primary keyword | Semrush vol / KD | OpenSEO vol / KD | Cluster variants seen in data | Status |
 |---|---|---|---|---|---|---|
-| 1 | timers/45-minute-timer | 45 minute timer | 40,500 / 27 | 60,500 / 0 | 45 minutes timer, timer 45 minutes, timer for 45 minutes | todo |
-| 2 | timers/30-minute-timer | timer 30 minutes | 60,500 / 28 | 368,000 / 0 | 30 minute timer (Semrush KD 51, harder), 30 minutes timer, 30min timer, timer 30min, timer for 30 minutes, time for 30 minutes, set a timer for 30 minutes, set a 30 minute timer, set timer for 30 minutes, set timer 30 minutes, timer thirty minutes, 30 minutes | todo |
-| 3 | timers/8-minute-timer | 8 minute timer | unverified | 90,500 / 0 | 8 minutes timer, eight minute timer, eight minutes timer, timer 8 minutes, timer 8 minute, timer for 8 minutes, time 8 minutes, timer eight minutes, set a timer for 8 minutes | todo |
-| 4 | timers/7-minute-timer | 7 minute timer | unverified | 90,500 / 0 | 7 minutes timer, seven minutes timer, timer 7 minutes | todo |
+| 4 | timers/7-minute-timer | 7 minute timer | 60,500 / 20 (2026-12-14) | 90,500 / 0 | 7 minutes timer, seven minutes timer, timer 7 minutes | todo |
 | 5 | timers/6-minute-timer | 6 minute timer | unverified | 74,000 / 0 | 6-minute timer, timer 6 minutes, timer 6 minute, timer for 6 minutes, time 6 minutes, time for 6 minutes | todo |
 | 6 | timers/12-minute-timer | 12 minute timer | unverified | 60,500 / 0 | 12 minutes timer, twelve minute timer, timer 12 minute, timer 12 minutes | todo |
 | 7 | timers/40-minute-timer | 40 minute timer | unverified | 60,500 / 0 | 40 minutes timer, 40-minute timer, timer 40 minute, timer 40 minutes, timer for 40 minute, timer for 40 minutes, timer : 40 minutes | todo |

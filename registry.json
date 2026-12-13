@@ -246,6 +246,54 @@
     "description": "Free 25 minute timer with alarm for Pomodoro-style study and work sessions. One-click start, full screen, custom sounds and a 5 minute break preset."
   },
   {
+    "type": "tool",
+    "name": "30 Minute Timer",
+    "url": "/timers/30-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "timer 30 minutes",
+    "secondaryKeywords": "30 minute timer; 30 minutes timer; 30min timer; timer 30min; 30 min timer; timer for 30 minutes; time for 30 minutes; set a timer for 30 minutes; set a 30 minute timer; set timer for 30 minutes; set timer 30 minutes; timer thirty minutes; thirty minute timer; half hour timer; 30 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "review": "stable",
+    "words": 686,
+    "title": "Timer 30 Minutes: Free Half Hour Countdown With Alarm",
+    "description": "Timer 30 minutes: a free half hour countdown with alarm. One click to start, accurate in background tabs, full screen and silent mode. No app or sign-up needed."
+  },
+  {
+    "type": "tool",
+    "name": "45 Minute Timer",
+    "url": "/timers/45-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "45 minute timer",
+    "secondaryKeywords": "45 minutes timer; timer 45 minutes; timer for 45 minutes; time for 45 minutes; forty five minute timer; set a timer for 45 minutes; set a 45 minute timer; set timer for 45 minutes; 45 min timer; 45 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "review": "stable",
+    "words": 776,
+    "title": "45 Minute Timer: Free Countdown for Classes and Workouts",
+    "description": "Free 45 minute timer with alarm. Start a three-quarter-hour countdown for a lesson, study block, gym session or bake. Full screen, custom sounds, no sign-up."
+  },
+  {
+    "type": "tool",
+    "name": "8 Minute Timer",
+    "url": "/timers/8-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "8 minute timer",
+    "secondaryKeywords": "8 minutes timer; eight minute timer; eight minutes timer; timer 8 minutes; timer 8 minute; timer for 8 minutes; time 8 minutes; time for 8 minutes; timer eight minutes; set a timer for 8 minutes; set timer 8 minutes; 8 min timer; 8 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "review": "stable",
+    "words": 666,
+    "title": "8 Minute Timer: Free Eight Minute Countdown With Alarm",
+    "description": "Free 8 minute timer with alarm. Run an eight minute countdown for interval training, a class warm-up, timed writing or cooking. Big digits, no sign-up."
+  },
+  {
     "type": "category",
     "name": "Retirement and FIRE Calculators",
     "url": "/retirement-calculators",
@@ -315,7 +363,7 @@
     "status": "built – awaiting deploy",
     "words": 1306,
     "title": "Online Timers: Free Countdown Timers With Alarm",
-    "description": "Free online countdown timers with alarm: 5, 10 and 15 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up."
+    "description": "Free online countdown timers with alarm: 15, 30 and 45 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up."
   },
   {
     "type": "page",

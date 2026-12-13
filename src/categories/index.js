@@ -325,7 +325,7 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
     navLabel: 'Timers',
     name: 'Online Timers',
     title: 'Online Timers: Free Countdown Timers With Alarm',
-    description: 'Free online countdown timers with alarm: 5, 10 and 15 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up.',
+    description: 'Free online countdown timers with alarm: 15, 30 and 45 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up.',
     intro: 'Free countdown timers that start with one click, stay accurate in a background tab and ring a clear alarm when time is up. Full screen mode, big digits and keyboard shortcuts make them easy to use in a classroom, a meeting, a kitchen or a gym.',
     relatedTitle: 'Related timers and tools',
     browseLabel: 'Browse all online timers',
@@ -363,7 +363,7 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
 <p>If you are trying to build a habit, start shorter than you think you need. A five-minute timer feels easy to begin, and once you have started, it is often easy to keep going. If you are trying to limit something, such as screen time or a meeting that tends to overrun, set the timer before you start and agree in advance what happens when it rings.</p>
 
 <h2>Timers for focus and productivity</h2>
-<p>Working in timed blocks is one of the most widely used productivity techniques. The best known is the <strong>Pomodoro Technique</strong>, created by Francesco Cirillo in the late 1980s. It uses 25 minutes of focused work followed by a five-minute break, with a longer break after four rounds. The point is not the exact number. A visible deadline makes it easier to start, discourages switching between tasks and builds in regular rest. Many people adapt the idea with 15, 45 or 50 minute work blocks depending on the task and their attention span.</p>
+<p>Working in timed blocks is one of the most widely used productivity techniques. The best known is the <strong>Pomodoro Technique</strong>, created by Francesco Cirillo in the late 1980s. It uses 25 minutes of focused work followed by a five-minute break, with a longer break after four rounds. The point is not the exact number. A visible deadline makes it easier to start, discourages switching between tasks and builds in regular rest. Many people adapt the idea with <a href="/timers/15-minute-timer">15</a>, <a href="/timers/45-minute-timer">45</a> or 50 minute work blocks depending on the task and their attention span.</p>
 <p>A few practical tips make timed work more effective:</p>
 <ol>
 <li><strong>Decide the task before you start the clock.</strong> Write it down in one line.</li>
