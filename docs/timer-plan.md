@@ -22,6 +22,9 @@ cluster shares one volume; do not add variant volumes together.
 | 2026-12-14 | /timers/45-minute-timer | 45 minute timer (40,500 / 27) | 60,500 |
 | 2026-12-14 | /timers/30-minute-timer | timer 30 minutes (60,500 / 28); "30 minute timer" (KD 51) is a secondary | 368,000 |
 | 2026-12-14 | /timers/8-minute-timer | 8 minute timer (60,500 / 29, checked 2026-12-14) | 90,500 |
+| 2026-12-15 | /timers/7-minute-timer | 7 minute timer (60,500 / 20, checked 2026-12-14) | 90,500 |
+| 2026-12-15 | /timers/6-minute-timer | 6 minute timer (Semrush: KD unverified (OpenSEO 0); Semrush had no API units on 2026-12-15) | 74,000 |
+| 2026-12-15 | /timers/12-minute-timer | 12 minute timer (Semrush: KD unverified (OpenSEO 0); Semrush had no API units on 2026-12-15) | 60,500 |
 
 ## Queue (build top to bottom, 3 a day)
 
@@ -30,9 +33,6 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 
 | # | Page slug | Primary keyword | Semrush vol / KD | OpenSEO vol / KD | Cluster variants seen in data | Status |
 |---|---|---|---|---|---|---|
-| 4 | timers/7-minute-timer | 7 minute timer | 60,500 / 20 (2026-12-14) | 90,500 / 0 | 7 minutes timer, seven minutes timer, timer 7 minutes | todo |
-| 5 | timers/6-minute-timer | 6 minute timer | unverified | 74,000 / 0 | 6-minute timer, timer 6 minutes, timer 6 minute, timer for 6 minutes, time 6 minutes, time for 6 minutes | todo |
-| 6 | timers/12-minute-timer | 12 minute timer | unverified | 60,500 / 0 | 12 minutes timer, twelve minute timer, timer 12 minute, timer 12 minutes | todo |
 | 7 | timers/40-minute-timer | 40 minute timer | unverified | 60,500 / 0 | 40 minutes timer, 40-minute timer, timer 40 minute, timer 40 minutes, timer for 40 minute, timer for 40 minutes, timer : 40 minutes | todo |
 | 8 | timers/30-second-timer | 30 second timer | unverified | 135,000 / 0 | thirty second timer | todo |
 | 9 | timers/9-minute-timer | 9 minute timer | unverified | 40,500 / 0 | nine minute timer, timer 9 minutes | todo |

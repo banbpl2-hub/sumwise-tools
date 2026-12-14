@@ -21,7 +21,7 @@ export default {
   h1: '15 Minute Timer',
   lede: 'Press Start for a 15 minute countdown that rings when time is up. It stays accurate in a background tab, goes full screen for a classroom or meeting, and lets you add a minute without starting over.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/25-minute-timer', 'timers/2-minute-timer', 'time-card-calculator'],
+  related: ['timers/12-minute-timer', 'timers/25-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 900, name: '15 Minute Timer' }),
   content: `
 <h2>How to use this 15 minute timer</h2>

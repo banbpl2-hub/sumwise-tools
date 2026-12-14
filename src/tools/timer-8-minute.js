@@ -21,7 +21,7 @@ export default {
   h1: '8 Minute Timer',
   lede: 'Press Start for an eight minute countdown with an alarm at zero. It is a good fit for two rounds of interval training, a classroom warm-up, a timed writing exercise or a pan on the stove.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/2-minute-timer', 'timers/15-minute-timer', 'time-card-calculator'],
+  related: ['timers/7-minute-timer', 'timers/2-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 480, name: '8 Minute Timer' }),
   content: `
 <h2>How the 8 minute timer works</h2>
