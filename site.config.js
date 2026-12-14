@@ -3,10 +3,11 @@
 // in page files.
 // ─────────────────────────────────────────────────────────────
 export default {
-  // Brand name is a PLACEHOLDER. Check domain + trademark before launch.
-  name: 'Sumwise',
-  tagline: 'Free, transparent money calculators',
-  // Production URL, no trailing slash. Used for canonical tags,
+  // Brand chosen 2026-12-14. Domain planned: tallyandtick.com (not bought yet).
+  name: 'Tally & Tick',
+  tagline: 'Free, transparent calculators and online timers',
+  // Production URL, no trailing slash. Change to https://www.tallyandtick.com once the domain is connected.
+  // Used for canonical tags,
   // sitemap and Open Graph. Must match the live domain exactly.
   url: 'https://www.example.com',
   locale: 'en_US',

@@ -367,12 +367,12 @@
   },
   {
     "type": "page",
-    "name": "About Sumwise",
+    "name": "About Tally & Tick",
     "url": "/about",
     "status": "built – awaiting deploy",
-    "words": 263,
-    "title": "About Sumwise",
-    "description": "Sumwise builds free, transparent financial calculators for people in the US, UK, Canada and Australia. Learn who we are and how we work."
+    "words": 283,
+    "title": "About Tally & Tick",
+    "description": "Tally & Tick builds free, transparent calculators and online timers for people in the US, UK, Canada and Australia. Learn who we are and how we work."
   },
   {
     "type": "page",
@@ -381,25 +381,25 @@
     "status": "built – awaiting deploy",
     "words": 136,
     "title": "Contact Us",
-    "description": "Contact the Sumwise team to report a calculation error, suggest a new calculator or ask a question."
+    "description": "Contact the Tally & Tick team to report a calculation error, suggest a new calculator or ask a question."
   },
   {
     "type": "page",
     "name": "Editorial Policy",
     "url": "/editorial-policy",
     "status": "built – awaiting deploy",
-    "words": 352,
+    "words": 354,
     "title": "Editorial Policy",
-    "description": "How Sumwise researches, builds, tests, reviews and corrects its financial calculators and guides."
+    "description": "How Tally & Tick researches, builds, tests, reviews and corrects its financial calculators and guides."
   },
   {
     "type": "page",
     "name": "Disclaimer",
     "url": "/disclaimer",
     "status": "built – awaiting deploy",
-    "words": 256,
+    "words": 259,
     "title": "Disclaimer",
-    "description": "Important information about the limits of Sumwise calculators and content. Results are estimates, not professional advice."
+    "description": "Important information about the limits of Tally & Tick calculators and content. Results are estimates, not professional advice."
   },
   {
     "type": "page",
@@ -408,15 +408,15 @@
     "status": "built – awaiting deploy",
     "words": 407,
     "title": "Privacy Policy",
-    "description": "How Sumwise handles personal data, cookies, analytics and advertising, and the privacy choices available to you."
+    "description": "How Tally & Tick handles personal data, cookies, analytics and advertising, and the privacy choices available to you."
   },
   {
     "type": "page",
     "name": "Terms and Conditions",
     "url": "/terms",
     "status": "built – awaiting deploy",
-    "words": 244,
+    "words": 247,
     "title": "Terms and Conditions",
-    "description": "The terms and conditions that apply when you use Sumwise and its free online financial calculators."
+    "description": "The terms and conditions that apply when you use Tally & Tick and its free online financial calculators."
   }
 ]

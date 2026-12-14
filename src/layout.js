@@ -43,7 +43,7 @@ function header(activePath) {
     `<li><a data-cat="${c.slug}" href="/${c.slug}"${activePath.startsWith('/' + c.slug) ? ' aria-current="page"' : ''}>${esc(c.navLabel)}</a></li>`).join('');
   return `<header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="${esc(config.name)} home"><span class="brand-mark" aria-hidden="true">Σ</span>${esc(config.name)}</a>
+    <a class="brand" href="/" aria-label="${esc(config.name)} home"><span class="brand-mark" aria-hidden="true">✓</span>${esc(config.name)}</a>
     <nav aria-label="Main"><ul class="nav">${links}</ul></nav>
   </div>
 </header>`;
@@ -55,10 +55,10 @@ function footer() {
   return `<footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="brand brand-footer"><span class="brand-mark" aria-hidden="true">Σ</span>${esc(config.name)}</p>
-      <p class="muted small">${esc(config.tagline)}. Every calculator shows its formula and assumptions. Results are estimates for education and planning, not financial, tax or legal advice.</p>
+      <p class="brand brand-footer"><span class="brand-mark" aria-hidden="true">✓</span>${esc(config.name)}</p>
+      <p class="muted small">${esc(config.tagline)}. Every calculator shows its formula and assumptions, and every timer runs free in your browser. Results are estimates for education and planning, not financial, tax or legal advice.</p>
     </div>
-    <div><p class="footer-h">Calculators</p><ul class="footer-links">${cats}</ul></div>
+    <div><p class="footer-h">Calculators &amp; timers</p><ul class="footer-links">${cats}</ul></div>
     <div><p class="footer-h">Company</p><ul class="footer-links">
       <li><a href="/about">About us</a></li><li><a href="/editorial-policy">Editorial policy</a></li><li><a href="/contact">Contact</a></li></ul></div>
     <div><p class="footer-h">Legal</p><ul class="footer-links">

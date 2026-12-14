@@ -1,4 +1,4 @@
-# Sumwise — financial calculator website
+# Tally & Tick — calculators and online timers (domain planned: tallyandtick.com)
 
 Static site, zero dependencies. Node 18+ only.
 

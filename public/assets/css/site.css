@@ -1,4 +1,4 @@
-/* Sumwise design system — light, editorial, numbers-first.
+/* Tally & Tick design system — light, editorial, numbers-first.
    No web fonts: system stacks keep LCP fast and avoid layout shift. */
 :root{
   --bg:#f7f6f1; --surface:#ffffff; --ink:#16191d; --ink-2:#3d4550; --muted:#6a727c;

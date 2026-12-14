@@ -6,9 +6,9 @@ const UPDATED = 'December 12, 2026';
 export const pages = [
   {
     slug: 'about', title: `About ${N}`, h1: `About ${N}`,
-    description: `${N} builds free, transparent financial calculators for people in the US, UK, Canada and Australia. Learn who we are and how we work.`,
+    description: `${N} builds free, transparent calculators and online timers for people in the US, UK, Canada and Australia. Learn who we are and how we work.`,
     body: `
-<p>${N} is a free library of financial calculators. We started it because many money calculators online are cluttered, hide their assumptions or quietly use outdated figures. We wanted tools that show their working.</p>
+<p>${N} is a free library of money calculators and online timers. The name says what we do: we <em>tally</em> the numbers and <em>tick</em> the clock. We started it because many money calculators online are cluttered, hide their assumptions or quietly use outdated figures. We wanted tools that show their working.</p>
 <h2>What we believe</h2>
 <ul>
 <li><strong>Show the formula.</strong> Every calculator explains its inputs, the math it uses and its limits, so you can check the result instead of taking it on trust.</li>
