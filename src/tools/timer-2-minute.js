@@ -21,7 +21,7 @@ export default {
   h1: '2 Minute Timer',
   lede: 'Press Start for a two minute countdown with a clear alarm at the end. Use it for brushing teeth, a short speech, a quick task or a rest between exercise sets.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/8-minute-timer', 'timers/15-minute-timer', 'time-card-calculator'],
+  related: ['timers/30-second-timer', 'timers/8-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 120, name: '2 Minute Timer' }),
   content: `
 <h2>How to use the 2 minute timer</h2>
