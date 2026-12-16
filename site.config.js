@@ -11,7 +11,7 @@ export default {
   // sitemap and Open Graph. Must match the live domain exactly.
   url: 'https://www.tallyandtick.com',
   locale: 'en_US',
-  contactEmail: 'hello@example.com',
+  contactEmail: 'hello@tallyandtick.com', // forwarded to the owner's Gmail via ImprovMX
 
   // Leave empty until you have the IDs. Nothing loads while blank.
   googleSiteVerification: '',      // Search Console HTML-tag value
