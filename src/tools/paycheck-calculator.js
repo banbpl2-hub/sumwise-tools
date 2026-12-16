@@ -22,7 +22,7 @@ export default {
 <h2>State paycheck calculators</h2>
 <p>Each state page uses that state's own withholding formula, explains its rules and has worked examples:</p>
 <div class="state-links"><a class="btn ghost small" href="/paycheck-calculator/alabama">Alabama</a><a class="btn ghost small" href="/paycheck-calculator/georgia">Georgia</a><a class="btn ghost small" href="/paycheck-calculator/utah">Utah</a><a class="btn ghost small" href="/paycheck-calculator/virginia">Virginia</a></div>
-<p>We add a state only after checking every rate against that state's tax department. If you live in a state without a wage income tax, such as Texas or Florida, choose "Federal only" above.</p>
+<p>We add a state only after checking every rate against that state's tax department. If you live in a state without a wage income tax, such as Florida or Washington, choose "Federal only" above. Texas has its own page: the <a href="/paycheck-calculator/texas">Texas paycheck calculator</a>.</p>
 
 <h2>How to use the paycheck calculator</h2>
 <ol>

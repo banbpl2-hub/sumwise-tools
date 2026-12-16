@@ -55,6 +55,22 @@
   },
   {
     "type": "tool",
+    "name": "CTR Calculator",
+    "url": "/ctr-calculator",
+    "category": "Marketing Calculators",
+    "primaryKeyword": "ctr calculator",
+    "secondaryKeywords": "click through rate calculator; click-through rate formula; how to calculate ctr; ctr formula",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "review": "stable",
+    "words": 745,
+    "title": "CTR Calculator: Click-Through Rate, CPC and CPM",
+    "description": "Free CTR calculator. Work out click-through rate from clicks and impressions, add ad spend for CPC and CPM, and see how many clicks you need to reach a target CTR."
+  },
+  {
+    "type": "tool",
     "name": "Alabama Paycheck Calculator",
     "url": "/paycheck-calculator/alabama",
     "category": "Payroll and Time Card Calculators",
@@ -84,6 +100,22 @@
     "words": 747,
     "title": "Georgia Paycheck Calculator 2027: Take-Home Pay After Tax",
     "description": "Free Georgia paycheck calculator. Estimate take-home pay after federal tax, Social Security, Medicare and Georgia’s flat 4.99% income tax, for salary or hourly pay."
+  },
+  {
+    "type": "tool",
+    "name": "Texas Paycheck Calculator",
+    "url": "/paycheck-calculator/texas",
+    "category": "Payroll and Time Card Calculators",
+    "primaryKeyword": "texas paycheck calculator",
+    "secondaryKeywords": "paycheck calculator texas; tx paycheck calculator; texas salary calculator; texas take home pay calculator; texas hourly paycheck calculator",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "review": "regulated",
+    "words": 875,
+    "title": "Texas Paycheck Calculator 2027: Take-Home Pay, No State Tax",
+    "description": "Free Texas paycheck calculator for 2027. Texas has no state income tax, so see take-home pay after federal tax, Social Security and Medicare for salary or hourly pay."
   },
   {
     "type": "tool",
@@ -129,7 +161,7 @@
     "published": "2026-12-12",
     "updated": "2026-12-12",
     "review": "regulated",
-    "words": 814,
+    "words": 823,
     "title": "Paycheck Calculator 2027: Salary and Hourly Take-Home Pay",
     "description": "Free 2027 paycheck calculator. See take-home pay after federal income tax, Social Security, Medicare, state tax and deductions, for salary or hourly pay."
   },
@@ -460,6 +492,18 @@
     "words": 1306,
     "title": "Online Timers: Free Countdown Timers With Alarm",
     "description": "Free online countdown timers with alarm: 15, 30 and 45 minute timers and more. Full screen, big digits, keyboard shortcuts and no sign-up."
+  },
+  {
+    "type": "category",
+    "name": "Marketing Calculators",
+    "url": "/marketing-calculators",
+    "category": "Marketing Calculators",
+    "primaryKeyword": "marketing calculators",
+    "country": "",
+    "status": "built – awaiting deploy",
+    "words": 1046,
+    "title": "Marketing Calculators: CTR, CPC, CPM and Campaign Math",
+    "description": "Free marketing calculators that show their formulas: click-through rate, cost per click, cost per thousand impressions and the clicks you need to hit a target."
   },
   {
     "type": "page",

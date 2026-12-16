@@ -7,8 +7,8 @@ export function paycheckForm(state = null) {
     ? `<input type="hidden" id="pc-state" value="${state}">`
     : `<div class="field"><label for="pc-state">State</label><select id="pc-state">
         <option value="">Federal only (no state income tax)</option>
-        <option value="alabama">Alabama</option><option value="georgia">Georgia</option><option value="utah">Utah</option><option value="virginia">Virginia</option></select>
-        <span class="hint">Choose "Federal only" for states without a wage income tax, such as Texas or Florida.</span></div>`;
+        <option value="alabama">Alabama</option><option value="georgia">Georgia</option><option value="texas">Texas (no state income tax)</option><option value="utah">Utah</option><option value="virginia">Virginia</option></select>
+        <span class="hint">Choose "Federal only" for states without a wage income tax, such as Florida or Washington.</span></div>`;
   const vaFields = `<div class="row2" data-state-only="virginia"${state === 'virginia' ? '' : ' hidden'}>
       <div class="field"><label for="pc-va-ex">Virginia exemptions (Form VA-4)</label><input id="pc-va-ex" type="number" min="0" max="20" step="1" value="1"><span class="hint">You, spouse, dependents</span></div>
       <div class="field"><label for="pc-va-ab">Age 65+ / blind exemptions</label><input id="pc-va-ab" type="number" min="0" max="4" step="1" value="0"></div></div>`;

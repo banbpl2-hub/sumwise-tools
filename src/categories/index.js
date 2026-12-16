@@ -388,4 +388,55 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
       { q: 'Do I need to sign up or install anything?', a: 'No. The timers are free, need no account and run in your browser. Your sound and alarm settings are remembered on your device only.' },
     ],
   },
+  {
+    slug: 'marketing-calculators',
+    navLabel: 'Marketing',
+    name: 'Marketing Calculators',
+    title: 'Marketing Calculators: CTR, CPC, CPM and Campaign Math',
+    description: 'Free marketing calculators that show their formulas: click-through rate, cost per click, cost per thousand impressions and the clicks you need to hit a target.',
+    intro: 'Turn raw campaign numbers into the rates that tell you what is working. Each calculator shows its formula and the definition it uses, so your numbers match the reports you get from ad platforms and analytics tools.',
+    content: `
+<h2>Marketing runs on a handful of ratios</h2>
+<p>Every ad platform, analytics tool and email service reports dozens of metrics, but most of them are built from a few raw counts: how many times something was shown, how many people clicked, how many went on to do what you wanted, and how much it all cost. Once you know those counts, the rates follow from simple division. The calculators in this section do that division for you, show the formula, and explain what the result does and does not tell you.</p>
+<p>We keep the definitions identical to the ones the major platforms publish. Click-through rate, for example, is clicks divided by impressions in both Google Ads and Google Search Console, and that is how our CTR calculator works. If our answer differs from your dashboard, the cause is almost always the inputs: a different date range, a filter, or numbers taken from two different reports.</p>
+
+<h2>The marketing funnel in numbers</h2>
+<p>A simple way to think about any campaign is as a series of steps, each smaller than the last:</p>
+<ol>
+<li><strong>Impressions:</strong> the number of times your ad, search listing, post or email was shown.</li>
+<li><strong>Clicks:</strong> the number of times someone acted on it and came to your page.</li>
+<li><strong>Conversions:</strong> the number of those visits that ended in a sale, sign-up, call or other goal.</li>
+</ol>
+<p>The rate between each step tells you where the campaign is strong or weak. <strong>Click-through rate</strong> (clicks ÷ impressions) measures whether people notice and choose you. <strong>Conversion rate</strong> (conversions ÷ clicks) measures whether the page and offer deliver on the promise. Multiply them together and you get the share of impressions that turn into results. A campaign with a strong CTR and a weak conversion rate needs work on the landing page or offer. A campaign with a weak CTR and a strong conversion rate needs better targeting or a better ad.</p>
+
+<h2>Cost metrics: CPC, CPM and cost per conversion</h2>
+<p>When money is involved, the same counts give you cost metrics:</p>
+<div class="formula">Cost per click (CPC)             = cost ÷ clicks
+Cost per 1,000 impressions (CPM) = cost ÷ impressions × 1,000
+Cost per conversion (CPA)        = cost ÷ conversions
+Return on ad spend (ROAS)        = revenue ÷ cost</div>
+<p>These metrics are linked. If you pay a fixed CPM, your cost per click is CPM ÷ (CTR × 1,000), so improving CTR lowers CPC. Your cost per conversion is CPC ÷ conversion rate, so improving the landing page lowers it too. Seeing these links is the main reason to work the numbers yourself instead of reading each metric in isolation. It shows which change would move the result you care about most.</p>
+
+<h2>Paid and organic click-through rate</h2>
+<p>CTR means the same thing for paid ads and for unpaid (organic) search results, but the levers are different. For ads, you control the copy, the targeting, the bid and the ad extensions. For organic results, you control the title tag, the meta description, the URL and any structured data, while Google decides your position and sometimes rewrites your snippet. In both cases, position has a large effect: results near the top of the page are clicked much more often than those further down. When you compare CTRs, compare pages or ads in similar positions, or you will mistake a ranking difference for a copy difference.</p>
+<p>Google Search Console reports organic clicks, impressions, CTR and average position for every query and page. It is the best place to find pages that appear often but are rarely clicked, because those are the cheapest wins: a clearer title can raise clicks without any change in ranking.</p>
+
+<h2>Reading results honestly</h2>
+<h3>Watch the sample size</h3>
+<p>Rates from small numbers are unreliable. Ten clicks from 200 impressions is a 5% CTR, but one more or one fewer click moves it by half a point. Before you declare a winner between two ads or two titles, make sure each has enough impressions for the difference to be more than noise, and compare equal time periods.</p>
+<h3>Compare like with like</h3>
+<p>Platforms count differently. Some filter invalid or accidental clicks; some count an email "impression" as a delivery and others as an open; some count a video view after two seconds and others after thirty. Use one platform's definitions consistently, and be careful when you combine numbers from different tools.</p>
+<h3>Optimise for the outcome, not the ratio</h3>
+<p>Every ratio can be gamed. A sensational headline lifts CTR while bringing visitors who leave at once. Cutting your audience to only the most eager people lifts conversion rate while shrinking total sales. Use the rates to diagnose, but judge a campaign by its outcome: conversions, revenue and profit for what you spent.</p>
+
+<h2>How we build these calculators</h2>
+<p>Each calculator states its formula above or beside the result, uses the definitions published by the major platforms, and lists its sources at the bottom of the page. We do not publish "industry average" benchmarks unless we can cite where they come from and when they were measured, because published averages vary widely by industry, platform, country and year, and an outdated benchmark is worse than none. Your own history is the most useful comparison: track the same metric over time and judge changes against it.</p>
+<p>All calculations run in your browser. Nothing you enter is sent to us or stored.</p>`,
+    faqs: [
+      { q: 'What is the difference between CTR and conversion rate?', a: 'CTR is clicks divided by impressions: how many people who saw your ad or listing clicked it. Conversion rate is conversions divided by clicks: how many of those visitors completed your goal.' },
+      { q: 'What is the difference between CPC and CPM?', a: 'CPC is cost per click, total cost divided by clicks. CPM is cost per thousand impressions, total cost divided by impressions and multiplied by 1,000.' },
+      { q: 'Where can I find my organic click-through rate?', a: 'In the Performance report of Google Search Console, which shows clicks, impressions, CTR and average position for each query and page.' },
+      { q: 'Why does my calculated CTR differ from my dashboard?', a: 'Usually because the clicks and impressions come from different date ranges, filters or reports. Use both numbers from the same report and period.' },
+    ],
+  },
 ];

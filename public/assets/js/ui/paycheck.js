@@ -37,7 +37,7 @@ function run() {
     ['Social Security (6.2%)', `− ${m2(p.socialSecurity)}`],
     ['Medicare (1.45%)', `− ${m2(p.medicare)}`],
   ];
-  if (state) rows.push([`${STATES[state].name} income tax`, `− ${m2(p.state)}`]);
+  if (state) rows.push([`${STATES[state].name} income tax`, STATES[state].type === 'none' ? 'None' : `− ${m2(p.state)}`]);
   if (p.local) rows.push(['City occupational tax', `− ${m2(p.local)}`]);
   if (p.retirement) rows.push(['401(k) / 403(b)', `− ${m2(p.retirement)}`]);
   if (p.health) rows.push(['Pre-tax benefits', `− ${m2(p.health)}`]);
@@ -48,7 +48,7 @@ function run() {
   $('#pc-bar').innerHTML = p.gross > 0 ? parts.filter(([, v]) => v > 0).map(([k, v]) => `<span style="width:${(v / p.gross * 100).toFixed(2)}%;background:${COLORS[k]}" title="${k}"></span>`).join('') : '';
   const labels = { net: 'Take-home', federal: 'Federal tax', fica: 'Social Security + Medicare', state: 'State + local tax', deductions: 'Deductions' };
   $('#pc-legend').innerHTML = parts.filter(([, v]) => v > 0).map(([k]) => `<span><i style="background:${COLORS[k]};height:8px;width:8px;border-radius:2px"></i>${labels[k]}</span>`).join('');
-  $('#pc-note').textContent = `Estimate for ${TAX_YEAR} using the IRS percentage method${state ? ` and ${STATES[state].name}'s withholding formula` : ''}. Social Security is averaged over the year; it stops once wages pass $192,300. Your employer's payroll may differ by a few dollars.`;
+  $('#pc-note').textContent = `Estimate for ${TAX_YEAR} using the IRS percentage method${state && STATES[state].type !== 'none' ? ` and ${STATES[state].name}'s withholding formula` : ''}. Social Security is averaged over the year; it stops once wages pass $192,300. Your employer's payroll may differ by a few dollars.`;
 }
 $('#pc-form').addEventListener('input', debounce(run));
 $('#pc-form').addEventListener('change', run);

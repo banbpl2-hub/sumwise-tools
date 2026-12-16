@@ -101,4 +101,14 @@ export const STATES = {
     dependent: [[50000, 1000], [100000, 500], [Infinity, 300]],
     brackets: { single: [[0, 0, 0.02], [500, 10, 0.04], [3000, 110, 0.05]], married: [[0, 0, 0.02], [1000, 20, 0.04], [6000, 220, 0.05]] },
   },
+  // Texas: no personal income tax. Texas Constitution Art. 8, Sec. 24-a (Proposition 4, approved Nov. 5, 2019).
+  texas: {
+    name: 'Texas', abbr: 'TX', type: 'none',
+    meta: {
+      source: 'Texas Constitution, Article 8, Section 24-a; Texas Workforce Commission, Unemployment Tax Basics',
+      urls: ['https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm#8.24-a', 'https://www.twc.texas.gov/programs/unemployment-tax/unemployment-tax-basics'],
+      verified: '2026-12-16', reviewBy: '2027-12-31',
+      note: 'Texas has no wage income tax and its constitution bars one. Only federal tables change each year.',
+    },
+  },
 };
