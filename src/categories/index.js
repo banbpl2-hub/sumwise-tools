@@ -597,4 +597,55 @@ Melt value     = troy ounces × spot price per troy ounce</div>
       { q: 'Are these calculators investment advice?', a: 'No. They are educational tools that show the math. Check important decisions with a qualified professional.' },
     ],
   },
+  {
+    slug: 'home-calculators',
+    navLabel: 'Home',
+    name: 'Home and Pool Calculators',
+    title: 'Home Calculators: Pool Volume, Pool Salt, Prorated Rent',
+    description: 'Free home calculators with formulas shown: pool volume in gallons, how much salt a saltwater pool needs, and prorated rent for a partial month.',
+    intro: 'Everyday household math, done properly: how much water your pool holds, how much salt to add, and what you owe for part of a month’s rent. Each calculator shows its formula, so you can check it.',
+    content: `
+<h2>Household numbers that are easy to get wrong</h2>
+<p>Some of the most common household calculations are also the easiest to get slightly wrong. A pool's volume is guessed instead of measured, so every chemical dose is off. A landlord and a tenant use different methods to prorate rent and both believe they are right. The calculators in this section handle these everyday jobs. Each one shows the formula it uses, explains the common variations, and lists its sources, so you can check the result and understand any difference from someone else's number.</p>
+
+<h2>Pool care starts with volume</h2>
+<p>Every pool chemical dose depends on how many gallons of water you have. Labels for chlorine, pH increaser and reducer, alkalinity increaser, stabilizer, algaecide and salt all give amounts per 10,000 gallons or similar. If you think your pool holds 15,000 gallons but it really holds 20,000, every dose is a quarter too weak.</p>
+<p>The pool volume calculator handles rectangular, round, oval and kidney-shaped pools, and pools with a shallow and a deep end. It uses the exact conversion of 7.48 US gallons per cubic foot, and explains where the common shortcut multipliers such as 7.5 and 5.9 come from, and why some guides use a larger factor for racetrack-shaped "oval" above-ground pools.</p>
+<div class="formula">Gallons = surface area (sq ft) × average depth (ft) × 7.48
+Average depth = (shallow end + deep end) ÷ 2</div>
+
+<h2>Saltwater pools</h2>
+<p>A saltwater pool uses a salt chlorine generator to make chlorine from dissolved salt. The generator only works within a salinity range set by its manufacturer. The pool salt calculator converts the gap between your current reading and your target into pounds and bags of salt, and, if the water is too salty, works out how much water to replace instead, since salt does not evaporate.</p>
+<div class="formula">Salt (lb) = gallons × 8.34 × (target ppm − current ppm) ÷ 1,000,000</div>
+<h3>Safe pool chemistry</h3>
+<p>Calculators help with quantities, but they do not replace testing. Test the water before and after adding chemicals, add one chemical at a time, never mix chemicals together, and follow the product label. Store pool chemicals cool, dry and apart from each other, out of reach of children. For salt chlorinators, follow the manufacturer's manual for target levels and cell care.</p>
+
+<h2>Renting: prorated rent</h2>
+<p>When a lease starts or ends in the middle of a month, rent is usually prorated: you pay only for the days you have the home. There are three common methods, which can differ by tens of dollars on the same dates:</p>
+<ul>
+<li><strong>Days in the month:</strong> monthly rent ÷ the number of days in that month.</li>
+<li><strong>Yearly:</strong> monthly rent × 12 ÷ 365, so every day of the year costs the same.</li>
+<li><strong>30-day month:</strong> monthly rent ÷ 30.</li>
+</ul>
+<p>The prorated rent calculator shows all three side by side, so tenants and landlords can see which method a figure uses and agree on it before money changes hands. Your lease and local law decide which method applies, and whether rent must be prorated at all when you move out.</p>
+
+<h2>What "ppm" means</h2>
+<p>Pool chemistry is measured in parts per million. One ppm is one pound of a substance in a million pounds of water. Because a US gallon of water weighs about 8.34 pounds, 10,000 gallons weighs about 83,400 pounds, so raising it by 1 ppm takes about 0.083 pounds of the active chemical. Every pool dosing formula is built on that idea, adjusted for the strength of the product you are adding.</p>
+<h2>Putting rent terms in writing</h2>
+<p>Most rent disputes at move-in or move-out come from assumptions that were never written down. A short written note covering the first and last day of the tenancy, the prorating method, which fees are prorated, and the notice period for leaving avoids most of them. Keep receipts for every payment, including the prorated first month.</p>
+<h2>Measuring tips</h2>
+<p>Good results start with good measurements. For a pool, measure the water surface, not the outside of the coping or deck, and measure water depth rather than wall height. For sloping bottoms, measure at the shallow end, the deep end and, if the slope changes, points in between. For rent, count the move-in or move-out day as a day of occupancy unless your lease says otherwise, and check the number of days in the actual month and year: February has 29 days in a leap year.</p>
+
+<h2>Keeping records</h2>
+<p>A simple log makes household math easier next time. For a pool, note the volume once you have measured it, and record each test result and chemical addition with the date. Patterns such as salt slowly dropping after heavy rain or pH rising after refills become obvious, and you dose less by guesswork. For a rental, keep the lease, every receipt and photos of the unit at move-in and move-out. If a question comes up later about a prorated charge or a deposit deduction, the paperwork settles it quickly.</p>
+<h2>Related calculators</h2>
+<p>Planning a project around the house? The construction section covers cubic yards of mulch or soil, gravel and stone for paths and bases, concrete slabs, roof pitch and lumber in board feet. Our property tax calculator estimates the tax on a home from its assessed value and your local rate.</p>
+<p>All calculations run in your browser. Nothing you enter is sent to us or stored.</p>`,
+    faqs: [
+      { q: 'How do I find out how many gallons my pool holds?', a: 'Multiply the surface area in square feet by the average depth in feet, then by 7.48. Our pool volume calculator does this for common pool shapes.' },
+      { q: 'How much salt does a saltwater pool need?', a: 'Pounds of salt = gallons × 8.34 × (target ppm − current ppm) ÷ 1,000,000. Many salt chlorinators target about 3,200 ppm; check your manual.' },
+      { q: 'How is prorated rent calculated?', a: 'Usually monthly rent ÷ days in the month × days occupied. Some leases use rent × 12 ÷ 365 or a 30-day month instead.' },
+      { q: 'Do you store what I enter?', a: 'No. All calculations run in your browser and nothing is sent to us.' },
+    ],
+  },
 ];

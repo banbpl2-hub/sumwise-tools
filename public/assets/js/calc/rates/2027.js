@@ -111,4 +111,25 @@ export const STATES = {
       note: 'Texas has no wage income tax and its constitution bars one. Only federal tables change each year.',
     },
   },
+  // Florida: no personal income tax. Florida Constitution Art. VII, Sec. 5(a).
+  florida: {
+    name: 'Florida', abbr: 'FL', type: 'none',
+    meta: {
+      source: 'Florida Constitution, Article VII, Section 5; Florida Department of Revenue, Reemployment Tax',
+      urls: ['https://www.flsenate.gov/Laws/Constitution', 'https://floridarevenue.com/taxes/taxesfees/pages/rt_rate.aspx'],
+      verified: '2026-12-16', reviewBy: '2027-12-31',
+      note: 'Florida has no tax on the income of natural persons. Only federal tables change each year.',
+    },
+  },
+  // Michigan Treasury: flat rate after $ per MI-W4 exemption. 2026 values (rate 4.25%, exemption $5,900).
+  michigan: {
+    name: 'Michigan', abbr: 'MI', type: 'flat-exemption',
+    meta: {
+      source: 'Michigan Department of Treasury, Withholding Tax Information by Calendar Year (2026: rate 4.25%, personal exemption $5,900)',
+      urls: ['https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information'],
+      verified: '2026-12-16', reviewBy: '2027-01-31',
+      note: 'Treasury publishes the 2027 exemption amount (indexed for inflation) and confirms the rate around the start of each year. Update when the 2027 guide (Form 446) is out.',
+    },
+    rate: 0.0425, exemption: 5900,
+  },
 };

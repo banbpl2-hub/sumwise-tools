@@ -19,7 +19,8 @@ function run() {
     retirement: opt('pc-401k'), health: opt('pc-health'), postTax: opt('pc-post'),
     state, stateOpts: state === 'virginia' ? { exemptions: opt('pc-va-ex'), ageBlind: opt('pc-va-ab') }
       : state === 'georgia' ? { gaStatus: $('#pc-ga-status').value, allowances: opt('pc-ga-allow') }
-      : state === 'alabama' ? { alStatus: $('#pc-al-status').value, dependents: opt('pc-al-deps'), localRate: opt('pc-local') } : {},
+      : state === 'alabama' ? { alStatus: $('#pc-al-status').value, dependents: opt('pc-al-deps'), localRate: opt('pc-local') }
+      : state === 'michigan' ? { miExemptions: opt('pc-mi-ex'), localRate: opt('pc-mi-city') } : {},
   };
   const err = $('#pc-err');
   if (Object.values(inputs).some((v) => typeof v === 'number' && Number.isNaN(v)) || Object.values(inputs.stateOpts).some((v) => typeof v === 'number' && Number.isNaN(v))) {
@@ -38,7 +39,7 @@ function run() {
     ['Medicare (1.45%)', `− ${m2(p.medicare)}`],
   ];
   if (state) rows.push([`${STATES[state].name} income tax`, STATES[state].type === 'none' ? 'None' : `− ${m2(p.state)}`]);
-  if (p.local) rows.push(['City occupational tax', `− ${m2(p.local)}`]);
+  if (p.local) rows.push([state === 'michigan' ? 'City income tax' : 'City occupational tax', `− ${m2(p.local)}`]);
   if (p.retirement) rows.push(['401(k) / 403(b)', `− ${m2(p.retirement)}`]);
   if (p.health) rows.push(['Pre-tax benefits', `− ${m2(p.health)}`]);
   if (p.postTax) rows.push(['After-tax deductions', `− ${m2(p.postTax)}`]);

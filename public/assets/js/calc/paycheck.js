@@ -48,6 +48,9 @@ export function stateIncomeTax(stateKey, wages, opts = {}) {
     const taxable = Math.max(0, gi - (std + (opts.federal || 0) + s.personalExemption[st] + (opts.dependents || 0) * perDep));
     return fromSchedule(s.brackets[st === 'M' ? 'married' : 'single'], taxable);
   }
+  if (s.type === 'flat-exemption') { // Michigan: (wages − exemption × MI-W4 exemptions) × rate
+    return Math.max(0, wages - (opts.miExemptions ?? 1) * s.exemption) * s.rate;
+  }
   if (s.type === 'utah') {
     const k = opts.status === 'mfj' ? 'married' : 'single';
     const allowance = Math.max(0, s.allowance[k] - Math.max(0, wages - s.threshold[k]) * s.phaseoutRate);
