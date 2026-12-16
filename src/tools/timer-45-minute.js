@@ -20,7 +20,7 @@ export default {
   h1: '45 Minute Timer',
   lede: 'Press Start for a 45 minute countdown that rings when the time is up. It is a natural length for a school lesson, a deep-work block, a gym session or a dish in the oven.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/40-minute-timer', 'timers/25-minute-timer', 'time-card-calculator'],
+  related: ['timers/50-minute-timer', 'timers/40-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 2700, name: '45 Minute Timer' }),
   content: `
 <h2>How to use the 45 minute timer</h2>

@@ -28,6 +28,9 @@ cluster shares one volume; do not add variant volumes together.
 | 2026-12-16 | /timers/40-minute-timer | 40 minute timer (Semrush: KD unverified (OpenSEO 0); Semrush had no API units on 2026-12-16) | 60,500 |
 | 2026-12-16 | /timers/30-second-timer | 30 second timer (Semrush: KD unverified (OpenSEO 0); Semrush had no API units on 2026-12-16) | 135,000 |
 | 2026-12-16 | /timers/9-minute-timer | 9 minute timer (Semrush: KD unverified (OpenSEO 0); Semrush had no API units on 2026-12-16) | 40,500 |
+| 2026-12-17 | /timers/50-minute-timer | 50 minute timer (Semrush: KD unverified (OpenSEO 0, vol 27,100 on 2026-12-17); Semrush had no API units on 2026-12-17) | 40,500 |
+| 2026-12-17 | /timers/13-minute-timer | 13 minute timer (Semrush: KD unverified (OpenSEO 0, vol 33,100 on 2026-12-17); Semrush had no API units on 2026-12-17) | 40,500 |
+| 2026-12-17 | /timers/2-hour-timer | 2 hour timer (Semrush: KD unverified (OpenSEO 0, vol 33,100 on 2026-12-17); Semrush had no API units on 2026-12-17) | 33,100 |
 
 ## Queue (build top to bottom, 3 a day)
 
@@ -36,9 +39,6 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 
 | # | Page slug | Primary keyword | Semrush vol / KD | OpenSEO vol / KD | Cluster variants seen in data | Status |
 |---|---|---|---|---|---|---|
-| 10 | timers/50-minute-timer | 50 minute timer | unverified | 40,500 / 0 | 50 minutes timer, timer 50 minutes, timer for 50 minutes | todo |
-| 11 | timers/13-minute-timer | 13 minute timer | unverified | 40,500 / 0 | timer 13 minutes | todo |
-| 12 | timers/2-hour-timer | 2 hour timer | unverified | 33,100 / 0 | 2 hours timer, two hour timer, 2 hour time | todo |
 | 13 | timers/35-minute-timer | 35 minute timer | unverified | 33,100 / 0 | timer 35 minutes | todo |
 | 14 | timers/11-minute-timer | 11 minute timer | unverified | 22,200 / 0 | timer for 11 minutes | todo |
 | 15 | timers/60-minute-timer | 60 minute timer | unverified | 22,200 / 0 | timer 60 minutes (page also covers "1 hour timer", Semrush KD 34) | todo |

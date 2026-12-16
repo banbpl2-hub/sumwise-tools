@@ -21,7 +21,7 @@ export default {
   h1: 'Timer 30 Minutes',
   lede: 'Press Start and this timer counts down 30 minutes, then rings. Use it for a daily walk, a revision session, a half hour meeting slot or a limit on screen time.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/45-minute-timer', 'timers/25-minute-timer', 'time-card-calculator'],
+  related: ['timers/45-minute-timer', 'timers/2-hour-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 1800, name: '30 Minute Timer' }),
   content: `
 <h2>How to start a 30 minute timer</h2>

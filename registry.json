@@ -583,6 +583,22 @@
   },
   {
     "type": "tool",
+    "name": "13 Minute Timer",
+    "url": "/timers/13-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "13 minute timer",
+    "secondaryKeywords": "13 minutes timer; thirteen minute timer; thirteen minutes timer; timer 13 minutes; timer 13 minute; timer for 13 minutes; set a timer for 13 minutes; 13 min timer; 13 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "review": "stable",
+    "words": 712,
+    "title": "13 Minute Timer: Free Countdown for Quinoa and Walks",
+    "description": "Free 13 minute timer with alarm. Count down thirteen minutes for simmering quinoa, a brisk walking mile or a short task. Big digits, full screen, no sign-up."
+  },
+  {
+    "type": "tool",
     "name": "15 Minute Timer",
     "url": "/timers/15-minute-timer",
     "category": "Online Timers",
@@ -596,6 +612,22 @@
     "words": 763,
     "title": "15 Minute Timer: Free Countdown With Alarm",
     "description": "Free 15 minute timer with alarm. Start a 15 minute countdown in one click, go full screen, pick a sound and add time. Works in any browser, no sign-up."
+  },
+  {
+    "type": "tool",
+    "name": "2 Hour Timer",
+    "url": "/timers/2-hour-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "2 hour timer",
+    "secondaryKeywords": "2 hours timer; two hour timer; two hours timer; timer 2 hours; timer 2 hour; timer for 2 hours; set a timer for 2 hours; 2 hr timer; 2 hour countdown; 120 minute timer; timer 120 minutes",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "review": "stable",
+    "words": 710,
+    "title": "2 Hour Timer: Free 120 Minute Countdown with Alarm",
+    "description": "Free 2 hour timer with alarm. Count down 120 minutes for the food safety 2-hour rule, sunscreen reapplication, a long study block or a mock exam. No sign-up."
   },
   {
     "type": "tool",
@@ -692,6 +724,22 @@
     "words": 776,
     "title": "45 Minute Timer: Free Countdown for Classes and Workouts",
     "description": "Free 45 minute timer with alarm. Start a three-quarter-hour countdown for a lesson, study block, gym session or bake. Full screen, custom sounds, no sign-up."
+  },
+  {
+    "type": "tool",
+    "name": "50 Minute Timer",
+    "url": "/timers/50-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "50 minute timer",
+    "secondaryKeywords": "50 minutes timer; fifty minute timer; fifty minutes timer; timer 50 minutes; timer 50 minute; timer for 50 minutes; set a timer for 50 minutes; 50 min timer; 50 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "review": "stable",
+    "words": 754,
+    "title": "50 Minute Timer: Free Countdown for Study and Focus",
+    "description": "Free 50 minute timer with alarm. Count down fifty minutes for a deep-work block, a class-length study session or a workout. Full screen, big digits, no sign-up."
   },
   {
     "type": "tool",
