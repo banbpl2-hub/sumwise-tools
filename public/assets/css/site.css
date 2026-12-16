@@ -307,3 +307,34 @@ input:focus,select:focus{border-color:var(--c1);outline-color:color-mix(in srgb,
 .content figure.art img{border-radius:22px;box-shadow:0 18px 30px -18px rgba(80,40,160,.5)}
 @media (prefers-reduced-motion:reduce){.card:hover{transform:none}}
 @supports not (color:color-mix(in srgb,red,blue)){.btn{background:var(--c1);box-shadow:0 4px 0 #1e1b4b}}
+
+/* Board feet + GPA row tables */
+.bf-table{min-width:480px}
+@media (max-width:600px){
+  .bf-table{min-width:0}
+  .bf-table thead{display:none}
+  .bf-table,.bf-table tbody{display:block}
+  .bf-table tr{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;padding:12px 0;border-bottom:1px solid var(--line);position:relative}
+  .bf-table td{border:0;padding:0}
+  .bf-table td[data-l]::before{content:attr(data-l);display:block;font-size:.75rem;font-weight:600;color:var(--ink-2);margin-bottom:3px}
+  .bf-table td.bf-each{text-align:left;font-weight:700}
+  .bf-table td:last-child{align-self:end;justify-self:end}
+}
+.g-table{min-width:520px}
+.g-table select{min-height:40px}
+@media (max-width:600px){
+  .g-table{min-width:0}
+  .g-table thead{display:none}
+  .g-table,.g-table tbody{display:block}
+  .g-table tr{display:grid;grid-template-columns:1fr 1.4fr .7fr auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .g-table td{border:0;padding:0}
+  .g-table td:first-child{grid-column:1/-1}
+}
+/* NPS distribution bar */
+.np-bar{display:flex;height:14px;border-radius:999px;overflow:hidden;background:var(--line);margin:10px 0 4px}
+.np-bar span{display:block;height:100%}
+.np-promoters{background:#1f8a5b}.np-passives{background:#c9c3b3}.np-detractors{background:#c2412d}
+.np-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--ink-2)}
+.np-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+details.more summary{cursor:pointer;color:var(--brand);font-weight:600}
+textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line-2);border-radius:10px;background:#fff;resize:vertical}

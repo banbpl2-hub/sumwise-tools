@@ -439,4 +439,162 @@ Return on ad spend (ROAS)        = revenue ÷ cost</div>
       { q: 'Why does my calculated CTR differ from my dashboard?', a: 'Usually because the clicks and impressions come from different date ranges, filters or reports. Use both numbers from the same report and period.' },
     ],
   },
+  {
+    slug: 'construction-calculators',
+    navLabel: 'Construction',
+    name: 'Construction and Landscaping Calculators',
+    title: 'Construction Calculators: Yards, Tons, Board Feet and More',
+    description: 'Free construction and landscaping calculators: cubic yards, dirt and topsoil, asphalt tonnage, bitumen quantities and board feet, each with its formula shown.',
+    intro: 'Estimate materials before you order: volume in cubic yards, weight in tons, lumber in board feet. Every calculator shows its formula and the assumptions behind it, so you can check a supplier’s quote.',
+    content: `
+<h2>Measure twice, order once</h2>
+<p>Material estimates go wrong in predictable ways. Someone measures in feet and inches but mixes them up, forgets that depth is in inches while length is in feet, orders by volume when the supplier sells by weight, or forgets that loose material settles. The calculators in this section take care of the unit conversions and show the formula behind every number. You can check the arithmetic, and you can see which assumption to change when your supplier quotes something different.</p>
+<p>They are built for homeowners, gardeners and small contractors in the United States, so most inputs are in feet, inches, cubic yards and US tons. Where a material is usually specified in metric, such as bitumen, the calculator works in metric, and every result also shows a metric equivalent.</p>
+
+<h2>Volume, weight and the units in between</h2>
+<p>Bulk materials are sold in two ways:</p>
+<ul>
+<li><strong>By volume</strong>, usually the cubic yard. Mulch, topsoil, gravel and ready-mix concrete are typically priced per yard. One cubic yard is 27 cubic feet: a cube 3 feet on every side.</li>
+<li><strong>By weight</strong>, usually the US ton of 2,000 pounds, or the metric tonne of 1,000 kilograms (about 2,205 pounds). Hot mix asphalt, crushed stone from a quarry and many trucked materials are priced by the ton.</li>
+</ul>
+<p>Converting between them needs a <strong>density</strong>: how much a cubic foot or cubic yard of the material weighs. Densities vary with moisture, compaction and the exact product, so our calculators show the density they use and let you change it. When it matters, ask your supplier for the figure for their product. It is the single biggest source of difference between estimates.</p>
+<div class="formula">Cubic feet  = length (ft) × width (ft) × depth (in) ÷ 12
+Cubic yards = cubic feet ÷ 27
+Tons        = cubic feet × density (lb/ft³) ÷ 2,000
+Board feet  = thickness (in) × width (in) × length (ft) ÷ 12</div>
+
+<h2>The calculators</h2>
+<h3>Cubic yards for any bulk material</h3>
+<p>The cubic yard calculator handles rectangular and round areas and returns cubic yards, cubic feet and cubic meters, with a 10% extra figure for ordering. Use it for mulch, gravel, sand, decorative stone or a small concrete pour.</p>
+<h3>Dirt, topsoil and fill</h3>
+<p>The dirt calculator adds what soil projects need: an allowance for settling and compaction, an editable weight per cubic yard so you can check a trailer's payload, and a bag count for small jobs.</p>
+<h3>Asphalt tonnage</h3>
+<p>The asphalt calculator turns a paving area and compacted thickness into tons of hot mix, using 145 pounds per cubic foot by default, the value in the Federal Highway Administration's estimating table, or your plant's own density.</p>
+<h3>Bitumen</h3>
+<p>The bitumen calculator works out the binder inside an asphalt mix from its binder content, or the litres needed for a sprayed tack or prime coat from the specified spray rate.</p>
+<h3>Board feet</h3>
+<p>The board feet calculator totals a whole lumber list, row by row, and prices it at your cost per board foot.</p>
+
+<h2>Measuring tips</h2>
+<p>Measure in feet for length and width and in inches for depth, and write each number down as you go. Break odd shapes into rectangles and circles and add them up. For a bed or path with uneven depth, measure the depth in several places and use the average. Round measurements up slightly rather than down: a few extra inches on a large area costs little, while a shortfall means a second delivery charge.</p>
+<h2>How much extra to allow</h2>
+<p>Almost every job needs more material than the exact geometric volume. Ground is rarely perfectly flat, loose materials settle, gravel compacts, and some material is lost to spillage and offcuts. Common allowances are around 5% to 10% for gravel, mulch and concrete, 10% to 20% for loose soil you will firm down, and 15% to 30% for lumber, depending on grade and how much you will cut and plane. Each calculator includes an extra or waste field, or shows an order quantity, so you can see the effect.</p>
+<p>For concrete and hot mix asphalt, running short in the middle of a pour or a paving run causes real problems, so contractors lean toward ordering extra. For cheap, easy-to-store materials like gravel, a little over is rarely wasted. For expensive hardwood, careful planning of cuts saves more money than a large waste allowance.</p>
+
+<h2>Checking a quote</h2>
+<p>Use these calculators to sense-check a supplier's or contractor's numbers, not just to order. If a paving quote lists more tons than the area and thickness justify, ask why. The answer might be a thicker design, a base course, or a generous waste factor. If a soil delivery seems light, compare the volume you paid for with the space it filled, remembering that loose soil settles. Most differences have a sensible explanation, and seeing the formula makes the conversation easier.</p>
+
+<h2>Safety and the limits of an estimate</h2>
+<p>These are quantity estimates, not designs. Pavement thickness, structural fill, retaining walls and anything that carries a load should be specified by a qualified contractor or engineer, and many projects need a permit. Two everyday safety points are worth repeating. First, bulk materials are heavy: a pickup or trailer can be overloaded by a single cubic yard of wet soil or gravel, so check the weight against your vehicle's payload rating. Second, call 811 in the United States before you dig, so underground utility lines can be marked.</p>
+<p>All calculations run in your browser. Nothing you enter is sent to us or stored.</p>`,
+    faqs: [
+      { q: 'How many cubic feet are in a cubic yard?', a: '27. A cubic yard is 3 feet long, 3 feet wide and 3 feet high.' },
+      { q: 'How do I convert cubic yards to tons?', a: 'Multiply cubic yards by the material’s weight per cubic yard. Weight varies with the material and its moisture, so ask your supplier for their figure.' },
+      { q: 'How much extra material should I order?', a: 'Commonly 5% to 10% for gravel, mulch and concrete, 10% to 20% for loose soil, and 15% to 30% for lumber.' },
+      { q: 'Are these calculators a substitute for an engineer?', a: 'No. They estimate quantities. Load-bearing work, pavement design and structural fill should be specified by a qualified professional.' },
+    ],
+  },
+  {
+    slug: 'health-calculators',
+    navLabel: 'Health',
+    name: 'Health and Fitness Calculators',
+    title: 'Health and Fitness Calculators: FFMI, Water Intake and More',
+    description: 'Free health and fitness calculators based on published research and official guidance: fat-free mass index and daily water intake, with sources on every page.',
+    intro: 'Simple, transparent health and fitness calculators. Each one is based on published research or official guidance, shows its formula and lists its sources. They are for information, not diagnosis.',
+    content: `
+<h2>Numbers with their sources attached</h2>
+<p>Health calculators are everywhere online, and many give confident answers with no indication of where they came from. Ours work differently. Every calculator in this section is based on a specific published study or an official guideline, names it, shows the formula, and explains what the result can and cannot tell you. If the science is uncertain or a number is only a rough guide, we say so.</p>
+<p>These tools give general information for healthy adults and teenagers. They are not medical advice, they cannot diagnose anything, and they do not replace a doctor, registered dietitian or other qualified professional. If you have a medical condition, are pregnant, take medicines that affect fluid balance, or have concerns about your weight or eating, talk to a professional before acting on any calculator result.</p>
+
+<h2>Body composition and FFMI</h2>
+<p>Body mass index (BMI) is the most familiar body measure: weight divided by height squared. It is quick and useful for populations, but it cannot tell muscle from fat, so it misclassifies many athletes. <strong>Fat-free mass index (FFMI)</strong> uses only fat-free mass, which is everything except body fat, and so reflects muscularity.</p>
+<div class="formula">Fat-free mass (kg) = weight (kg) × (1 − body fat % ÷ 100)
+FFMI               = fat-free mass ÷ height (m)²
+Normalized FFMI    = FFMI + 6.3 × (1.8 − height in m)</div>
+<p>The measure became well known through a 1995 study of 157 male athletes by Kouri, Pope and colleagues. The normalized FFMI of athletes who had not used anabolic steroids reached up to about 25, which is why that number is often quoted as a rough natural ceiling for men. Our FFMI calculator explains what the study did and did not show, gives rough reference bands, and points out that FFMI is only as good as your body fat estimate. A small error in body fat percentage moves the result noticeably.</p>
+
+<h2>Hydration and daily water intake</h2>
+<p>"Drink eight glasses a day" is the best-known hydration rule, but it is not an official recommendation. The official reference values for the United States and Canada come from the National Academies, which in 2004 set <strong>Adequate Intakes</strong> for total water based on what healthy, well-hydrated people actually consume. For adults aged 19 and over, they are 3.7 liters a day for men and 2.7 liters for women, from all drinks and food combined. About 80% typically comes from drinks and 20% from food.</p>
+<p>Our water intake calculator starts from those Adequate Intakes for your age, sex, pregnancy or breastfeeding status, takes off the share that usually comes from food, and adds an allowance for water lost in sweat during exercise. It also explains the report's main conclusion: most healthy people meet their needs by drinking when thirsty and with meals. It covers the important exceptions too, including people whose doctors have asked them to limit fluids, and the danger of drinking very large amounts quickly.</p>
+
+<h2>Who these calculators are for</h2>
+<p>The calculators are designed for healthy adults, and the water calculator also covers older children and teenagers using the National Academies' values for those ages. They are a starting point for understanding a measurement or a guideline, and a way to see how the numbers are built.</p>
+<p>They are not designed for anyone managing a medical condition. Heart failure and some kidney and liver conditions change how much fluid a person should drink, sometimes dramatically. Some medicines affect fluid balance. Pregnancy and breastfeeding change needs, which is why the water calculator has separate options for them. Body composition targets are not appropriate for everyone, and focusing on them can be unhelpful for people with a history of disordered eating. In any of these situations, a doctor or registered dietitian can give advice that fits you.</p>
+<h3>Units</h3>
+<p>Each calculator accepts both US and metric units where it matters: pounds, feet and inches or kilograms and centimeters for body measurements, and liters alongside fluid ounces and cups for water. One US cup is 8 fluid ounces, and one liter is about 33.8 US fluid ounces.</p>
+<h2>How to use health numbers well</h2>
+<h3>Track trends, not single readings</h3>
+<p>Body measurements vary from day to day with hydration, food, sleep and the time of day. One reading tells you little; a trend over weeks tells you much more. Measure under the same conditions each time, with the same method and equipment.</p>
+<h3>Know the error in your inputs</h3>
+<p>Home body-fat scales, calipers and tape-measure formulas can each be several percentage points off. A calculator cannot be more accurate than the numbers you put in. Where an input is uncertain, our calculators tell you how much it matters.</p>
+<h3>Reference ranges are not targets</h3>
+<p>Reference values describe populations. They are a starting point for a conversation, not a goal you must hit. Your own needs depend on your body, your health, your activity and your environment.</p>
+
+<h2>Our editorial approach</h2>
+<p>We base health calculators on peer-reviewed research or official guidance from bodies such as the National Academies, and we link to those sources on every page. We avoid unsourced benchmarks, we do not make claims about diagnosing or treating conditions, and we review these pages on a regular schedule. You can read more about how we build and check our calculators in our editorial policy.</p>
+<p>All calculations run in your browser. Nothing you enter, including your weight or body measurements, is sent to us or stored.</p>`,
+    faqs: [
+      { q: 'Are these health calculators medical advice?', a: 'No. They give general information based on published research and official guidance. Talk to a doctor or registered dietitian about your own health.' },
+      { q: 'What is the difference between FFMI and BMI?', a: 'BMI uses total body weight, so it cannot separate muscle from fat. FFMI uses only fat-free mass, so it reflects muscularity.' },
+      { q: 'How much water should an adult drink?', a: 'The National Academies’ Adequate Intakes for total water are 3.7 L a day for men and 2.7 L for women, from drinks and food. About 80% usually comes from drinks.' },
+      { q: 'Do you store my measurements?', a: 'No. All calculations run in your browser and nothing you enter is sent to us.' },
+    ],
+  },
+  {
+    slug: 'investing-calculators',
+    navLabel: 'Investing',
+    name: 'Investing and Precious Metals Calculators',
+    title: 'Investing Calculators: Silver Value, Yields and More',
+    description: 'Free investing calculators that show their formulas: silver melt value for coins, bars and sterling, and tax-equivalent yields for bonds, with sources on every page.',
+    intro: 'Value what you own and compare what you could buy. These calculators show their formulas, use official unit definitions, and never rely on a stale price: where a market price is needed, you enter today’s figure.',
+    content: `
+<h2>Clear math for investment decisions</h2>
+<p>Investing involves a lot of jargon, but many of the calculations behind it are simple once the units and definitions are clear. The calculators in this section focus on those calculations: what a piece of silver is actually worth at today's price, or what a tax-free bond yield is equivalent to in a fully taxable account. Each one shows its formula, explains the assumptions, and lists its sources.</p>
+<p>They are educational tools, not investment advice. We are not financial advisers, and nothing here recommends buying or selling any investment. Prices, tax rules and your own circumstances all matter, so check important decisions with a qualified professional.</p>
+
+<h2>Precious metals: price, purity and weight</h2>
+<p>Gold, silver and other precious metals are quoted at a <strong>spot price</strong> per troy ounce of pure metal. To value an item, you need three numbers: its weight, its purity, and the spot price.</p>
+<div class="formula">Pure metal (g) = weight (g) × purity
+Troy ounces    = pure metal (g) ÷ 31.1035
+Melt value     = troy ounces × spot price per troy ounce</div>
+<h3>Troy ounces are not ordinary ounces</h3>
+<p>The troy ounce, used for precious metals, is 31.1035 grams. The ordinary avoirdupois ounce used for food and parcels is 28.3495 grams. A troy ounce is therefore about 10% heavier. Mixing them up is one of the most common valuation mistakes, especially when weighing items on a kitchen scale set to ounces.</p>
+<h3>Purity marks</h3>
+<p>Silver purity is shown as a decimal fraction or in thousandths: .999 for fine silver bars and bullion coins, .925 for sterling jewelry and flatware, .900 for pre-1965 US coins and older "coin silver". Silver-plated items carry only a thin surface layer and have almost no melt value.</p>
+<h3>Melt value is not a sale price</h3>
+<p>Melt value is the value of the metal content at spot. Dealers and refiners pay less than melt for scrap, to cover testing, refining and profit. Bullion products sell for more than melt, because buyers pay a premium for minting and distribution. Collectible coins can be worth far more than their metal. Our silver calculator gives melt value and explains how to use it when you get quotes.</p>
+<h3>Why we do not show a live price</h3>
+<p>Metal prices move all day. A calculator that quietly uses yesterday's price can be badly wrong in a volatile market, so ours asks you to enter the current spot price from a live quote. The result is then exactly as current as your price.</p>
+
+<h3>Authenticity and storage</h3>
+<p>Counterfeit bars and coins exist, and purity stamps can be wrong. Buy from established dealers, keep receipts and assay cards, and have valuable items tested before selling or buying privately. Physical metal also has to be stored and insured somewhere safe, which is a real cost that paper investments do not carry. Factor it in when you compare holding metal with other ways of saving.</p>
+<h2>Bonds and taxes: tax-equivalent yield</h2>
+<p>Municipal bonds and US Treasuries pay interest that is partly exempt from tax, so their headline yields are not directly comparable with CDs, corporate bonds or savings accounts. The <strong>tax-equivalent yield</strong> converts a tax-advantaged yield into the fully taxable yield that would leave you with the same income after tax. Our tax-equivalent yield calculator, which sits in our tax section, handles in-state and out-of-state municipal bonds, Treasuries' state-tax exemption and the 3.8% net investment income tax. It is the right tool when you are choosing between a muni fund and a high-yield savings account.</p>
+
+<h2>Comparing investments fairly</h2>
+<p>Most mistakes in comparing investments come from comparing unlike things. A few habits help:</p>
+<ul>
+<li><strong>Compare after tax.</strong> A 4% taxable yield and a 3% tax-free yield are not what they seem until you apply your own tax rates. The tax-equivalent yield calculator does this for bonds.</li>
+<li><strong>Compare similar risk and term.</strong> A ten-year bond and a savings account carry very different risks, even at the same yield.</li>
+<li><strong>Include all costs.</strong> Dealer premiums on bullion, fund expense ratios, storage and insurance all reduce what you actually keep.</li>
+<li><strong>Use current prices.</strong> Yields and metal prices change. An analysis built on last month's numbers can point the wrong way.</li>
+</ul>
+<p>None of this requires complex software. It requires using the right inputs in a simple, transparent formula, which is what these calculators are for.</p>
+<h2>Principles behind every investing calculator</h2>
+<h3>Use official definitions</h3>
+<p>Unit conversions come from official sources such as the US National Institute of Standards and Technology, and tax rules from the IRS. Where a figure comes from industry practice rather than law, such as the silver content of coins by denomination, we say so and link to the source.</p>
+<h3>Show the assumptions</h3>
+<p>Every result depends on inputs: a price, a tax bracket, a purity. We show them next to the result, so you can see what would change the answer.</p>
+<h3>Remember taxes and costs</h3>
+<p>Returns and values before tax and costs can mislead. In the United States, for example, the IRS treats gains on bullion and coins as gains on collectibles, which can be taxed at a higher maximum rate than gains on stocks. Dealer spreads, storage and insurance also reduce what you keep. Our pages point these out where they matter.</p>
+
+<h2>Privacy</h2>
+<p>All calculations run in your browser. Nothing you enter, including what you own or what you paid, is sent to us or stored.</p>`,
+    faqs: [
+      { q: 'What is a troy ounce?', a: 'A unit used for precious metals, equal to 31.1035 grams. An ordinary avoirdupois ounce is 28.3495 grams.' },
+      { q: 'What is melt value?', a: 'The value of the pure metal in an item at the current spot price. Dealers usually pay less than melt for scrap, and collectible coins can be worth more.' },
+      { q: 'Why do I have to enter the silver price myself?', a: 'Prices change throughout the day. Entering a current quote means the result is never based on a stale price.' },
+      { q: 'Are these calculators investment advice?', a: 'No. They are educational tools that show the math. Check important decisions with a qualified professional.' },
+    ],
+  },
 ];
