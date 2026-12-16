@@ -3,13 +3,13 @@
 // in page files.
 // ─────────────────────────────────────────────────────────────
 export default {
-  // Brand chosen 2026-12-14. Domain planned: tallyandtick.com (not bought yet).
+  // Brand chosen 2026-12-14. Domain tallyandtick.com bought 2026-12-16 (Vercel, auto-renew on).
   name: 'Tally & Tick',
   tagline: 'Free, transparent calculators and online timers',
-  // Production URL, no trailing slash. Change to https://www.tallyandtick.com once the domain is connected.
+  // Production URL, no trailing slash. tallyandtick.com (apex) 308-redirects here.
   // Used for canonical tags,
   // sitemap and Open Graph. Must match the live domain exactly.
-  url: 'https://www.example.com',
+  url: 'https://www.tallyandtick.com',
   locale: 'en_US',
   contactEmail: 'hello@example.com',
 
