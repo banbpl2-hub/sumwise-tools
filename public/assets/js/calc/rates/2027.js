@@ -132,4 +132,48 @@ export const STATES = {
     },
     rate: 0.0425, exemption: 5900,
   },
+  // Pennsylvania Department of Revenue: 3.07% of compensation; employee UC contribution 0.07% of gross wages (PA L&I).
+  pennsylvania: {
+    name: 'Pennsylvania', abbr: 'PA', type: 'pa', rate: 0.0307,
+    employeeContribution: { rate: 0.0007, label: 'PA unemployment (UC) 0.07%' },
+    meta: {
+      source: 'PA Department of Revenue, Employer Withholding (3.07%); PA Department of Labor & Industry, employee UC contribution 0.07%',
+      urls: ['https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding', 'https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/calculating-contributions--penalties-and-interest.html'],
+      verified: '2026-12-17', reviewBy: '2027-03-31',
+      note: 'Rate unchanged since 2004. Employee UC rate is set each year by L&I; confirm the 2027 rate.',
+    },
+  },
+  // Illinois Booklet IL-700-T (2026): 4.95%, basic allowance $2,925, additional allowance $1,000. 2027 booklet not yet published.
+  illinois: {
+    name: 'Illinois', abbr: 'IL', type: 'illinois', rate: 0.0495, basicAllowance: 2925, additionalAllowance: 1000,
+    meta: {
+      source: 'Illinois Department of Revenue, Booklet IL-700-T, effective January 1, 2026',
+      urls: ['https://tax.illinois.gov/forms/withholding/currentyear/il-700-t-withholding-guide-tables.html'],
+      verified: '2026-12-17', reviewBy: '2027-01-31',
+      note: 'The basic allowance is indexed each year; update to the 2027 IL-700-T when IDOR publishes it.',
+    },
+  },
+  // Ohio Department of Taxation optional computer formula, effective August 1, 2026 ($650 per IT 4 exemption).
+  ohio: {
+    name: 'Ohio', abbr: 'OH', type: 'ohio', exemption: 650,
+    brackets: [[0, 0, 0.016], [26050, 416.80, 0.0299], [100000, 2627.91, 0.034]],
+    meta: {
+      source: 'Ohio Department of Taxation, Employer Withholding Taxes: Optional Computer Formula (Rev. 07/26, effective August 1, 2026)',
+      urls: ['https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026%20Withholding%20Tables/WHT_OptionalComputerFormula_2026.pdf'],
+      verified: '2026-12-17', reviewBy: '2027-03-31',
+      note: 'Withholding rates (1.6/2.99/3.4%) differ from the 2.75% annual rate on income over $26,050. Check for a 2027 table.',
+    },
+  },
+  // Massachusetts Circular M, effective January 1, 2026 (5%; 4% surtax over $1,107,750); PFML employee share 0.46% for 2027.
+  massachusetts: {
+    name: 'Massachusetts', abbr: 'MA', type: 'massachusetts', rate: 0.05, surtaxRate: 0.04, surtaxThreshold: 1107750,
+    ficaDeductionMax: 2000, exemptionOne: 4400, exemptionPer: 1000, exemptionBase: 3400, hohCredit: 120, blindCredit: 110,
+    employeeContribution: { rate: 0.0046, cap: 192300, label: 'MA paid family & medical leave 0.46%' },
+    meta: {
+      source: 'Massachusetts DOR Circular M (effective January 1, 2026); Department of Family and Medical Leave 2027 contribution rates',
+      urls: ['https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download', 'https://www.mass.gov/info-details/calculate-employer-paid-family-and-medical-leave-contributions'],
+      verified: '2026-12-17', reviewBy: '2027-01-31',
+      note: 'Surtax threshold is indexed yearly; update when the 2027 Circular M is final. PFML employee share 0.18% medical + 0.28% family for 2027.',
+    },
+  },
 };

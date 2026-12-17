@@ -20,7 +20,11 @@ function run() {
     state, stateOpts: state === 'virginia' ? { exemptions: opt('pc-va-ex'), ageBlind: opt('pc-va-ab') }
       : state === 'georgia' ? { gaStatus: $('#pc-ga-status').value, allowances: opt('pc-ga-allow') }
       : state === 'alabama' ? { alStatus: $('#pc-al-status').value, dependents: opt('pc-al-deps'), localRate: opt('pc-local') }
-      : state === 'michigan' ? { miExemptions: opt('pc-mi-ex'), localRate: opt('pc-mi-city') } : {},
+      : state === 'michigan' ? { miExemptions: opt('pc-mi-ex'), localRate: opt('pc-mi-city') }
+      : state === 'pennsylvania' ? { localRate: opt('pc-pa-eit'), localFlat: opt('pc-pa-lst') }
+      : state === 'illinois' ? { ilBasic: opt('pc-il-l1'), ilAdditional: opt('pc-il-l2') }
+      : state === 'ohio' ? { ohExemptions: opt('pc-oh-ex'), localRate: opt('pc-oh-city'), localRate2: opt('pc-oh-sd') }
+      : state === 'massachusetts' ? { maExemptions: opt('pc-ma-ex'), maBlind: opt('pc-ma-blind'), maHoh: $('#pc-ma-hoh').checked } : {},
   };
   const err = $('#pc-err');
   if (Object.values(inputs).some((v) => typeof v === 'number' && Number.isNaN(v)) || Object.values(inputs.stateOpts).some((v) => typeof v === 'number' && Number.isNaN(v))) {
@@ -39,13 +43,14 @@ function run() {
     ['Medicare (1.45%)', `− ${m2(p.medicare)}`],
   ];
   if (state) rows.push([`${STATES[state].name} income tax`, STATES[state].type === 'none' ? 'None' : `− ${m2(p.state)}`]);
-  if (p.local) rows.push([state === 'michigan' ? 'City income tax' : 'City occupational tax', `− ${m2(p.local)}`]);
+  if (p.local) rows.push([({ michigan: 'City income tax', pennsylvania: 'Local EIT + Local Services Tax', ohio: 'City + school district tax' })[state] || 'City occupational tax', `− ${m2(p.local)}`]);
+  if (p.stateOther) rows.push([STATES[state].employeeContribution.label, `− ${m2(p.stateOther)}`]);
   if (p.retirement) rows.push(['401(k) / 403(b)', `− ${m2(p.retirement)}`]);
   if (p.health) rows.push(['Pre-tax benefits', `− ${m2(p.health)}`]);
   if (p.postTax) rows.push(['After-tax deductions', `− ${m2(p.postTax)}`]);
   rows.push(['Take-home pay', `<strong>${m2(p.net)}</strong>`]);
   $('#pc-kv').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
-  const parts = [['net', p.net], ['federal', p.federal], ['fica', p.socialSecurity + p.medicare], ['state', p.state + p.local], ['deductions', p.retirement + p.health + p.postTax]];
+  const parts = [['net', p.net], ['federal', p.federal], ['fica', p.socialSecurity + p.medicare], ['state', p.state + p.local + (p.stateOther || 0)], ['deductions', p.retirement + p.health + p.postTax]];
   $('#pc-bar').innerHTML = p.gross > 0 ? parts.filter(([, v]) => v > 0).map(([k, v]) => `<span style="width:${(v / p.gross * 100).toFixed(2)}%;background:${COLORS[k]}" title="${k}"></span>`).join('') : '';
   const labels = { net: 'Take-home', federal: 'Federal tax', fica: 'Social Security + Medicare', state: 'State + local tax', deductions: 'Deductions' };
   $('#pc-legend').innerHTML = parts.filter(([, v]) => v > 0).map(([k]) => `<span><i style="background:${COLORS[k]};height:8px;width:8px;border-radius:2px"></i>${labels[k]}</span>`).join('');

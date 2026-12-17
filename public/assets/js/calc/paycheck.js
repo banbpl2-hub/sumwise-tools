@@ -51,6 +51,23 @@ export function stateIncomeTax(stateKey, wages, opts = {}) {
   if (s.type === 'flat-exemption') { // Michigan: (wages − exemption × MI-W4 exemptions) × rate
     return Math.max(0, wages - (opts.miExemptions ?? 1) * s.exemption) * s.rate;
   }
+  if (s.type === 'pa') { // Pennsylvania: flat rate on compensation; 401(k) deferrals are NOT excluded, section 125 benefits are
+    return Math.max(0, opts.ficaWages ?? wages) * s.rate;
+  }
+  if (s.type === 'illinois') { // IL-700-T: (wages − Line 1 allowances × basic − Line 2 allowances × additional) × rate
+    return Math.max(0, wages - (opts.ilBasic ?? 1) * s.basicAllowance - (opts.ilAdditional || 0) * s.additionalAllowance) * s.rate;
+  }
+  if (s.type === 'ohio') { // Optional computer formula: TW = annual wages − $650 × IT 4 exemptions, then withholding schedule
+    const tw = Math.max(0, wages - (opts.ohExemptions ?? 1) * s.exemption);
+    return fromSchedule(s.brackets, tw);
+  }
+  if (s.type === 'massachusetts') { // Circular M: wages (401(k) not excluded) − FICA (max $2,000) − exemption factor, 5% (+4% surtax)
+    const ex = opts.maExemptions ?? 1;
+    const factor = ex <= 0 ? 0 : ex === 1 ? s.exemptionOne : s.exemptionPer * ex + s.exemptionBase;
+    const taxable = Math.max(0, (opts.ficaWages ?? wages) - Math.min(opts.ficaTax || 0, s.ficaDeductionMax) - factor);
+    const tax = taxable * s.rate + Math.max(0, taxable - s.surtaxThreshold) * s.surtaxRate;
+    return Math.max(0, tax - (opts.maHoh ? s.hohCredit : 0) - (opts.maBlind || 0) * s.blindCredit);
+  }
   if (s.type === 'utah') {
     const k = opts.status === 'mfj' ? 'married' : 'single';
     const allowance = Math.max(0, s.allowance[k] - Math.max(0, wages - s.threshold[k]) * s.phaseoutRate);
@@ -76,8 +93,12 @@ export function paycheck({
   const fedAnnual = federalIncomeTax({ wages: incomeWages, status, step2, credits, otherIncome, deductions });
   const { ss, medicare } = ficaTaxes(ficaWages);
   const fedWithheldAnnual = fedAnnual + extraWithholding * periods;
-  const stateAnnual = state ? stateIncomeTax(state, incomeWages, { status, federal: fedWithheldAnnual, ...stateOpts }) : 0;
-  const localAnnual = (stateOpts.localRate || 0) / 100 * annualGross; // e.g. Alabama city occupational tax on gross wages
+  const stateAnnual = state ? stateIncomeTax(state, incomeWages, { status, federal: fedWithheldAnnual, ficaWages, ficaTax: ss + medicare, ...stateOpts }) : 0;
+  // Local wage taxes (city/occupational/EIT/school district) as a % of gross wages, plus flat yearly local taxes (e.g. PA Local Services Tax).
+  const localAnnual = (stateOpts.localRate || 0) / 100 * annualGross + (stateOpts.localRate2 || 0) / 100 * annualGross + (stateOpts.localFlat || 0);
+  // Employee-paid state payroll contributions (PA unemployment, MA paid family & medical leave).
+  const contrib = state && STATES[state]?.employeeContribution;
+  const contribAnnual = contrib ? contrib.rate * Math.min(ficaWages, contrib.cap ?? Infinity) : 0;
   const per = {
     gross: round2(gross),
     federal: round2(fedAnnual / periods + extraWithholding),
@@ -85,13 +106,14 @@ export function paycheck({
     medicare: round2(medicare / periods),
     state: round2(stateAnnual / periods),
     local: round2(localAnnual / periods),
+    stateOther: round2(contribAnnual / periods),
     retirement: round2(retirement), health: round2(health), postTax: round2(postTax),
   };
-  per.totalTaxes = round2(per.federal + per.socialSecurity + per.medicare + per.state + per.local);
+  per.totalTaxes = round2(per.federal + per.socialSecurity + per.medicare + per.state + per.local + per.stateOther);
   per.net = round2(per.gross - per.totalTaxes - per.retirement - per.health - per.postTax);
   return {
     taxYear: TAX_YEAR, periods, per,
-    annual: { gross: annualGross, federal: fedAnnual + extraWithholding * periods, socialSecurity: ss, medicare, state: stateAnnual, local: localAnnual,
+    annual: { gross: annualGross, federal: fedAnnual + extraWithholding * periods, socialSecurity: ss, medicare, state: stateAnnual, local: localAnnual, stateOther: contribAnnual,
       net: per.net * periods, incomeWages, ficaWages },
     effectiveRate: annualGross > 0 ? (per.totalTaxes * periods) / annualGross : 0,
   };

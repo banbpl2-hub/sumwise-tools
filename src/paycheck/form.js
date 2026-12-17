@@ -7,7 +7,7 @@ export function paycheckForm(state = null) {
     ? `<input type="hidden" id="pc-state" value="${state}">`
     : `<div class="field"><label for="pc-state">State</label><select id="pc-state">
         <option value="">Federal only (no state income tax)</option>
-        <option value="alabama">Alabama</option><option value="florida">Florida (no state income tax)</option><option value="georgia">Georgia</option><option value="michigan">Michigan</option><option value="texas">Texas (no state income tax)</option><option value="utah">Utah</option><option value="virginia">Virginia</option></select>
+        <option value="alabama">Alabama</option><option value="florida">Florida (no state income tax)</option><option value="georgia">Georgia</option><option value="illinois">Illinois</option><option value="massachusetts">Massachusetts</option><option value="michigan">Michigan</option><option value="ohio">Ohio</option><option value="pennsylvania">Pennsylvania</option><option value="texas">Texas (no state income tax)</option><option value="utah">Utah</option><option value="virginia">Virginia</option></select>
         <span class="hint">Choose "Federal only" for states without a wage income tax, such as Washington or Nevada.</span></div>`;
   const vaFields = `<div class="row2" data-state-only="virginia"${state === 'virginia' ? '' : ' hidden'}>
       <div class="field"><label for="pc-va-ex">Virginia exemptions (Form VA-4)</label><input id="pc-va-ex" type="number" min="0" max="20" step="1" value="1"><span class="hint">You, spouse, dependents</span></div>
@@ -28,6 +28,23 @@ export function paycheckForm(state = null) {
       <div class="field"><label for="pc-mi-ex">Michigan exemptions (Form MI-W4)</label><input id="pc-mi-ex" type="number" min="0" max="20" step="1" value="1"><span class="hint">You, spouse, dependents: $5,900 each</span></div>
       <div class="field"><label for="pc-mi-city">City income tax</label><div class="affix post"><input id="pc-mi-city" type="number" inputmode="decimal" min="0" max="5" step="0.05" value="0"><span class="suf">%</span></div>
         <span class="hint">Detroit 2.4% (residents), most other taxing cities 1%</span></div></div>`;
+  const pct = (id, label, value, hint, max = 5) => `<div class="field"><label for="${id}">${label}</label><div class="affix post"><input id="${id}" type="number" inputmode="decimal" min="0" max="${max}" step="0.005" value="${value}"><span class="suf">%</span></div>${hint ? `<span class="hint">${hint}</span>` : ''}</div>`;
+  const num = (id, label, value, hint, max = 20) => `<div class="field"><label for="${id}">${label}</label><input id="${id}" type="number" min="0" max="${max}" step="1" value="${value}">${hint ? `<span class="hint">${hint}</span>` : ''}</div>`;
+  const paFields = `<div class="row2" data-state-only="pennsylvania"${show('pennsylvania')}>
+      ${pct('pc-pa-eit', 'Local earned income tax (EIT)', '1', 'Most places 1%–2%; Philadelphia 3.735% residents, 3.425% nonresidents')}
+      ${money('pc-pa-lst', 'Local Services Tax (yearly)', '0', 'Up to $52 a year, where your workplace charges it')}</div>`;
+  const ilFields = `<div class="row2" data-state-only="illinois"${show('illinois')}>
+      ${num('pc-il-l1', 'Basic allowances (IL-W-4 Line 1)', '1', 'You, spouse, dependents: $2,925 each')}
+      ${num('pc-il-l2', 'Additional allowances (IL-W-4 Line 2)', '0', 'Age 65+ or blind: $1,000 each', 4)}</div>`;
+  const ohFields = `<div data-state-only="ohio"${show('ohio')}>
+      <div class="row3">
+      ${num('pc-oh-ex', 'Ohio exemptions (Form IT 4)', '1', '$650 each')}
+      ${pct('pc-oh-city', 'City (municipal) income tax', '0', 'Most Ohio cities charge 1%–2.5%')}
+      ${pct('pc-oh-sd', 'School district income tax', '0', 'Only if your district has one')}</div></div>`;
+  const maFields = `<div class="row3" data-state-only="massachusetts"${show('massachusetts')}>
+      ${num('pc-ma-ex', 'Exemptions (Form M-4)', '1', 'A spouse you claim counts as 4')}
+      ${num('pc-ma-blind', 'Blind (you and/or spouse)', '0', '', 2)}
+      <div class="field"><label><input type="checkbox" id="pc-ma-hoh"> Head of household (M-4)</label></div></div>`;
   return `
 <form class="panel" id="pc-form" novalidate aria-labelledby="pc-in">
   <h2 id="pc-in">Your pay</h2>
@@ -50,7 +67,7 @@ export function paycheckForm(state = null) {
   </div>
   ${vaFields}
   ${gaFields}
-  ${alFields}${miFields}
+  ${alFields}${miFields}${paFields}${ilFields}${ohFields}${maFields}
   <details class="data-table" style="margin:4px 0 12px"><summary>Deductions and W-4 details (optional)</summary>
     <div style="padding-top:10px">
       <div class="row2">${money('pc-401k', '401(k) / 403(b) per paycheck', '', 'Traditional (pre-tax) only')}${money('pc-health', 'Health, dental, FSA, HSA per paycheck', '', 'Pre-tax (section 125) benefits')}</div>

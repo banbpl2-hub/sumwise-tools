@@ -3,7 +3,7 @@ export default {
   name: 'SAT Score Calculator',
   category: 'education-calculators',
   primaryKeyword: 'sat score calculator',
-  secondaryKeywords: ['digital sat score calculator', 'sat score calculator raw score', 'how is the sat scored', 'sat score range'],
+  secondaryKeywords: ['sat calculator', 'digital sat score calculator', 'sat score calculator raw score', 'how is the sat scored', 'sat score range'],
   country: 'US',
   blurb: 'Add your section scores, check College Board benchmarks, or estimate a score from practice answers.',
   reviewCycle: 'regulated',

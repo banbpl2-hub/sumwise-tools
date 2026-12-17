@@ -21,8 +21,8 @@ export default {
   content: `
 <h2>State paycheck calculators</h2>
 <p>Each state page uses that state's own withholding formula, explains its rules and has worked examples:</p>
-<div class="state-links"><a class="btn ghost small" href="/paycheck-calculator/alabama">Alabama</a><a class="btn ghost small" href="/paycheck-calculator/georgia">Georgia</a><a class="btn ghost small" href="/paycheck-calculator/utah">Utah</a><a class="btn ghost small" href="/paycheck-calculator/virginia">Virginia</a></div>
-<p>We add a state only after checking every rate against that state's tax department. If you live in a state without a wage income tax, such as Florida or Washington, choose "Federal only" above. Texas has its own page: the <a href="/paycheck-calculator/texas">Texas paycheck calculator</a>.</p>
+<div class="state-links"><a class="btn ghost small" href="/paycheck-calculator/alabama">Alabama</a><a class="btn ghost small" href="/paycheck-calculator/florida">Florida</a><a class="btn ghost small" href="/paycheck-calculator/georgia">Georgia</a><a class="btn ghost small" href="/paycheck-calculator/illinois">Illinois</a><a class="btn ghost small" href="/paycheck-calculator/massachusetts">Massachusetts</a><a class="btn ghost small" href="/paycheck-calculator/michigan">Michigan</a><a class="btn ghost small" href="/paycheck-calculator/ohio">Ohio</a><a class="btn ghost small" href="/paycheck-calculator/pennsylvania">Pennsylvania</a><a class="btn ghost small" href="/paycheck-calculator/texas">Texas</a><a class="btn ghost small" href="/paycheck-calculator/utah">Utah</a><a class="btn ghost small" href="/paycheck-calculator/virginia">Virginia</a></div>
+<p>We add a state only after checking every rate against that state's tax department. If you live in a state without a wage income tax, such as Washington or Nevada, choose "Federal only" above. Texas and Florida have no state income tax, but their pages cover state-specific pay rules.</p>
 
 <h2>How to use the paycheck calculator</h2>
 <ol>

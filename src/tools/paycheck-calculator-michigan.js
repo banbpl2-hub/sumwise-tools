@@ -7,7 +7,7 @@ export default {
   name: 'Michigan Paycheck Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'michigan paycheck calculator',
-  secondaryKeywords: ['mi paycheck calculator', 'michigan salary calculator', 'michigan take home pay calculator', 'michigan hourly paycheck calculator', 'detroit paycheck calculator'],
+  secondaryKeywords: ['paycheck calculator michigan', 'mi paycheck calculator', 'michigan salary calculator', 'michigan take home pay calculator', 'michigan hourly paycheck calculator', 'detroit paycheck calculator'],
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-16',

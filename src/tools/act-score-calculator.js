@@ -3,7 +3,7 @@ export default {
   name: 'ACT Score Calculator',
   category: 'education-calculators',
   primaryKeyword: 'act score calculator',
-  secondaryKeywords: ['act composite score calculator', 'how is act composite calculated', 'act superscore calculator', 'act stem score'],
+  secondaryKeywords: ['act calculator', 'act composite score calculator', 'how is act composite calculated', 'act superscore calculator', 'act stem score'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
