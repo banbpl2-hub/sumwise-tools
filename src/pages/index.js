@@ -159,6 +159,6 @@ export const pages = [
 <h2>Not personal advice</h2>
 <p>${config.author.name} is not acting as your financial, tax or legal adviser. The calculators give estimates for education and planning. See the <a href="/disclaimer">disclaimer</a>.</p>
 <h2>Contact</h2>
-<p>Spotted a mistake or want a new calculator? Email ${E}.</p>`,
+<p>Spotted a mistake or want a new calculator? Email ${E}. You can also find ${config.author.name} on <a href="${config.author.linkedin}" rel="me noopener" target="_blank">LinkedIn</a>.</p>`,
   },
 ];

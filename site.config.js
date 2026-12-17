@@ -19,7 +19,8 @@ export default {
     name: 'Ibtesam Riaz',
     slug: 'author/ibtesam-riaz',
     jobTitle: 'Founder and editor',
-    sameAs: [],
+    linkedin: 'https://www.linkedin.com/in/ibtesamriaz',
+    sameAs: ['https://www.linkedin.com/in/ibtesamriaz'],
   },
 
   // Leave empty until you have the IDs. Nothing loads while blank.
