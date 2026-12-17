@@ -13,6 +13,15 @@ export default {
   locale: 'en_US',
   contactEmail: 'hello@tallyandtick.com', // forwarded to the owner's Gmail via ImprovMX
 
+  // Named author shown on every tool page and in schema (E-E-A-T).
+  // Add real profile links (LinkedIn etc.) to sameAs when available.
+  author: {
+    name: 'Ibtesam Riaz',
+    slug: 'author/ibtesam-riaz',
+    jobTitle: 'Founder and editor',
+    sameAs: [],
+  },
+
   // Leave empty until you have the IDs. Nothing loads while blank.
   googleSiteVerification: '',      // Search Console HTML-tag value
   ga4MeasurementId: '',            // e.g. G-XXXXXXX

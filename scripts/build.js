@@ -41,6 +41,9 @@ const today = new Date().toISOString().slice(0, 10);
     else if (m.reviewBy < today) warnings.push(`rate table ${k} passed its review date (${m.reviewBy}): re-verify against ${m.url || m.urls[0]}`);
   }
 }
+const AUTHOR = config.author;
+const ORG_ID = config.url + '/#organization';
+const PERSON_ID = `${config.url}/${AUTHOR.slug}#person`;
 const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
 
 // 2. Copy static assets + content hashes for cache busting
@@ -89,7 +92,7 @@ for (const t of tools) {
 <header class="tool-head">
   <h1>${esc(t.h1)}</h1>
   <p class="lede">${esc(t.lede)}</p>
-  <p class="meta-line"><span>Last updated <time datetime="${t.updated}">${fmtDate(t.updated)}</time></span><span>${t.country === 'US' ? 'United States' : 'Works in ' + esc(t.country)}</span><span><a href="/editorial-policy">How we check our calculators</a></span></p>
+  <p class="meta-line"><span>By <a href="/${AUTHOR.slug}" rel="author">${esc(AUTHOR.name)}</a></span><span>Last updated <time datetime="${t.updated}">${fmtDate(t.updated)}</time></span><span>${t.country === 'US' ? 'United States' : 'Works in ' + esc(t.country)}</span><span><a href="/editorial-policy">How we check our calculators</a></span></p>
 </header>
 <div class="calc${t.layout === 'wide' ? ' tc-wide' : ''}">${t.calculator}</div>
 ${t.stateFacts ? `<section class="facts" aria-labelledby="facts-h"><h2 id="facts-h">${esc(t.factsTitle || 'At a glance')}</h2><ul>${t.stateFacts.map((f) => `<li>${f}</li>`).join('')}</ul></section>` : ''}
@@ -108,7 +111,8 @@ ${sources}
     applicationCategory: t.appCategory || (t.category === 'education-calculators' ? 'EducationalApplication' : 'FinanceApplication'),
     operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, datePublished: t.published, dateModified: t.updated,
-    publisher: { '@type': 'Organization', name: config.name, url: config.url },
+    author: { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR.name, url: abs('/' + AUTHOR.slug) },
+    publisher: { '@type': 'Organization', '@id': ORG_ID, name: config.name, url: config.url + '/' },
   }];
   if (t.faqs?.length) schema.push(faqSchema(t.faqs));
   out(path, page({ title: t.title, description: t.description, path, crumbs, body, schema, scripts: [t.script] }));
@@ -148,7 +152,7 @@ for (const c of categories) {
 // 5. Static pages
 for (const p of pages) {
   const path = `/${p.slug}`;
-  out(path, page({ title: p.title, description: p.description, path, crumbs: [{ name: 'Home', path: '/' }, { name: p.h1, path }],
+  out(path, page({ title: p.title, description: p.description, path, crumbs: [{ name: 'Home', path: '/' }, { name: p.h1, path }], schema: p.schema || [],
     body: `<div class="wrap narrow"><h1>${esc(p.h1)}</h1><article class="content">${p.body}</article></div>` }));
   registry.push({ type: 'page', name: p.title, url: path, status: 'built – awaiting deploy', words: words(p.body), title: p.title, description: p.description });
 }
@@ -174,10 +178,12 @@ for (const p of pages) {
 </div></section>
 </div>`;
   const schema = [
-    { '@context': 'https://schema.org', '@type': 'WebSite', name: config.name, url: config.url + '/' },
-    { '@context': 'https://schema.org', '@type': 'Organization', name: config.name, url: config.url + '/', logo: abs('/favicon.svg'), email: config.contactEmail },
+    { '@context': 'https://schema.org', '@type': 'WebSite', '@id': config.url + '/#website', name: config.name, url: config.url + '/',
+      description: config.tagline, inLanguage: 'en', publisher: { '@id': ORG_ID } },
+    { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: config.name, url: config.url + '/', logo: abs('/favicon.svg'), email: config.contactEmail,
+      founder: { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR.name, url: abs('/' + AUTHOR.slug) } },
   ];
-  out('/', page({ title: `${config.name}: Free Financial Calculators That Show Their Work`, description: 'Free financial calculators with formulas you can check: Coast FIRE, annuity, time card, property tax and SAT score calculators for the US, UK, Canada and Australia.', path: '/', body, schema }));
+  out('/', page({ title: `${config.name}: Free Calculators and Online Timers`, description: 'Free calculators that show their formulas: paycheck by state, Coast FIRE, mortgage, construction, GPA and SAT tools, plus online timers for any length of time.', path: '/', body, schema }));
   registry.unshift({ type: 'home', name: 'Homepage', url: '/', status: 'built – awaiting deploy' });
 }
 

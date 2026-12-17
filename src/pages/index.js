@@ -18,6 +18,8 @@ export const pages = [
 </ul>
 <h2>Who uses ${N}</h2>
 <p>Our calculators are used by people planning for retirement, small-business owners running payroll, students preparing for tests and homeowners budgeting for property tax. We focus on the United States, the United Kingdom, Canada and Australia, and we note clearly when a tool applies to only one country.</p>
+<h2>Who runs ${N}</h2>
+<p>${N} was founded and is run by <a href="/${config.author.slug}">${config.author.name}</a>, who chooses which tools we build, sets our sourcing rules and handles corrections. Read more on the <a href="/${config.author.slug}">author page</a>.</p>
 <h2>How we make money</h2>
 <p>${N} is free to use and is supported by advertising. Advertisers never influence our calculations or content. Ads are placed so they do not interrupt the calculators. See our <a href="/editorial-policy">editorial policy</a> for how we keep content independent.</p>
 <h2>Get in touch</h2>
@@ -129,5 +131,34 @@ export const pages = [
 <p>We may update these terms. Continued use of the site after changes means you accept the new terms.</p>
 <h2>Contact</h2>
 <p>${E}</p>`,
+  },
+  {
+    slug: config.author.slug, title: `${config.author.name}, Founder and Editor`, h1: config.author.name,
+    description: `${config.author.name} is the founder and editor of ${N}. Learn how each calculator and timer is sourced, tested and corrected, and how to get in touch.`,
+    schema: [{
+      '@context': 'https://schema.org', '@type': 'ProfilePage',
+      mainEntity: {
+        '@type': 'Person', '@id': `${config.url}/${config.author.slug}#person`, name: config.author.name,
+        jobTitle: config.author.jobTitle, url: `${config.url}/${config.author.slug}`,
+        worksFor: { '@id': `${config.url}/#organization` },
+        ...(config.author.sameAs.length ? { sameAs: config.author.sameAs } : {}),
+      },
+    }],
+    body: `
+<p class="lede">Founder and editor of ${N}</p>
+<p>${config.author.name} started ${N} to build money calculators and online timers that are simple to use and honest about how they work. ${config.author.name} decides which tools the site builds, sets the rules every page must follow and is responsible for everything published here.</p>
+<h2>What ${config.author.name} does on ${N}</h2>
+<ul>
+<li><strong>Chooses the tools.</strong> New calculators are picked from questions people actually search for, such as take-home pay by state, Coast FIRE numbers and test scores.</li>
+<li><strong>Sets the sourcing rules.</strong> Tax rates, scoring rules and other changing figures must come from official or reputable published sources, which are linked at the bottom of each page.</li>
+<li><strong>Signs off on testing.</strong> Each calculator is checked against worked examples and automated tests before it goes live, as described in our <a href="/editorial-policy">editorial policy</a>.</li>
+<li><strong>Handles corrections.</strong> Reports of errors go straight to ${config.author.name}, and confirmed errors are fixed with the page date updated.</li>
+</ul>
+<h2>How the tools are built</h2>
+<p>${N} uses software tools, including AI, to help draft content and write code. Every formula, rate and claim is checked against the cited sources and tested before publishing. That process, and its limits, are set out in the <a href="/editorial-policy">editorial policy</a>.</p>
+<h2>Not personal advice</h2>
+<p>${config.author.name} is not acting as your financial, tax or legal adviser. The calculators give estimates for education and planning. See the <a href="/disclaimer">disclaimer</a>.</p>
+<h2>Contact</h2>
+<p>Spotted a mistake or want a new calculator? Email ${E}.</p>`,
   },
 ];

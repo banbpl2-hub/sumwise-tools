@@ -958,7 +958,7 @@
     "name": "About Tally & Tick",
     "url": "/about",
     "status": "built – awaiting deploy",
-    "words": 283,
+    "words": 316,
     "title": "About Tally & Tick",
     "description": "Tally & Tick builds free, transparent calculators and online timers for people in the US, UK, Canada and Australia. Learn who we are and how we work."
   },
@@ -1006,5 +1006,14 @@
     "words": 247,
     "title": "Terms and Conditions",
     "description": "The terms and conditions that apply when you use Tally & Tick and its free online financial calculators."
+  },
+  {
+    "type": "page",
+    "name": "Ibtesam Riaz, Founder and Editor",
+    "url": "/author/ibtesam-riaz",
+    "status": "built – awaiting deploy",
+    "words": 239,
+    "title": "Ibtesam Riaz, Founder and Editor",
+    "description": "Ibtesam Riaz is the founder and editor of Tally & Tick. Learn how each calculator and timer is sourced, tested and corrected, and how to get in touch."
   }
 ]
