@@ -20,7 +20,7 @@ export default {
   h1: '40 Minute Timer',
   lede: 'Press Start and this page counts down forty minutes, then rings. Forty minutes is two thirds of an hour: long enough for deep work or a full game, short enough to leave room for a break before the hour is out.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/45-minute-timer', 'timers/30-minute-timer', 'time-card-calculator'],
+  related: ['timers/35-minute-timer', 'timers/45-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 2400, name: '40 Minute Timer' }),
   content: `
 <h2>How to run the 40 minute timer</h2>

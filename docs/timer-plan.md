@@ -31,6 +31,9 @@ cluster shares one volume; do not add variant volumes together.
 | 2026-12-17 | /timers/50-minute-timer | 50 minute timer (Semrush: KD unverified (OpenSEO 0, vol 27,100 on 2026-12-17); Semrush had no API units on 2026-12-17) | 40,500 |
 | 2026-12-17 | /timers/13-minute-timer | 13 minute timer (Semrush: KD unverified (OpenSEO 0, vol 33,100 on 2026-12-17); Semrush had no API units on 2026-12-17) | 40,500 |
 | 2026-12-17 | /timers/2-hour-timer | 2 hour timer (Semrush: KD unverified (OpenSEO 0, vol 33,100 on 2026-12-17); Semrush had no API units on 2026-12-17) | 33,100 |
+| 2026-12-18 | /timers/35-minute-timer | 35 minute timer (Semrush: KD unverified (OpenSEO 0, vol 33,100 from the 2026-12-13 data); on 2026-12-18 Semrush had no API units and OpenSEO had too few credits for a fresh check) | 33,100 |
+| 2026-12-18 | /timers/11-minute-timer | 11 minute timer (Semrush: KD unverified (OpenSEO 0, vol 22,200 from the 2026-12-13 data); no fresh check possible on 2026-12-18) | 22,200 |
+| 2026-12-18 | /timers/60-minute-timer | 60 minute timer (Semrush: KD unverified (OpenSEO 0, vol 22,200 from the 2026-12-13 data); no fresh check possible on 2026-12-18); "1 hour timer" (Semrush 90,500 / 34) is a secondary | 22,200 |
 
 ## Queue (build top to bottom, 3 a day)
 
@@ -39,9 +42,6 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 
 | # | Page slug | Primary keyword | Semrush vol / KD | OpenSEO vol / KD | Cluster variants seen in data | Status |
 |---|---|---|---|---|---|---|
-| 13 | timers/35-minute-timer | 35 minute timer | unverified | 33,100 / 0 | timer 35 minutes | todo |
-| 14 | timers/11-minute-timer | 11 minute timer | unverified | 22,200 / 0 | timer for 11 minutes | todo |
-| 15 | timers/60-minute-timer | 60 minute timer | unverified | 22,200 / 0 | timer 60 minutes (page also covers "1 hour timer", Semrush KD 34) | todo |
 | 16 | timers/3-hour-timer | 3 hour timer | unverified | 12,100 / 0 | timer 3 hours | todo |
 | 17 | timers/19-minute-timer | 19 minute timer | unverified | 14,800 / 0 | 19 minutes timer | todo |
 

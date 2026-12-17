@@ -359,7 +359,7 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
 </tbody></table></div>
 
 <h2>Choosing the right length of timer</h2>
-<p>Different tasks suit different lengths of time. Short timers of one to five minutes are ideal for quick, repeated tasks: brushing teeth, resting between exercise sets, steeping tea or giving students a fast brain break. Timers of ten to twenty minutes fit focused activities with a clear end, such as a reading session, a short quiz, a power nap or a burst of tidying. Longer timers of thirty minutes to an hour work well for study blocks, baking and meetings, where you want a firm stop without watching the clock.</p>
+<p>Different tasks suit different lengths of time. Short timers of one to five minutes are ideal for quick, repeated tasks: brushing teeth, resting between exercise sets, steeping tea or giving students a fast brain break. Timers of ten to twenty minutes fit focused activities with a clear end, such as a reading session, a short quiz, a power nap or a burst of tidying. Longer timers of thirty minutes to <a href="/timers/60-minute-timer">an hour</a> work well for study blocks, baking and meetings, where you want a firm stop without watching the clock.</p>
 <p>If you are trying to build a habit, start shorter than you think you need. A five-minute timer feels easy to begin, and once you have started, it is often easy to keep going. If you are trying to limit something, such as screen time or a meeting that tends to overrun, set the timer before you start and agree in advance what happens when it rings.</p>
 
 <h2>Timers for focus and productivity</h2>

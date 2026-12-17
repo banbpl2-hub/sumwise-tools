@@ -20,7 +20,7 @@ export default {
   h1: '50 Minute Timer',
   lede: 'Press Start and this page counts down fifty minutes, then rings. That leaves ten minutes of the hour for a break, which is why fifty minutes is such a popular length for focused work, revision and training sessions.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/45-minute-timer', 'timers/40-minute-timer', 'time-card-calculator'],
+  related: ['timers/45-minute-timer', 'timers/60-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 3000, name: '50 Minute Timer' }),
   content: `
 <h2>Using the 50 minute timer</h2>

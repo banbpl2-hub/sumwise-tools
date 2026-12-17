@@ -20,7 +20,7 @@ export default {
   h1: '12 Minute Timer',
   lede: 'Press Start and this page counts down twelve minutes, then sounds an alarm. It is the length of the classic Cooper running test and a handy block for intervals, quizzes and short bursts of work.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/15-minute-timer', 'timers/13-minute-timer', 'time-card-calculator'],
+  related: ['timers/11-minute-timer', 'timers/13-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 720, name: '12 Minute Timer' }),
   content: `
 <h2>Starting the 12 minute timer</h2>

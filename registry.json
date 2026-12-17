@@ -631,6 +631,22 @@
   },
   {
     "type": "tool",
+    "name": "11 Minute Timer",
+    "url": "/timers/11-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "11 minute timer",
+    "secondaryKeywords": "11 minutes timer; eleven minute timer; eleven minutes timer; timer 11 minutes; timer 11 minute; timer for 11 minutes; set a timer for 11 minutes; 11 min timer; 11 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "review": "stable",
+    "words": 766,
+    "title": "11 Minute Timer: Free Countdown for an 11 Minute Walk",
+    "description": "Free 11 minute timer with alarm. Time the daily 11 minute brisk walk from the Cambridge study, a quick task or a class activity. Full screen, no sign-up."
+  },
+  {
+    "type": "tool",
     "name": "12 Minute Timer",
     "url": "/timers/12-minute-timer",
     "category": "Online Timers",
@@ -759,6 +775,22 @@
   },
   {
     "type": "tool",
+    "name": "35 Minute Timer",
+    "url": "/timers/35-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "35 minute timer",
+    "secondaryKeywords": "35 minutes timer; thirty five minute timer; thirty-five minute timer; timer 35 minutes; timer 35 minute; timer for 35 minutes; set a timer for 35 minutes; 35 min timer; 35 minute countdown",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "review": "stable",
+    "words": 785,
+    "title": "35 Minute Timer: Free Countdown for SAT and ACT Practice",
+    "description": "Free 35 minute timer with alarm. Time an SAT Math module or the ACT English test, a bake or a work sprint with a thirty-five minute countdown. No sign-up."
+  },
+  {
+    "type": "tool",
     "name": "40 Minute Timer",
     "url": "/timers/40-minute-timer",
     "category": "Online Timers",
@@ -820,6 +852,22 @@
     "words": 688,
     "title": "6 Minute Timer: Free Six Minute Countdown and Alarm",
     "description": "Free 6 minute timer with alarm. Count down six minutes, exactly one tenth of an hour, for walking practice, timed talks, billing blocks or cooking. No sign-up."
+  },
+  {
+    "type": "tool",
+    "name": "60 Minute Timer",
+    "url": "/timers/60-minute-timer",
+    "category": "Online Timers",
+    "primaryKeyword": "60 minute timer",
+    "secondaryKeywords": "60 minutes timer; sixty minute timer; sixty minutes timer; timer 60 minutes; timer 60 minute; timer for 60 minutes; set a timer for 60 minutes; 60 min timer; 60 minute countdown; 1 hour timer; one hour timer; timer 1 hour; timer for 1 hour; set a timer for 1 hour; 1 hr timer",
+    "country": "every country",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "review": "stable",
+    "words": 717,
+    "title": "60 Minute Timer: Free 1 Hour Countdown with Alarm",
+    "description": "Free 60 minute timer with alarm. Count down one hour for children's daily activity, a lesson, a meeting, an exam paper or a deep-work block. Full screen, no sign-up."
   },
   {
     "type": "tool",
