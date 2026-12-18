@@ -5,7 +5,7 @@ export default {
   name: 'Paycheck Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'paycheck calculator',
-  secondaryKeywords: ['salary paycheck calculator', 'take home pay calculator', 'hourly paycheck calculator', 'net pay calculator', 'paycheck tax calculator', 'gross to net calculator'],
+  secondaryKeywords: ['salary paycheck calculator', 'take home pay calculator', 'hourly paycheck calculator', 'net pay calculator', 'paycheck tax calculator', 'gross to net calculator', 'hourly payroll calculator'],
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-12',
@@ -59,8 +59,8 @@ export default {
 <tr><th>Take-home pay</th><th class="num">$1,940.69</th></tr></tbody></table></div>
 <p>That is about $50,458 a year, with 15.9% of gross pay going to taxes. Through our state calculators, the same salary takes home $1,854.32 per paycheck in Georgia, $1,844.06 in Alabama, $1,840.30 in Virginia and $1,838.00 in Utah.</p>
 
-<h2>Salary vs. hourly</h2>
-<p>For hourly workers, gross pay per paycheck is your rate times regular hours, plus overtime hours at 1.5× the rate. Someone earning $22 an hour for 80 hours every two weeks grosses $1,760 and, filing single with no state tax, takes home about $1,500.62. If you track hours on a time sheet, our <a href="/time-card-calculator">time card calculator</a> totals your week, including overtime, before you estimate taxes here.</p>
+<h2>Hourly payroll calculator: salary vs. hourly pay</h2>
+<p>Choose <strong>By the hour</strong> to use this as an hourly payroll calculator, for your own paycheck or an employee’s. Gross pay per paycheck is the hourly rate times regular hours, plus overtime hours at 1.5× the rate. For example, 4 overtime hours at $22 an hour add 4 × $33 = $132, so 80 regular hours plus 4 overtime hours gross $1,892. Someone earning $22 an hour for 80 hours every two weeks grosses $1,760 and, filing single with no state tax, takes home about $1,500.62. If you track hours on a time sheet, our <a href="/time-card-calculator">time card calculator</a> totals your week, including overtime, before you estimate taxes here.</p>
 
 <h2>Limitations</h2>
 <ul>

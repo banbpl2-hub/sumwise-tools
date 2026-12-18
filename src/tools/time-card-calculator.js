@@ -3,7 +3,7 @@ export default {
   name: 'Time Card Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'time card calculator',
-  secondaryKeywords: ['timesheet calculator', 'time card calculator with lunch', 'weekly time card calculator', 'time card calculator overtime', 'hours calculator'],
+  secondaryKeywords: ['timesheet calculator', 'time card calculator with lunch', 'weekly time card calculator', 'time card calculator overtime', 'hours calculator', 'calculate your work hours online'],
   country: 'US',
   blurb: 'Total a week of shifts with breaks and overnight work, and get overtime, decimal hours and gross pay.',
   reviewCycle: 'regulated',
@@ -63,7 +63,8 @@ export default {
   </dl>
 </section>`,
   content: `
-<h2>How to use the time card calculator</h2>
+<h2>How to calculate your work hours online</h2>
+<p>This calculator runs in your browser, so you can total your work hours online without signing up or installing anything, and nothing you enter is sent to us.</p>
 <ol>
 <li>Optionally enter the employee’s name, the first day of the work week and the hourly wage.</li>
 <li>For each day worked, enter the clock-in and clock-out times and any <strong>unpaid</strong> break in minutes. Leave days off blank.</li>

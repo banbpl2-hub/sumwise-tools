@@ -164,7 +164,7 @@ for (const p of pages) {
     return list.length ? `<h2 style="margin-top:1.6rem"><a href="/${c.slug}" style="color:inherit;text-decoration:none">${esc(c.name)}</a></h2><div class="cards">${list.map((t) => card(t, c.navLabel)).join('')}</div>` : '';
   }).join('');
   const body = `<section class="hero"><div class="wrap">
-<h1>Money calculators that show their work</h1>
+<h1>Free online calculators that show their work</h1>
 <p class="lede">Free, fast tools for retirement, payroll, taxes, test scores and everyday timing. Every result comes with the formula, the assumptions and the sources behind it, so you can trust the number or challenge it.</p>
 <div class="pill-row"><span class="pill">No sign-up</span><span class="pill">Formulas on every page</span><span class="pill">Runs in your browser</span><span class="pill">US · UK · Canada · Australia</span></div>
 </div></section>
@@ -183,7 +183,7 @@ for (const p of pages) {
     { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: config.name, url: config.url + '/', logo: abs('/favicon.svg'), email: config.contactEmail,
       founder: { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR.name, url: abs('/' + AUTHOR.slug) } },
   ];
-  out('/', page({ title: `${config.name}: Free Calculators and Online Timers`, description: 'Free calculators that show their formulas: paycheck by state, Coast FIRE, mortgage, construction, GPA and SAT tools, plus online timers for any length of time.', path: '/', body, schema }));
+  out('/', page({ title: `Free Online Calculators & Timers | ${config.name}`, description: 'Free calculators that show their formulas: paycheck by state, Coast FIRE, mortgage, construction, GPA and SAT tools, plus online timers for any length of time.', path: '/', body, schema }));
   registry.unshift({ type: 'home', name: 'Homepage', url: '/', status: 'built – awaiting deploy' });
 }
 
