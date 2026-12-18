@@ -20,7 +20,7 @@ export default {
   h1: '2 Hour Timer',
   lede: 'Press Start and this page counts down two hours, then rings. Two hours is the limit food safety agencies give for leaving perishable food out, and the longest gap the FDA advises between coats of sunscreen.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/60-minute-timer', 'timers/30-minute-timer', 'time-card-calculator'],
+  related: ['timers/60-minute-timer', 'timers/3-hour-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 7200, name: '2 Hour Timer' }),
   content: `
 <h2>Running the 2 hour timer</h2>

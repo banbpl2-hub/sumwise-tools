@@ -13,7 +13,7 @@ export default {
   blurb: 'A 45 minute countdown with alarm for lessons, study blocks, workouts and baking.',
   reviewCycle: 'stable',
   published: '2026-12-14',
-  updated: '2026-12-14',
+  updated: '2026-12-19',
   layout: 'wide',
   title: '45 Minute Timer: Free Countdown for Classes and Workouts',
   description: 'Free 45 minute timer with alarm. Start a three-quarter-hour countdown for a lesson, study block, gym session or bake. Full screen, custom sounds, no sign-up.',
@@ -31,7 +31,7 @@ export default {
 </ol>
 <p>Forty-five minutes is long enough that you may wander away from the screen. Turn on “Repeat alarm until stopped” in Settings so the sound keeps going until you come back.</p>
 
-<figure class="art"><img src="/assets/img/timers/45-minute-timer.svg" alt="45 minute timer clock face with three quarters of the dial shaded" width="400" height="400" loading="lazy"><figcaption>A 45 minute timer sweeps three quarters of the way around the clock, from 12 to 9.</figcaption></figure>
+<figure class="art"><img src="/assets/img/timers/45-minute-timer.svg" alt="45 minute timer clock face with three quarters of the dial shaded" width="400" height="400" loading="lazy"><figcaption>The countdown sweeps three quarters of the way around the clock, from 12 to 9.</figcaption></figure>
 
 <h2>Timer for 45 minutes: where this length shows up</h2>
 <h3>Each half of a football (soccer) match</h3>
@@ -39,9 +39,9 @@ export default {
 <h3>Lessons and tutoring sessions</h3>
 <p>Many schools and private tutors plan lessons in blocks of around 45 minutes. Putting the countdown on a projector lets students pace a starter, the main task and a plenary without asking how long is left. Silent mode with a flashing display works well during tests.</p>
 <h3>Deep-work and study blocks</h3>
-<p>Some people find a 25 minute Pomodoro too short for writing, coding or revision that takes a while to get into. A 45 minute block followed by a 15 minute break fits neatly into an hour, so you can run several cycles and still start each one on the hour. If you prefer the shorter classic cycle, use the <a href="/timers/25-minute-timer">25 minute timer</a> instead.</p>
+<p>Some people find a 25 minute Pomodoro too short for writing, coding or revision that takes a while to get into. A three-quarter-hour block followed by a 15 minute break fits neatly into an hour, so you can run several cycles and still start each one on the hour. If you prefer the shorter classic cycle, use the <a href="/timers/25-minute-timer">25 minute timer</a> instead.</p>
 <h3>Gym sessions and long walks</h3>
-<p>A 45 minute workout leaves room for a warm-up, a main set and a cool-down. Set the timer when you step on the gym floor and you will know exactly when to wrap up, which is handy before work or school pick-up.</p>
+<p>A workout of this length leaves room for a warm-up, a main set and a cool-down. Set the timer when you step on the gym floor and you will know exactly when to wrap up, which is handy before work or school pick-up.</p>
 <h3>Baking and slow cooking</h3>
 <p>Plenty of cakes, casseroles and tray bakes spend somewhere around three quarters of an hour in the oven. Recipes and ovens vary, so start this timer for the recipe’s stated time and check for doneness at the end rather than relying on the clock alone.</p>
 
@@ -50,19 +50,19 @@ export default {
 <tr><td>Seconds</td><td class="num">2,700</td></tr>
 <tr><td>Hours (decimal)</td><td class="num">0.75</td></tr>
 <tr><td>Share of an hour</td><td class="num">75% (three quarters)</td></tr>
-<tr><td>Two back-to-back 45 minute blocks</td><td class="num">90 minutes</td></tr>
-<tr><td>Five 45 minute sessions in a week</td><td class="num">225 minutes (3.75 hours)</td></tr>
+<tr><td>Two back-to-back blocks</td><td class="num">90 minutes</td></tr>
+<tr><td>Five sessions in a week</td><td class="num">225 minutes (3.75 hours)</td></tr>
 </tbody></table></div>
-<p>On a timesheet, 45 minutes is written as 0.75 hours. The <a href="/time-card-calculator">time card calculator</a> does that conversion for every shift in a week, including unpaid breaks.</p>
+<p>On a timesheet, this is written as 0.75 hours. The <a href="/time-card-calculator">time card calculator</a> does that conversion for every shift in a week, including unpaid breaks.</p>
 
 <h2>Set a timer for 45 minutes on a laptop, phone or classroom screen</h2>
 <p>The countdown is tied to your device’s clock rather than to on-screen animation, so it stays correct if you open other tabs during a long session. On laptops, check that the system volume is up before you start; a quiet chime is easy to miss after three quarters of an hour of concentration. On phones, the page asks the screen to stay awake, but some browsers ignore that request in battery-saver mode, so plug the phone in for a long countdown. For a whiteboard or TV, press <strong>F</strong> for full screen.</p>
 <p>Want a different length? The <a href="/timers/30-minute-timer">30 minute timer</a> covers a half-hour slot, or browse every option on the <a href="/timers">online timers</a> page.</p>`,
   faqs: [
     { q: 'How do I set a 45 minute timer?', a: 'Open this page and press Start or the space bar. The countdown runs from 45:00 to 0:00 and then sounds an alarm.' },
-    { q: 'How many seconds are in 45 minutes?', a: '2,700 seconds. In decimal hours, 45 minutes is 0.75 hours.' },
-    { q: 'How long is each half of a soccer match?', a: 'Under the IFAB Laws of the Game, a match is two equal halves of 45 minutes, with a half-time interval of no more than 15 minutes. Competitions can set shorter times, for example for youth games.' },
-    { q: 'Is 45 minutes a good length for studying?', a: 'Many students use it for subjects that need time to get into. Pair each 45 minute block with a 15 minute break so each cycle lasts exactly one hour.' },
+    { q: 'How many seconds are in 45 minutes?', a: '2,700 seconds. In decimal hours, that is 0.75.' },
+    { q: 'How long is each half of a soccer match?', a: 'Under the IFAB Laws of the Game, a match is two equal halves, each three quarters of an hour, with a half-time interval of no more than 15 minutes. Competitions can set shorter times, for example for youth games.' },
+    { q: 'Is 45 minutes a good length for studying?', a: 'Many students use it for subjects that need time to get into. Pair each block with a 15 minute break so each cycle lasts exactly one hour.' },
     { q: 'Will the alarm keep ringing if I leave the room?', a: 'Yes, if “Repeat alarm until stopped” is ticked in Settings. Keep the tab open and the volume on.' },
   ],
   sources: [

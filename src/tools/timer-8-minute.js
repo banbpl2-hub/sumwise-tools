@@ -14,7 +14,7 @@ export default {
   blurb: 'An eight minute countdown with alarm for interval workouts, warm-up tasks, timed writing and cooking.',
   reviewCycle: 'stable',
   published: '2026-12-14',
-  updated: '2026-12-14',
+  updated: '2026-12-19',
   layout: 'wide',
   title: '8 Minute Timer: Free Eight Minute Countdown With Alarm',
   description: 'Free 8 minute timer with alarm. Run an eight minute countdown for interval training, a class warm-up, timed writing or cooking. Big digits, no sign-up.',
@@ -60,10 +60,10 @@ export default {
 <p>For shorter jobs, the <a href="/timers/2-minute-timer">2 minute timer</a> is ideal, and the <a href="/timers/15-minute-timer">15 minute timer</a> suits a longer task. See the full list on the <a href="/timers">online timers</a> page.</p>`,
   faqs: [
     { q: 'How do I set an 8 minute timer?', a: 'Open this page and press Start or the space bar. The countdown runs from 8:00 to 0:00, then an alarm sounds and a Time’s up box appears.' },
-    { q: 'How many seconds are in 8 minutes?', a: '480 seconds. In decimal hours, 8 minutes is about 0.133 hours.' },
+    { q: 'How many seconds are in 8 minutes?', a: '480 seconds. In decimal hours, that is about 0.133.' },
     { q: 'How long does sunlight take to reach Earth?', a: 'About 8 minutes and 20 seconds on average, according to the Smithsonian National Air and Space Museum, because the Sun is about 150 million kilometres away.' },
     { q: 'How many Tabata rounds fit in 8 minutes?', a: 'Two. One Tabata-style round is eight intervals of 20 seconds on and 10 seconds off, which is four minutes.' },
-    { q: 'Can I change the timer to 8 minutes 30 seconds?', a: 'Yes. Open Settings, type 8:30 and press Enter. You can also press +1 min while it runs to add a minute.' },
+    { q: 'Can I change the timer to eight and a half minutes?', a: 'Yes. Open Settings, type 8:30 and press Enter. You can also press +1 min while it runs to add a minute.' },
   ],
   sources: [
     { name: 'Smithsonian National Air and Space Museum, How long does it take light from the Sun to get to Earth?', url: 'https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth' },
