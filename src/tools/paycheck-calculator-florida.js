@@ -30,7 +30,7 @@ export default {
   ],
   content: `
 <h2>What comes out of a Florida paycheck</h2>
-<p>Florida is one of the few states that does not tax wages at all, so a Florida pay stub is short. Federal income tax is worked out from your Form W-4. Social Security is 6.2% of wages up to the 2027 wage base of $192,300, and Medicare is 1.45% of all wages plus 0.9% on wages above $200,000. After that come only the deductions you choose, such as 401(k) contributions and health insurance premiums.</p>
+<p>Florida is one of the few states that does not tax wages at all, so a Florida pay stub is short. Federal income tax withholding is worked out from your Form W-4 and your pay period. Social Security is 6.2% of wages up to the 2027 wage base of $192,300, and Medicare is 1.45% of all wages. Once your wages for the year pass $200,000, your employer also withholds the 0.9% Additional Medicare Tax on the excess, whatever your filing status. After that come only the deductions you choose, such as 401(k) contributions and health insurance premiums.</p>
 
 <h2>Example: $55,000 salary in Florida</h2>
 <p>A single employee earning $55,000 a year, paid every two weeks, with no pre-tax deductions:</p>
@@ -56,7 +56,7 @@ export default {
 <li><strong>Other costs.</strong> Florida funds government mainly through sales tax and property tax, and home insurance costs have risen sharply in parts of the state. Our <a href="/property-tax-calculator">property tax calculator</a> helps with that side of the comparison.</li>
 </ul>
 
-<h2>Pay frequency in Florida</h2>
+<h2>Pay periods and pay frequency in Florida</h2>
 <p>Florida has no general state law setting how often private employers must pay wages, so pay schedules follow the employer's policy and federal law. Weekly, every-two-weeks, twice-a-month and monthly schedules are all common. Your annual federal tax is the same whichever schedule you are on; only the amount per paycheck changes. Choose your pay frequency in the calculator to see your per-paycheck figures.</p>
 
 <h2>How pre-tax deductions change a Florida paycheck</h2>

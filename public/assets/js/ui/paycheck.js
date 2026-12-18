@@ -40,7 +40,7 @@ function run() {
     ['Gross pay', m2(p.gross)],
     ['Federal income tax', `− ${m2(p.federal)}`],
     ['Social Security (6.2%)', `− ${m2(p.socialSecurity)}`],
-    ['Medicare (1.45%)', `− ${m2(p.medicare)}`],
+    [r.annual.medicare > 0.0145 * r.annual.gross + 0.01 ? 'Medicare (1.45% + 0.9% Additional Medicare Tax over $200k)' : 'Medicare (1.45%)', `− ${m2(p.medicare)}`],
   ];
   if (state) rows.push([`${STATES[state].name} income tax`, STATES[state].type === 'none' ? 'None' : `− ${m2(p.state)}`]);
   if (p.local) rows.push([({ michigan: 'City income tax', pennsylvania: 'Local EIT + Local Services Tax', ohio: 'City + school district tax' })[state] || 'City occupational tax', `− ${m2(p.local)}`]);
