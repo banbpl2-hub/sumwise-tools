@@ -49,6 +49,26 @@ After the queue is empty: research the next clusters (e.g. 90 second, 16–18, 2
 and use-case timers such as classroom, workout, egg, meditation, sleep, stopwatch) with Semrush, add
 them here with real numbers, then continue. Never invent volumes or KD.
 
+## Variety plan (owner decision, 2026-12-18)
+
+Search Console's first data shows timers ranking faster than the finance tools, so timers stay at 3 a day,
+but the site must not become dozens of near-identical "N minute timer" pages. From now on, **at least one of
+the 3 pages each day should be a use-case timer** that does something a plain countdown does not.
+A use-case page needs a real feature difference, not just new text around the same widget:
+
+| Candidate cluster | What makes it a different tool | Widget work needed | KD |
+|---|---|---|---|
+| pomodoro timer | Automatic work/break cycles (25/5, long break after 4), session counter | cycle mode in timer engine | needs owner KD check |
+| interval timer / tabata timer | Work/rest rounds with round counter and distinct sounds | interval mode | needs owner KD check |
+| stopwatch online | Counts up, laps, split times | count-up mode | needs owner KD check |
+| classroom timer / visual timer | Large colour-changing face for projectors, no distractions | display preset | needs owner KD check |
+| egg timer | Soft/medium/hard presets with sourced cooking times (USDA/egg board) | presets only | needs owner KD check |
+| meditation timer | Interval bells, gentle start/end sounds, no ticking | interval bells | needs owner KD check |
+
+Rules: build a row only after its primary keyword's KD is filled in from Semrush (≤ 29). If Semrush and
+OpenSEO both have no credits, do NOT build rows that have no KD data at all; report that they are waiting
+for a KD check instead. Each use-case page goes in the same `timers` category and links to 2–3 duration pages.
+
 ## Blocked (Semrush KD above 29 on 2026-12-13)
 
 | Cluster | Semrush vol / KD | Note |
