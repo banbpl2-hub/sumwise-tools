@@ -5,7 +5,7 @@ export default {
   name: 'Paycheck Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'paycheck calculator',
-  secondaryKeywords: ['salary paycheck calculator', 'take home pay calculator', 'hourly paycheck calculator', 'net pay calculator', 'paycheck tax calculator', 'gross to net calculator', 'hourly payroll calculator'],
+  secondaryKeywords: ['salary paycheck calculator', 'take home pay calculator', 'hourly paycheck calculator', 'net pay calculator', 'paycheck tax calculator', 'gross to net calculator', 'hourly payroll calculator', 'easy payroll calculator', 'how to calculate check amount'],
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-12',
@@ -32,10 +32,19 @@ export default {
 <li>Pick how often you are paid and the filing status on your Form W-4.</li>
 <li>Open <em>Deductions and W-4 details</em> to add 401(k) contributions, health premiums, or the amounts in Steps 2–4 of your W-4.</li>
 </ol>
-<p>The result shows your take-home pay per paycheck and per year, with every deduction listed. Nothing you enter leaves your browser.</p>
+<p>The result shows your take-home pay per paycheck and per year, with every deduction listed. It is meant to be an easy payroll calculator: one screen, sensible defaults, and nothing to sign up for. Nothing you enter leaves your browser.</p>
 
-<h2>How take-home pay is calculated</h2>
-<p>Take-home pay, also called net pay, is your gross pay minus taxes and deductions. Each paycheck loses four main things:</p>
+<h2>How to calculate your check amount</h2>
+<p>Take-home pay, also called net pay, is your gross pay minus taxes and deductions. To work out a check amount by hand, follow the same order a payroll system uses:</p>
+<ol>
+<li><strong>Gross pay:</strong> salary divided by the number of pay periods, or hourly rate × hours, plus overtime.</li>
+<li><strong>Pre-tax deductions:</strong> subtract traditional 401(k) contributions and section 125 benefits to get the wages that are taxed.</li>
+<li><strong>Federal income tax:</strong> annualize your taxable income, subtract the W-4 standard deduction allowance, apply the federal tax brackets (tax rates of 10% to 37%), then divide by your pay periods.</li>
+<li><strong>Social Security and Medicare:</strong> 6.2% and 1.45% of wages, with the limits shown below.</li>
+<li><strong>State and local taxes:</strong> state income tax, and in some places a city, county or school district tax.</li>
+<li><strong>After-tax deductions:</strong> Roth 401(k), union dues and similar items. What remains is your check amount.</li>
+</ol>
+<p>In formula form, each paycheck loses four main things:</p>
 <div class="formula">Take-home pay = gross pay
                − federal income tax withholding
                − Social Security tax (6.2% of wages up to $192,300 in 2027)
