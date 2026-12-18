@@ -36,7 +36,11 @@ export const pages = [
 <ul><li>the page address (URL),</li><li>the numbers you entered,</li><li>the result you expected and why, ideally with a link to your source.</li></ul>
 <p>We aim to reply within three business days. Confirmed errors are fixed, and the page’s “last updated” date is refreshed.</p>
 <h2>Suggesting a calculator</h2>
-<p>Tell us what you are trying to work out and which country you are in. Many of our calculators started as reader suggestions.</p>
+<p>Tell us what you are trying to work out and which country you are in. If a rule or rate comes from an official source, such as a tax agency or test publisher, a link to it helps us build the calculator faster and check it against the source.</p>
+<h2>Timer problems</h2>
+<p>If a timer does not start, does not sound the alarm or shows the wrong time, tell us which timer page you used, your device and browser (for example “iPhone, Safari” or “Windows, Chrome”), and whether the tab was in the background. Most alarm problems come from a muted tab or a phone in silent mode, but we would rather check than guess.</p>
+<h2>Press and data requests</h2>
+<p>Journalists and researchers are welcome to use the figures in our <a href="/take-home-pay-by-state-2027">take-home pay by state study</a> with a credit and a link. Email us if you need a different salary, filing status or state, and we can run it through the same calculators.</p>
 <h2>What we can’t help with</h2>
 <p>We can’t give personal financial, tax, legal or investment advice, or review your individual situation. For that, please speak with a qualified professional.</p>`,
   },
