@@ -106,11 +106,11 @@ ${sources}
 <section aria-labelledby="rel-h"><h2 id="rel-h">${esc(cat.relatedTitle || 'Related calculators')}</h2><div class="cards">${related}</div>
 <p><a href="/${cat.slug}">${esc(cat.browseLabel || `Browse all ${cat.navLabel} calculators`)}</a></p></section>
 </div>`;
+  // WebPage, not WebApplication/SoftwareApplication: Google only accepts software-app markup with genuine
+  // ratings or reviews, and we never invent those. WebPage still carries the author, publisher and dates.
   const schema = [{
-    '@context': 'https://schema.org', '@type': 'WebApplication', name: t.name, url: abs(path), description: t.description,
-    applicationCategory: t.appCategory || (t.category === 'education-calculators' ? 'EducationalApplication' : 'FinanceApplication'),
-    operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true,
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, datePublished: t.published, dateModified: t.updated,
+    '@context': 'https://schema.org', '@type': 'WebPage', name: t.name, url: abs(path), description: t.description,
+    isAccessibleForFree: true, inLanguage: 'en', datePublished: t.published, dateModified: t.updated,
     author: { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR.name, url: abs('/' + AUTHOR.slug) },
     publisher: { '@type': 'Organization', '@id': ORG_ID, name: config.name, url: config.url + '/' },
   }];
@@ -140,7 +140,7 @@ for (const c of categories) {
 <article class="content">${c.content}${faqHtml(c.faqs)}</article>
 </div>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.name, url: abs(path), description: c.description,
-    hasPart: list.map((t) => ({ '@type': 'WebApplication', name: t.name, url: abs('/' + t.slug) })) }];
+    hasPart: list.map((t) => ({ '@type': 'WebPage', name: t.name, url: abs('/' + t.slug) })) }];
   if (c.faqs?.length) schema.push(faqSchema(c.faqs));
   out(path, page({ title: c.title, description: c.description, path, crumbs, body, schema }));
   const wc = words(c.content) + words(faqHtml(c.faqs)) + words(c.intro);
