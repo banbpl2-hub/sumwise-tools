@@ -48,3 +48,17 @@ test('wire: AWG geometry matches NBS Handbook 100; 20 A / 100 ft / 120 V → 8 A
   near(three.vd, Math.sqrt(3) * 100 * 10 * 10.371 / 10000, 1e-9);
   assert.ok(wireSize({ amps: 20, lengthFt: 100, volts: 120, metal: 'aluminum' }).pick.cmil > w.pick.cmil);
 });
+import { qocFromHours, overtimeDeduction } from '../public/assets/js/calc/overtime-tax.js';
+test('no tax on overtime: IRC §225 cap, phase-out and page examples', () => {
+  const h = qocFromHours({ regularRate: 25, otHoursPerWeek: 6, weeks: 50 });
+  assert.equal(h.overtimePay, 11250); assert.equal(h.qoc, 3750);
+  const a = overtimeDeduction({ qoc: 3750, magi: 70000, marginalRate: 0.22 }); assert.equal(a.deduction, 3750); near(a.taxSaved, 825, 1e-9);
+  const b = overtimeDeduction({ qoc: 30000, status: 'mfj', magi: 320000, marginalRate: 0.24 }); assert.equal(b.deduction, 23000); near(b.taxSaved, 5520, 1e-9);
+  assert.equal(overtimeDeduction({ qoc: 14000, magi: 180000 }).deduction, 9500);
+  assert.equal(overtimeDeduction({ qoc: 14000, magi: 275000 }).deduction, 0);
+  assert.equal(overtimeDeduction({ qoc: 30000, status: 'mfj', magi: 550000 }).deduction, 0);
+  assert.equal(overtimeDeduction({ qoc: 20000, status: 'hoh', magi: 100000 }).deduction, 12500);
+  assert.throws(() => overtimeDeduction({ qoc: 1000, status: 'mfs' }));
+  // FAQ: $20/h, 10 OT hours, only the $10/h premium counts (FS-2026-13 A16 example: $100)
+  assert.equal(qocFromHours({ regularRate: 20, otHoursPerWeek: 10, weeks: 1 }).qoc, 100);
+});

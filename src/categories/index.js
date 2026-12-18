@@ -78,6 +78,8 @@ export const categories = [
 <p>The FLSA sets the federal minimum wage, overtime pay, record-keeping and youth employment standards for most private and public employers. Employees are either <strong>non-exempt</strong>, meaning entitled to overtime, or <strong>exempt</strong>, typically salaried executive, administrative and professional staff who meet specific salary and duties tests. Most hourly workers are non-exempt.</p>
 <h3>Overtime</h3>
 <p>Covered non-exempt employees must receive at least one and one-half times their regular rate of pay for hours worked over 40 in a workweek. The workweek is any fixed, regularly recurring period of 168 hours (seven consecutive 24-hour periods). It does not have to match the calendar week, but it cannot be changed to avoid overtime. Federal law does not require premium pay for weekends, holidays or nights, unless those hours take the week past 40. Each workweek stands alone, so hours cannot be averaged across two weeks.</p>
+<h3>The federal overtime deduction</h3>
+<p>For tax years 2025 through 2028, employees can deduct the FLSA-required overtime premium, the extra half of time-and-a-half, on their federal income tax return, up to $12,500 ($25,000 for joint filers). It does not change Social Security or Medicare, and withholding continues unless the employee updates Form W-4. Our <a href="/no-tax-on-overtime-calculator">no tax on overtime calculator</a> estimates the deduction and the tax it saves.</p>
 <h3>State rules can be stricter</h3>
 <p>Many states set a higher minimum wage, and some require <strong>daily overtime</strong>. California, for example, generally requires overtime after 8 hours in a day and double time after 12. When federal and state law differ, employers must follow whichever is more generous to the employee. Our time card calculator lets you add daily overtime and double-time thresholds for exactly this reason.</p>
 <h3>What counts as hours worked</h3>
@@ -303,6 +305,7 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
 <tr><td>What will my yearly property tax be?</td><td><a href="/property-tax-calculator">Property tax calculator</a></td><td>Annual and monthly estimate</td></tr>
 <tr><td>How do assessment ratios and exemptions change my bill?</td><td><a href="/property-tax-calculator">Property tax calculator</a></td><td>Assessed value and taxable value</td></tr>
 <tr><td>My rate is in mills. What does that mean?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, mills mode</td><td>Automatic mills-to-percent conversion</td></tr>
+<tr><td>How much will the overtime deduction save me?</td><td><a href="/no-tax-on-overtime-calculator">No tax on overtime calculator</a></td><td>Qualified overtime, deduction after the cap and phase-out, tax saved</td></tr>
 <tr><td>Is my tax high or low?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, comparison</td><td>Your effective rate vs. the US average</td></tr>
 <tr><td>Is a muni bond or Treasury better than a taxable bond for me?</td><td><a href="/tax-equivalent-yield-calculator">Tax-equivalent yield calculator</a></td><td>The taxable yield needed to match it after tax</td></tr>
 </tbody></table></div>

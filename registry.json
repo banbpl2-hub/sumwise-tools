@@ -263,6 +263,22 @@
   },
   {
     "type": "tool",
+    "name": "No Tax on Overtime Calculator",
+    "url": "/no-tax-on-overtime-calculator",
+    "category": "Payroll and Time Card Calculators",
+    "primaryKeyword": "no tax on overtime calculator",
+    "secondaryKeywords": "overtime tax refund calculator; how to calculate overtime for taxes; overtime deduction calculator; qualified overtime compensation calculator",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "review": "regulated",
+    "words": 967,
+    "title": "No Tax on Overtime Calculator: Estimate Your Deduction",
+    "description": "Free no tax on overtime calculator. Estimate your qualified overtime, the federal deduction after the cap and income phase-out, and the tax it could save."
+  },
+  {
+    "type": "tool",
     "name": "NPS Calculator",
     "url": "/nps-calculator",
     "category": "Marketing Calculators",
@@ -1049,7 +1065,7 @@
     "primaryKeyword": "payroll calculators",
     "country": "",
     "status": "built – awaiting deploy",
-    "words": 1111,
+    "words": 1177,
     "title": "Payroll Calculators: Paychecks, Hours and Overtime",
     "description": "Free payroll calculators for US employers and workers: weekly time cards, overtime under the FLSA, decimal hours and gross pay. Print or export, with no sign-up."
   },
@@ -1085,7 +1101,7 @@
     "primaryKeyword": "tax calculators",
     "country": "",
     "status": "built – awaiting deploy",
-    "words": 1175,
+    "words": 1198,
     "title": "Tax Calculators: Property Tax Estimates and More",
     "description": "Free US tax calculators that show their work, starting with property tax: assessed value, exemptions, mill rates and effective rates compared with national data."
   },
