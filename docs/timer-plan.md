@@ -94,3 +94,8 @@ for a KD check instead. Each use-case page goes in the same `timers` category an
 8. At least one external link to an authority source that backs a fact on the page (verify the URL works).
 9. 500+ words of content that is genuinely about that duration (real use cases, conversions, FAQs).
    Do not copy paragraphs between timer pages.
+10. The build now runs `scripts/check-html.js` and FAILS on: a title over 60 characters (the " | Tally & Tick"
+    suffix is added only when it fits), anything but exactly one H1, a skipped heading level (H1 → H3), or
+    WebApplication/SoftwareApplication structured data without genuine ratings. Always check the build's exit
+    code before committing.
+11. Open every external source link before publishing; replace any that 404 (Semrush flags broken outbound links).
