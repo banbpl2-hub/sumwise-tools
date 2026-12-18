@@ -37,6 +37,8 @@ cluster shares one volume; do not add variant volumes together.
 
 ## Queue (build top to bottom, 3 a day)
 
+Rows marked `waiting for owner KD` (added 2026-12-19 from Semrush Growth Actions) are SKIPPED until the owner gives the Semrush KD; do not use the OpenSEO fallback for them, because the exact-match terms are blocked and OpenSEO under-reports KD. When the owner gives KD ≤ 29, change the status to `todo`.
+
 Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Check the primary's Semrush KD before building any row marked
 "unverified"; if it is above 29, move the row to "Blocked".
 
@@ -44,6 +46,9 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 |---|---|---|---|---|---|---|
 | 16 | timers/3-hour-timer | 3 hour timer | unverified | 12,100 / 0 | timer 3 hours | todo |
 | 17 | timers/19-minute-timer | 19 minute timer | unverified | 14,800 / 0 | 19 minutes timer | todo |
+| 18 | timers/20-minute-timer | 20 00 timer (variant primary, like the 30 minute page; "20 minute timer" KD 45 is a secondary) | needs owner's Semrush KD | — | 20 minute timer, timer 20 minutes | waiting for owner KD |
+| 19 | timers/1-minute-timer | timer to 1 minute (variant primary; "1 minute timer" KD 30 is a secondary) | needs owner's Semrush KD | — | 1 minute countdown, 1 minute timer | waiting for owner KD |
+| 20 | timers/4-minute-timer | timer for 4 minutes (variant primary; "4 minute timer" KD 32 is a secondary) | needs owner's Semrush KD | — | 4 minute timer | waiting for owner KD |
 
 After the queue is empty: research the next clusters (e.g. 90 second, 16–18, 21–24, 55 minute timers,
 and use-case timers such as classroom, workout, egg, meditation, sleep, stopwatch) with Semrush, add
