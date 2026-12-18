@@ -1,4 +1,5 @@
 import config from '../../site.config.js';
+import { studyPage } from './take-home-study.js';
 const N = config.name;
 const E = `<a href="mailto:${config.contactEmail}">${config.contactEmail}</a>`;
 const UPDATED = 'December 12, 2026';
@@ -161,4 +162,5 @@ export const pages = [
 <h2>Contact</h2>
 <p>Spotted a mistake or want a new calculator? Email ${E}. You can also find ${config.author.name} on <a href="${config.author.linkedin}" rel="me noopener" target="_blank">LinkedIn</a>.</p>`,
   },
+  studyPage(config),
 ];

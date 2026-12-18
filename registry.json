@@ -449,7 +449,7 @@
     "published": "2026-12-12",
     "updated": "2026-12-12",
     "review": "regulated",
-    "words": 836,
+    "words": 858,
     "title": "Paycheck Calculator 2027: Salary and Hourly Take-Home Pay",
     "description": "Free 2027 paycheck calculator. See take-home pay after federal income tax, Social Security, Medicare, state tax and deductions, for salary or hourly pay."
   },
@@ -953,7 +953,7 @@
     "primaryKeyword": "payroll calculators",
     "country": "",
     "status": "built – awaiting deploy",
-    "words": 1092,
+    "words": 1111,
     "title": "Payroll and Time Card Calculators for Hours, Overtime and Pay",
     "description": "Free payroll calculators for US employers and workers: weekly time cards, overtime under the FLSA, decimal hours and gross pay. Print or export, with no sign-up."
   },
@@ -1127,5 +1127,14 @@
     "words": 247,
     "title": "Ibtesam Riaz, Founder and Editor",
     "description": "Ibtesam Riaz is the founder and editor of Tally & Tick. Learn how each calculator and timer is sourced, tested and corrected, and how to get in touch."
+  },
+  {
+    "type": "page",
+    "name": "Take-Home Pay by State 2027: $60,000 Salary Compared",
+    "url": "/take-home-pay-by-state-2027",
+    "status": "built – awaiting deploy",
+    "words": 831,
+    "title": "Take-Home Pay by State 2027: $60,000 Salary Compared",
+    "description": "Take-home pay by state for 2027: a $60,000 salary nets $50,458 in Texas but $47,502 in Massachusetts. Data for 11 states at five salaries."
   }
 ]
