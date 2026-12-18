@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Static, zero-dependency financial calculator website",
   "scripts": {
-    "build": "node scripts/build.js",
+    "build": "node scripts/build.js && node scripts/indexnow.js",
     "dev": "node scripts/build.js && node scripts/serve.js",
     "test": "node --test test/*.test.js"
   },
