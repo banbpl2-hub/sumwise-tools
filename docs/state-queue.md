@@ -11,7 +11,7 @@ LA, OK, CO (batch 6, 22 Dec); TN, NE, NC (batch 10, 26 Dec; NC KD 17 given 2026-
 ## Standards for every page (all required)
 - Slug `paycheck-calculator/<state-name-hyphenated>` (DC: `paycheck-calculator/district-of-columbia`), kind 'state-page',
   parent 'paycheck-calculator', category 'payroll-calculators', reviewCycle 'regulated'. Uses the paycheck engine:
-  add the state to src/paycheck (state rules module), the national dropdown, the state links on the main paycheck page,
+  add the state's rules where the existing states are defined (grep for 'georgia' in public/assets/js/calc and src/paycheck/form.js), the national dropdown, the state links on the main paycheck page,
   the payroll hub, and to the take-home pay study (STUDY_STATES in src/pages/take-home-study.js; regenerate
   public/data/take-home-pay-by-state-2027.csv from studyCsv(); update the state count text and dateModified; keep
   test/take-home-study.test.js passing).
