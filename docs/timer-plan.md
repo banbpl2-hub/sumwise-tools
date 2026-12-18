@@ -35,7 +35,7 @@ cluster shares one volume; do not add variant volumes together.
 | 2026-12-18 | /timers/11-minute-timer | 11 minute timer (Semrush: KD unverified (OpenSEO 0, vol 22,200 from the 2026-12-13 data); no fresh check possible on 2026-12-18) | 22,200 |
 | 2026-12-18 | /timers/60-minute-timer | 60 minute timer (Semrush: KD unverified (OpenSEO 0, vol 22,200 from the 2026-12-13 data); no fresh check possible on 2026-12-18); "1 hour timer" (Semrush 90,500 / 34) is a secondary | 22,200 |
 
-## Queue (build top to bottom, 3 a day)
+## Queue (build top to bottom, 1 a day)
 
 Rows marked `waiting for owner KD` (added 2026-12-19 from Semrush Growth Actions) are SKIPPED until the owner gives the Semrush KD; do not use the OpenSEO fallback for them, because the exact-match terms are blocked and OpenSEO under-reports KD. When the owner gives KD ≤ 29, change the status to `todo`.
 
