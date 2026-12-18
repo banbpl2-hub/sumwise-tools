@@ -136,7 +136,7 @@ for (const c of categories) {
   const crumbs = [{ name: 'Home', path: '/' }, { name: c.name, path }];
   const body = `<div class="wrap" data-cat="${c.slug}">
 <header class="tool-head"><h1>${esc(c.name)}</h1><p class="lede">${esc(c.intro)}</p></header>
-<section aria-label="Tools in this category"><div class="cards">${list.map((t) => card(t, `${t.country === 'US' ? 'US' : 'US · UK · CA · AU'}`)).join('')}</div></section>
+<section aria-labelledby="tools-h"><h2 id="tools-h">${cat.slug === 'timers' ? 'Choose a timer' : `Choose a calculator (${list.length})`}</h2><div class="cards">${list.map((t) => card(t, `${t.country === 'US' ? 'US' : 'US · UK · CA · AU'}`)).join('')}</div></section>
 <article class="content">${c.content}${faqHtml(c.faqs)}</article>
 </div>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.name, url: abs(path), description: c.description,
