@@ -4,7 +4,7 @@ export const categories = [
     slug: 'retirement-calculators',
     navLabel: 'Retirement & FIRE',
     name: 'Retirement and FIRE Calculators',
-    title: 'Retirement and FIRE Calculators: Coast FIRE, Annuities and More',
+    title: 'Retirement Calculators: Coast FIRE, Annuities and More',
     description: 'Free retirement calculators for financial independence: Coast FIRE numbers, annuity payouts and safe withdrawal rate math, with formulas shown.',
     intro: 'Plan when you can stop saving, how much income a lump sum can pay and what your retirement target really is. Every tool shows its formula, so you can check the math yourself.',
     content: `
@@ -65,7 +65,7 @@ export const categories = [
     slug: 'payroll-calculators',
     navLabel: 'Payroll & Time',
     name: 'Payroll and Time Card Calculators',
-    title: 'Payroll and Time Card Calculators for Hours, Overtime and Pay',
+    title: 'Payroll Calculators: Paychecks, Hours and Overtime',
     description: 'Free payroll calculators for US employers and workers: weekly time cards, overtime under the FLSA, decimal hours and gross pay. Print or export, with no sign-up.',
     intro: 'Accurate hours are the foundation of accurate pay. These tools help small businesses and hourly workers total time cards, apply overtime rules and estimate gross pay, without spreadsheets or sign-ups.',
     content: `
@@ -191,7 +191,7 @@ export const categories = [
     slug: 'mortgage-calculators',
     navLabel: 'Mortgage & Loans',
     name: 'Mortgage and Loan Calculators',
-    title: 'Mortgage and Loan Calculators: Blended Rates, Refinancing and More',
+    title: 'Mortgage Calculators: Recast, Blended Rate and More',
     description: 'Free mortgage and loan calculators that show their formulas: blended interest rates, refinance comparisons and the true cost of borrowing.',
     intro: 'Compare loans on the numbers that matter: interest cost, monthly payment and total cost over time. Each calculator explains its formula, so you can check a lender’s quote yourself.',
     content: `

@@ -77,7 +77,8 @@ function crumbsHtml(crumbs) {
 }
 
 export function page({ title, description, path, crumbs = [], body, schema = [], scripts = [], ogType = 'website', noindex = false }) {
-  const fullTitle = path === '/' ? title : `${title} | ${config.name}`;
+  const branded = `${title} | ${config.name}`;
+  const fullTitle = path === '/' || branded.length > 60 ? title : branded; // keep the full title under 60 characters (owner's SEO rule)
   const allSchema = [...schema];
   if (crumbs.length > 1) allSchema.push(breadcrumbSchema(crumbs));
   const ga = config.ga4MeasurementId

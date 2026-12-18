@@ -197,6 +197,15 @@ const lastmod = (r) => r.updated || tools.map((t) => t.updated).sort().at(-1);
 writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
   indexable.map((r) => `  <url><loc>${abs(r.url)}</loc><lastmod>${lastmod(r)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${config.url}/sitemap.xml\n`);
+// llms.txt: a plain-text map of the site for AI assistants (llmstxt.org format)
+{
+  const line = (t) => `- [${t.name}](${abs('/' + t.slug)}): ${t.description}`;
+  const sections = categories.map((c) => {
+    const items = tools.filter((t) => t.category === c.slug);
+    return items.length ? `## ${c.name}\n\n${items.map(line).join('\n')}` : '';
+  }).filter(Boolean);
+  writeFileSync(join(dist, 'llms.txt'), `# ${config.name}\n\n> Free calculators and online timers for the US, UK, Canada and Australia. Every calculator shows its formula, assumptions and official sources. Results are estimates, not financial, tax or legal advice.\n\n${sections.join('\n\n')}\n\n## Data and studies\n\n- [Take-home pay by state, 2027](${abs('/take-home-pay-by-state-2027')}): 2027 take-home pay after federal, FICA and state withholding for the states we cover, with a CSV download.\n`);
+}
 if (config.adsenseClient) writeFileSync(join(dist, 'ads.txt'), `google.com, ${config.adsenseClient.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
 writeFileSync(join(dist, 'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d77"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><path d="M17 33l10 10 20-22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
 writeFileSync(join(root, 'registry.json'), JSON.stringify(registry, null, 2));

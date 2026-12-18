@@ -9,7 +9,7 @@ export default {
   published: '2026-12-12',
   updated: '2026-12-12',
   blurb: 'Compare municipal bonds and Treasuries with taxable bonds, CDs and savings on an after-tax basis.',
-  title: 'Tax-Equivalent Yield Calculator: Municipal Bonds and Treasuries',
+  title: 'Tax-Equivalent Yield Calculator: Munis and Treasuries',
   description: 'Free tax-equivalent yield calculator. See what a taxable bond, CD or savings account must pay to match a municipal bond or Treasury after federal, state and NIIT taxes.',
   h1: 'Tax-Equivalent Yield Calculator',
   lede: 'Find out what a fully taxable investment would have to pay to match a municipal bond or a Treasury after tax. Covers in-state and out-of-state munis, Treasuries’ state-tax exemption and the 3.8% net investment income tax.',
