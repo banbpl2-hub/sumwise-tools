@@ -118,6 +118,14 @@ ${sources}
   out(path, page({ title: t.title, description: t.description, path, crumbs, body, schema, scripts: [t.script] }));
   const wc = words(t.content) + words(faqHtml(t.faqs));
   if (wc < 500) errors.push(`${t.slug}: only ${wc} words of content (min 500)`);
+  { // KEYWORD STUFFING GUARD (Semrush audit 2026-12-18): the head term of the primary keyword, e.g. "15 minute" in
+    // "15 minute timer", should read naturally. Warn above 3% of the words in the content and FAQs.
+    const body = (text(t.content) + ' ' + text(faqHtml(t.faqs))).toLowerCase();
+    const head = t.primaryKeyword.toLowerCase().split(' ').slice(0, -1).join(' ') || t.primaryKeyword.toLowerCase();
+    const hits = head.length > 3 ? body.split(head).length - 1 : 0;
+    const density = hits * head.split(' ').length / Math.max(wc, 1) * 100;
+    if (t.category === 'timers' && density > 3) warnings.push(`${t.slug}: "${head}" makes up ${density.toFixed(1)}% of the words (aim for 3% or less; vary the wording)`);
+  }
   if (t.kind === 'state-page') {
     // THIN-PAGE GUARD: a state page only publishes with real state-specific substance.
     if (wc < 700) errors.push(`${t.slug}: state page has ${wc} words (min 700)`);

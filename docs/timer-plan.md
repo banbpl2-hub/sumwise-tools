@@ -99,3 +99,9 @@ for a KD check instead. Each use-case page goes in the same `timers` category an
     WebApplication/SoftwareApplication structured data without genuine ratings. Always check the build's exit
     code before committing.
 11. Open every external source link before publishing; replace any that 404 (Semrush flags broken outbound links).
+12. Keyword repetition (Semrush flagged keyword stuffing on the 15 minute timer, 2026-12-18): the duration phrase
+    ("25 minute", "8 minute"…) should be at most ~3% of the content words. Keep it in the title, H1, H2 variations and
+    image alt text; elsewhere write "the countdown", "the timer", "it". The build prints a WARN line for any timer above 3%.
+    Each daily run: after building the new pages, fix up to 3 older pages that still show this WARN (rewrite sentences,
+    do not delete useful content), oldest warnings first.
+
