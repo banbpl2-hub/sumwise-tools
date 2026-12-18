@@ -47,5 +47,11 @@
       ]
     }
   ],
-  "redirects": []
+  "redirects": [
+    {
+      "source": "/stone-calculator",
+      "destination": "/gravel-calculator",
+      "permanent": true
+    }
+  ]
 }

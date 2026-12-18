@@ -3,7 +3,7 @@ export default {
   name: 'Dirt Calculator',
   category: 'construction-calculators',
   primaryKeyword: 'dirt calculator',
-  secondaryKeywords: ['topsoil calculator', 'soil calculator', 'fill dirt calculator', 'how much dirt do i need', 'yards of dirt calculator', 'calculate topsoil needed', 'top dressing lawn calculator'],
+  secondaryKeywords: ['topsoil calculator', 'soil calculator', 'fill dirt calculator', 'how much dirt do i need', 'yards of dirt calculator', 'calculate topsoil needed', 'top dressing lawn calculator', 'soil yard calculator', 'soil yardage calculator', 'topsoil cubic yard calculator', 'cubic yard calculator for soil', 'cubic yard dirt calculator', 'cu yard dirt calculator'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',

@@ -472,6 +472,10 @@ Board feet  = thickness (in) × width (in) × length (ft) ÷ 12</div>
 <h2>The calculators</h2>
 <h3>Cubic yards for any bulk material</h3>
 <p>The cubic yard calculator handles rectangular and round areas and returns cubic yards, cubic feet and cubic meters, with a 10% extra figure for ordering. Use it for mulch, gravel, sand, decorative stone or a small concrete pour.</p>
+<h3>Mulch</h3>
+<p>The <a href="/mulch-calculator">mulch calculator</a> counts cubic yards and bags for beds, round areas and tree rings, works out a top-up over old mulch, and compares bag and bulk prices.</p>
+<h3>Gravel and stone</h3>
+<p>The <a href="/gravel-calculator">gravel calculator</a> converts area and depth into tons and cubic yards of gravel, crushed stone or rock for driveways, paths and paver bases, with an editable weight per cubic foot.</p>
 <h3>Dirt, topsoil and fill</h3>
 <p>The dirt calculator adds what soil projects need: an allowance for settling and compaction, an editable weight per cubic yard so you can check a trailer's payload, and a bag count for small jobs.</p>
 <h3>Asphalt tonnage</h3>

@@ -14,7 +14,7 @@ export default {
   h1: 'Brick Calculator',
   lede: 'Estimate the bricks and mortar for a single-wythe wall, such as brick veneer or a garden wall. Enter the wall size, subtract doors and windows, and choose a brick size. Quantities use the Brick Industry Association’s estimating figures for 3/8-inch mortar joints.',
   script: '/assets/js/ui/brick.js',
-  related: ['concrete-slab-cost-calculator', 'cubic-yard-calculator', 'stone-calculator'],
+  related: ['concrete-slab-cost-calculator', 'cubic-yard-calculator', 'gravel-calculator'],
   calculator: `
 <form class="panel" id="br-form" novalidate aria-labelledby="br-in">
   <h2 id="br-in">Wall and brick</h2>

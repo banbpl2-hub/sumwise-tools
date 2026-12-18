@@ -14,7 +14,7 @@ export default {
   h1: 'Concrete Slab Cost Calculator',
   lede: 'Estimate the concrete and cost for a patio, shed base, driveway or garage slab. Enter the size and thickness, then your local prices; the calculator compares ready-mix by the cubic yard with bagged concrete.',
   script: '/assets/js/ui/concrete-slab.js',
-  related: ['cubic-yard-calculator', 'stone-calculator', 'roof-pitch-calculator'],
+  related: ['cubic-yard-calculator', 'gravel-calculator', 'roof-pitch-calculator'],
   calculator: `
 <form class="panel" id="cs-form" novalidate aria-labelledby="cs-h">
   <h2 id="cs-h">Slab size</h2>
@@ -58,7 +58,7 @@ Cost        = cubic yards × ready-mix price  (or bags × bag price)
 <h2>What else goes into the cost</h2>
 <p>Concrete is only part of a slab's cost. Use the "other costs per sq ft" field for everything else, from quotes or receipts:</p>
 <ul>
-<li><strong>Site preparation:</strong> excavation, grading and a compacted gravel base. See the <a href="/stone-calculator">stone calculator</a> for base material.</li>
+<li><strong>Site preparation:</strong> excavation, grading and a compacted gravel base. See the <a href="/gravel-calculator">gravel calculator</a> for base material.</li>
 <li><strong>Forms and reinforcement:</strong> lumber or metal forms, rebar or welded wire mesh, chairs and vapor barrier.</li>
 <li><strong>Labor and equipment:</strong> finishing, a pump truck for hard-to-reach pours, and saw-cutting control joints.</li>
 <li><strong>Permits and extras:</strong> some slabs need a permit or inspection; decorative finishes and sealers add cost.</li>

@@ -3,7 +3,7 @@ export default {
   name: 'Cubic Yard Calculator',
   category: 'construction-calculators',
   primaryKeyword: 'cubic yard calculator',
-  secondaryKeywords: ['cubic yards calculator', 'how many cubic yards do i need', 'cubic feet to cubic yards', 'yardage calculator', 'how to figure mulch yardage', 'how to measure cubic yards for mulch'],
+  secondaryKeywords: ['cubic yards calculator', 'how many cubic yards do i need', 'cubic feet to cubic yards', 'yardage calculator', 'cubic yardage calculator', 'calculator for yards', 'online cubic yard calculator', 'volume calculator cubic yards', 'square yard to cubic yard calculator'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
@@ -14,7 +14,7 @@ export default {
   h1: 'Cubic Yard Calculator',
   lede: 'Work out how many cubic yards of material fill a bed, slab, path or round area. Enter the size in feet and the depth in inches; the calculator gives cubic yards, cubic feet and cubic meters, plus an order quantity with 10% extra.',
   script: '/assets/js/ui/cubic-yard.js',
-  related: ['dirt-calculator', 'asphalt-calculator', 'board-feet-calculator'],
+  related: ['mulch-calculator', 'gravel-calculator', 'dirt-calculator'],
   calculator: `
 <form class="panel" id="cy-form" novalidate aria-labelledby="cy-in">
   <h2 id="cy-in">Area and depth</h2>
@@ -55,9 +55,11 @@ Cubic meters = cubic yards × 0.7646</div>
 <li><strong>Concrete slab:</strong> 10 ft × 10 ft at 4 inches deep is 33.3 cubic feet, or <strong>1.23 cubic yards</strong>.</li>
 </ul>
 
-<h2>How to figure mulch yardage</h2>
-<p>Mulch is the most common reason people need a yardage calculator. Measure the bed's length and width in feet, decide the depth in inches, and use the rectangle formula above. A 12 × 10 ft bed at 3 inches needs 30 cubic feet, or 1.11 cubic yards. To skip the arithmetic for a quick check, divide the bed's area by the coverage for your depth in the table below: 120 square feet ÷ 108 = 1.11 yards.</p>
-<p>Bagged mulch is sold by the cubic foot, so convert before you buy. One cubic yard is 27 cubic feet, which is 13.5 bags of 2 cubic feet or 9 bags of 3 cubic feet. The 30 cubic feet above is 15 two-cubic-foot bags. For large areas, bulk delivery by the yard is usually cheaper than bags. Compare the price per cubic foot.</p>
+<h2>Cubic yardage for mulch, gravel and soil</h2>
+<p>This online cubic yard calculator gives the volume for any bulk material. For mulch, the <a href="/mulch-calculator">mulch calculator</a> also counts bags and handles tree rings and top-ups. Gravel and stone are often sold by the ton, so the <a href="/gravel-calculator">gravel calculator</a> converts yards to tons, and the <a href="/dirt-calculator">dirt calculator</a> does the same for topsoil and fill.</p>
+
+<h2>Square yards to cubic yards</h2>
+<p>A square yard measures area (3 ft × 3 ft, or 9 square feet); a cubic yard measures volume. You can't convert one into the other without a depth. Multiply square yards by the depth in yards, or use: cubic yards = square yards × depth (in) ÷ 36. For example, 20 square yards at 4 inches deep is 20 × 4 ÷ 36 = 2.22 cubic yards. With the calculator, enter the area's length and width in feet instead.</p>
 
 <h2>How much extra to order</h2>
 <p>The calculator also shows the volume plus 10%. A margin like that covers uneven ground, material that settles or compacts, and spillage. Loose materials such as mulch and soil settle after they are spread and watered, and gravel compacts under traffic. For concrete, running short in the middle of a pour is costly, so contractors usually order extra. Ask your supplier how they round deliveries: many sell in half or quarter yards and charge a short-load fee on small orders.</p>
