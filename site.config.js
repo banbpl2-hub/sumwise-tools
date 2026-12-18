@@ -27,6 +27,7 @@ export default {
   googleSiteVerification: '',      // Search Console HTML-tag value
   ga4MeasurementId: '',            // e.g. G-XXXXXXX
   adsenseClient: '',               // e.g. ca-pub-1234567890123456
+  consentMessage: false,           // set true once Google's EEA/UK consent message (AdSense > Privacy & messaging) is published
   showAdPlaceholders: false,       // true = show grey boxes where ads will go (for layout review)
 
   // Default review cadence (days) for pages whose rules change.

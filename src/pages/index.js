@@ -1,6 +1,7 @@
 import config from '../../site.config.js';
 import { studyPage } from './take-home-study.js';
 const N = config.name;
+const AUTHOR_NAME = config.author.name;
 const E = `<a href="mailto:${config.contactEmail}">${config.contactEmail}</a>`;
 const UPDATED = 'December 12, 2026';
 
@@ -91,28 +92,41 @@ export const pages = [
   {
     slug: 'privacy-policy', title: 'Privacy Policy', h1: 'Privacy policy',
     description: `How ${N} handles personal data, cookies, analytics and advertising, and the privacy choices available to you.`,
+    // Written to match what the site actually does. Sections switch automatically when AdSense
+    // (config.adsenseClient) or a consent message (config.consentMessage) is turned on.
     body: `
-<p class="muted small">Last updated ${UPDATED}</p>
-<div class="callout"><strong>Before launch:</strong> have this policy reviewed against your final setup (analytics, ads, consent tool, contact method) and the laws that apply to your visitors (e.g. GDPR/UK GDPR, CCPA/CPRA, PIPEDA, Australian Privacy Act). Remove this box once reviewed.</div>
+<p class="muted small">Last updated December 18, 2026</p>
 <h2>Summary</h2>
-<p>Our calculators run in your web browser. The numbers you type into them are not sent to us or stored on our servers. We collect limited technical data through analytics and advertising partners, as described below.</p>
+<p>${N} is a free website of calculators and online timers, run by ${AUTHOR_NAME}. The calculators and timers run entirely in your web browser: the numbers you type are not sent to us or stored on our servers. We do not ask you to create an account, and the site has no sign-up or payment forms.</p>
+<h2>Who is responsible for your data</h2>
+<p>${N} is operated by ${AUTHOR_NAME}, who decides how the limited personal data described below is used. You can contact us about privacy at ${E}.</p>
 <h2>Information we collect</h2>
 <ul>
-<li><strong>Information you send us.</strong> If you email us, we receive your email address and message, and use them only to reply and to improve the site.</li>
-<li><strong>Usage data.</strong> Our hosting provider and analytics tools may process technical data such as IP address, browser type, device, pages visited and referring site. We use this to keep the site secure and understand which tools are useful.</li>
-<li><strong>Cookies and similar technologies.</strong> We and our partners may use cookies to measure traffic and to serve and measure ads.</li>
+<li><strong>Emails you send us.</strong> If you email us, we receive your email address and message. Mail to our address is forwarded by our email-forwarding provider (ImprovMX) to a Google Gmail inbox. We use your message only to reply, to fix errors you report and to improve the site, and we do not add you to any mailing list.</li>
+<li><strong>Server logs.</strong> Our hosting provider, Vercel, processes technical data needed to deliver the website and keep it secure, such as your IP address, browser type, the page requested and the time of the request. We do not use this data to identify you.</li>
+<li><strong>Settings saved in your browser.</strong> Our timer pages remember your alarm sound, mute, repeat and start-sound choices using your browser’s local storage, so they are still set next time. This information stays on your device, is never sent to us, and you can clear it at any time through your browser settings.</li>
 </ul>
+<h2>Cookies</h2>
+${config.adsenseClient
+  ? '<p>We do not set cookies ourselves. Our advertising partner, Google, uses cookies and similar technologies as described in the Advertising section below.</p>'
+  : '<p>We do not currently set any cookies, and we do not use analytics or advertising tools. If that changes, we will update this policy before the change takes effect.</p>'}
 <h2>Advertising</h2>
-<p>We use (or plan to use) Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads to users based on their visits to this and/or other sites on the internet. You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" rel="nofollow">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" rel="nofollow">www.aboutads.info</a>. Learn more about <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow">how Google uses information from sites that use its services</a>.</p>
-<p>Where the law requires it, for example for visitors in the EEA, UK and Switzerland, we ask for your consent before using non-essential cookies, through a certified consent management platform.</p>
-<h2>Analytics</h2>
-<p>We may use Google Analytics and/or our hosting provider’s analytics to understand aggregate site usage. These services may set cookies and process usage data on our behalf.</p>
+${config.adsenseClient
+  ? `<p>We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads to users based on their visits to this and/or other sites on the internet. You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" rel="nofollow">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" rel="nofollow">www.aboutads.info</a>. Learn more about <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow">how Google uses information from sites that use its services</a>.</p>
+${config.consentMessage ? '<p>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before personalized ads and related cookies are used, through a consent message provided by Google. You can change your choice at any time using the privacy settings link at the bottom of the page.</p>' : ''}`
+  : `<p>The site does not show ads at present. We plan to use Google AdSense in future. Before ads appear, we will update this policy to explain how Google and its partners use cookies to serve and measure ads, and how you can opt out of personalized advertising through <a href="https://www.google.com/settings/ads" rel="nofollow">Google Ads Settings</a>.</p>`}
+<h2>Third-party links</h2>
+<p>Our pages link to official sources such as government agencies, and to other websites. Their own privacy policies apply when you visit them.</p>
+<h2>How long we keep data</h2>
+<p>We keep emails only as long as needed to deal with your message and any follow-up. Server logs are kept by our hosting provider for a limited period under its own retention rules.</p>
+<h2>Where data is processed</h2>
+<p>Our hosting, email-forwarding and email providers may process data in the United States and other countries, which may have data protection laws different from those where you live.</p>
 <h2>Your choices and rights</h2>
-<p>Depending on where you live, you may have rights to access, correct, delete or restrict the use of your personal data, and to object to or opt out of certain processing, including “sale” or “sharing” for targeted advertising. To make a request, email ${E}. You can also control cookies through your browser settings.</p>
+<p>Depending on where you live, you may have rights to access, correct or delete personal data we hold about you, or to object to or restrict how it is used. To make a request, email ${E}. We do not sell personal data.</p>
 <h2>Children</h2>
-<p>This site is not directed at children under 13, and we do not knowingly collect their personal information.</p>
+<p>This site is not directed at children under 13, and we do not knowingly collect their personal information. If you believe a child has emailed us personal information, contact us and we will delete it.</p>
 <h2>Changes</h2>
-<p>We will update this page if our practices change and revise the date above.</p>
+<p>We will update this page when our practices change, for example when ads are added, and revise the date above.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: ${E}.</p>`,
   },
