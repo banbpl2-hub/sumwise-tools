@@ -3,11 +3,11 @@ export default {
   name: 'Dirt Calculator',
   category: 'construction-calculators',
   primaryKeyword: 'dirt calculator',
-  secondaryKeywords: ['topsoil calculator', 'soil calculator', 'fill dirt calculator', 'how much dirt do i need', 'yards of dirt calculator'],
+  secondaryKeywords: ['topsoil calculator', 'soil calculator', 'fill dirt calculator', 'how much dirt do i need', 'yards of dirt calculator', 'calculate topsoil needed', 'top dressing lawn calculator'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Yards, tons and bags of topsoil or fill dirt for a bed, lawn or low spot, with an allowance for settling.',
   title: 'Dirt Calculator: Yards, Tons and Bags of Topsoil or Fill',
   description: 'Free dirt calculator. Estimate how many cubic yards, tons and bags of topsoil or fill dirt you need, with an allowance for settling and an editable weight per yard.',
@@ -68,6 +68,15 @@ Bags            = yards to order × 27 ÷ bag size (cu ft), rounded up</div>
 </ul>
 <p>A common approach for low spots is fill dirt for the bulk of the depth and a few inches of topsoil on top for planting.</p>
 
+<h2>Topdressing a lawn</h2>
+<p>Topdressing spreads a thin layer of compost, topsoil or sand over an existing lawn, so depths are a fraction of an inch rather than several inches. The Minnesota Pollution Control Agency recommends 1/8 to 1/4 inch of compost on established lawns, and Oregon State University Extension suggests 1/4 to 1/2 inch when overseeding an existing lawn. A thicker layer can smother the grass.</p>
+<div class="table-scroll"><table><thead><tr><th>Depth</th><th class="num">Square feet one yard covers</th><th class="num">Yards per 1,000 sq ft</th></tr></thead><tbody>
+<tr><td>1/8 in</td><td class="num">2,592</td><td class="num">0.39</td></tr>
+<tr><td>1/4 in</td><td class="num">1,296</td><td class="num">0.77</td></tr>
+<tr><td>1/2 in</td><td class="num">648</td><td class="num">1.54</td></tr>
+</tbody></table></div>
+<p>To calculate topsoil needed for topdressing in the calculator, enter the depth as a decimal: 0.25 for 1/4 inch.</p>
+
 <h2>How much extra to allow</h2>
 <p>Loose soil settles as it is walked on, watered and rained on. If you will firm it down or want a finished level, allow 10% to 20% extra. For raised beds, many gardeners top up again after the first season as the soil settles and organic matter breaks down. If you are filling a deep hole, compact in layers of a few inches at a time rather than all at once.</p>
 
@@ -84,6 +93,8 @@ Bags            = yards to order × 27 ÷ bag size (cu ft), rounded up</div>
   ],
   sources: [
     { name: 'NIST Handbook 44, Appendix C: General Tables of Units of Measurement', url: 'https://www.nist.gov/pml/owm/nist-handbook-44-current-edition' },
+    { name: 'Minnesota Pollution Control Agency: Using compost (fact sheet)', url: 'https://www.pca.state.mn.us/sites/default/files/h-hhw1-36.pdf' },
+    { name: 'Oregon State University Extension: How to use compost in gardens and landscapes (EM 9308)', url: 'https://extension.oregonstate.edu/catalog/pub/em9308' },
     { name: 'USDA Natural Resources Conservation Service: Soil Health', url: 'https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soil/soil-health' },
   ],
 };

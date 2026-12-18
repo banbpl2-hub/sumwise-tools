@@ -3,7 +3,7 @@ export default {
   name: 'Concrete Slab Cost Calculator',
   category: 'construction-calculators',
   primaryKeyword: 'concrete slab cost calculator',
-  secondaryKeywords: ['concrete slab calculator', 'concrete cost calculator', 'how much concrete do i need for a slab', 'bags of concrete calculator', 'concrete patio cost calculator'],
+  secondaryKeywords: ['concrete slab calculator', 'concrete cost calculator', 'how much concrete do i need for a slab', 'bags of concrete calculator', 'concrete patio cost calculator', 'estimate cost of concrete slab'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
@@ -42,7 +42,7 @@ export default {
   <dl class="kv" id="cs-kv"></dl>
 </section>`,
   content: `
-<h2>How to estimate a concrete slab</h2>
+<h2>How to estimate the cost of a concrete slab</h2>
 <p>Every concrete estimate starts with volume. Multiply length by width by thickness, convert to cubic yards, and add a margin for waste, uneven ground and spillage. Then price it the way you will buy it: ready-mix concrete delivered by truck and priced per cubic yard, or bagged concrete mix that you mix yourself.</p>
 <div class="formula">Cubic feet  = length (ft) × width (ft) × thickness (in) ÷ 12 × (1 + waste %)
 Cubic yards = cubic feet ÷ 27

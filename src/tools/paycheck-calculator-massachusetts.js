@@ -7,7 +7,7 @@ export default {
   name: 'Massachusetts Paycheck Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'massachusetts paycheck calculator',
-  secondaryKeywords: ['paycheck calculator massachusetts', 'ma paycheck calculator', 'massachusetts salary calculator', 'boston paycheck calculator', 'massachusetts take home pay calculator'],
+  secondaryKeywords: ['paycheck calculator massachusetts', 'ma paycheck calculator', 'massachusetts salary calculator', 'boston paycheck calculator', 'massachusetts take home pay calculator', 'paycheck calculator ma'],
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-17',

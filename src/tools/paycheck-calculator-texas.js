@@ -7,11 +7,11 @@ export default {
   name: 'Texas Paycheck Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'texas paycheck calculator',
-  secondaryKeywords: ['paycheck calculator texas', 'tx paycheck calculator', 'texas salary calculator', 'texas take home pay calculator', 'texas hourly paycheck calculator'],
+  secondaryKeywords: ['paycheck calculator texas', 'tx paycheck calculator', 'texas salary calculator', 'texas take home pay calculator', 'texas hourly paycheck calculator', 'payroll check calculator texas', 'texas wage calculator', 'texas after tax calculator', 'dallas paycheck calculator', 'austin paycheck calculator'],
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Texas take-home pay for 2027: federal tax, Social Security and Medicare only, because Texas has no state income tax.',
   title: 'Texas Paycheck Calculator 2027: Take-Home Pay, No State Tax',
   description: 'Free Texas paycheck calculator for 2027. Texas has no state income tax, so see take-home pay after federal tax, Social Security and Medicare for salary or hourly pay.',
@@ -55,6 +55,9 @@ export default {
 
 <h2>Example: $100,000 salary, married</h2>
 <p>A married employee filing jointly, earning $100,000 and paid twice a month ($4,166.67 per paycheck), has federal income tax of $312.67, Social Security of $258.33 and Medicare of $60.42. Take-home pay is about <strong>$3,535.25 per paycheck</strong>, or roughly $84,846 a year.</p>
+
+<h2>Dallas, Houston, Austin and San Antonio paychecks</h2>
+<p>Because no Texas city or county taxes wages, a paycheck in Dallas, Houston, Austin, San Antonio or Fort Worth is worked out exactly the same way, and the same salary gives the same take-home pay anywhere in the state. You do not need a separate Dallas or Austin paycheck calculator: enter your pay above. Where you live in Texas changes your sales tax and property tax, not your payroll check.</p>
 
 <h2>How 401(k) contributions change a Texas paycheck</h2>
 <p>Traditional 401(k) and 403(b) contributions reduce the wages used for federal income tax, but not for Social Security and Medicare. If the $60,000 single employee above puts 6% ($138.46 per paycheck) into a traditional 401(k), federal income tax falls from $190.46 to $173.85. Take-home pay drops by only $121.85, not the full $138.46, because about $16.61 of the contribution is effectively paid by the tax saving. Section 125 health premiums go further and also reduce Social Security and Medicare. Add both under <em>Deductions and W-4 details</em>.</p>

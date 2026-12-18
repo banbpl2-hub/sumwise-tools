@@ -3,12 +3,12 @@ export default {
   name: 'Time Card Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'time card calculator',
-  secondaryKeywords: ['timesheet calculator', 'time card calculator with lunch', 'weekly time card calculator', 'time card calculator overtime', 'hours calculator', 'calculate your work hours online'],
+  secondaryKeywords: ['timesheet calculator', 'time card calculator with lunch', 'weekly time card calculator', 'time card calculator overtime', 'hours calculator', 'calculate your work hours online', 'free biweekly time card calculator', 'timesheet biweekly calculator'],
   country: 'US',
   blurb: 'Total a week of shifts with breaks and overnight work, and get overtime, decimal hours and gross pay.',
   reviewCycle: 'regulated',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   layout: 'wide',
   title: 'Time Card Calculator with Overtime, Breaks and Pay',
   description: 'Free weekly time card calculator with breaks, overnight shifts and overtime. Get regular hours, decimal hours and gross pay. Print or export to CSV.',
@@ -84,6 +84,9 @@ Gross pay       = regular × wage + overtime × wage × 1.5 + double time × wag
 <h2>Overtime rules this calculator follows</h2>
 <p>Under the federal Fair Labor Standards Act (FLSA), covered non-exempt employees must be paid at least one and one-half times their regular rate for hours worked over 40 in a workweek. The workweek is a fixed, recurring 168-hour period. It does not have to run Monday to Sunday. The FLSA does not require extra pay for weekends, holidays or night work unless those hours push the week over 40.</p>
 <p>Some states add <strong>daily</strong> overtime. California is the best-known example. If you enter a daily threshold, hours above it each day count as overtime first. The weekly 40-hour test is then applied to the remaining regular hours, so no hour is counted twice. The optional double-time threshold works the same way. Rules such as California’s seventh-consecutive-day provisions, alternative workweek schedules and union contract terms are not modelled. Check your state labor department if they apply to you.</p>
+
+<h2>Biweekly time cards: one workweek at a time</h2>
+<p>If you are paid every two weeks, fill in this free time card once for each week and add the two results. Don't add 80 hours together and look for overtime above 80: under federal rules each workweek stands on its own, and hours can't be averaged across two weeks. An employee who works 45 hours in week one and 35 in week two has 80 hours in total but is owed <strong>5 hours of overtime</strong>, all from week one. At $18.00 an hour that is 75 × $18 + 5 × $27 = $1,485.00 for the two weeks, not the $1,440.00 that 80 straight-time hours would pay.</p>
 
 <h2>Example week</h2>
 <table><thead><tr><th>Day</th><th>In</th><th>Out</th><th>Break</th><th class="num">Hours</th></tr></thead><tbody>

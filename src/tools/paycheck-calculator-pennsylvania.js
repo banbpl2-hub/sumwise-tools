@@ -7,7 +7,7 @@ export default {
   name: 'Pennsylvania Paycheck Calculator',
   category: 'payroll-calculators',
   primaryKeyword: 'paycheck calculator pa',
-  secondaryKeywords: ['pennsylvania paycheck calculator', 'pa paycheck calculator', 'pennsylvania salary calculator', 'philadelphia paycheck calculator', 'pennsylvania take home pay calculator'],
+  secondaryKeywords: ['pennsylvania paycheck calculator', 'pa paycheck calculator', 'pennsylvania salary calculator', 'philadelphia paycheck calculator', 'pennsylvania take home pay calculator', 'hourly paycheck calculator pa'],
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-17',
@@ -56,7 +56,7 @@ PA UC (employee)  = 0.07% × gross wages</div>
 <h2>Why a 401(k) saves less tax in Pennsylvania</h2>
 <p>Pennsylvania taxes employee 401(k) and 403(b) contributions when they are made. If the $60,000 employee above puts 6% ($138.46 per paycheck) into a traditional 401(k), federal income tax falls from $190.46 to $173.85, but Pennsylvania tax stays at $70.85 and local EIT stays at $23.08. Take-home pay is about $1,723.29. The upside is that Pennsylvania generally does not tax the part of your withdrawals that you already paid PA tax on. Health insurance premiums paid through a section 125 cafeteria plan are generally excluded from PA compensation.</p>
 
-<h2>Example: hourly worker</h2>
+<h2>Example: hourly paycheck in PA</h2>
 <p>An employee earning $18 an hour for 80 hours every two weeks grosses $1,440. With a 1% EIT and the $52 LST, deductions are $86.34 federal income tax, $89.28 Social Security, $20.88 Medicare, $44.21 Pennsylvania tax, $16.40 local taxes and $1.01 unemployment. Take-home pay is about <strong>$1,181.88</strong>.</p>
 
 <h2>Which local rate applies to you?</h2>

@@ -3,7 +3,7 @@ export default {
   name: 'Water Intake Calculator',
   category: 'health-calculators',
   primaryKeyword: 'how much water to drink a day calculator',
-  secondaryKeywords: ['water intake calculator', 'daily water intake calculator', 'how much water should i drink a day', 'hydration calculator'],
+  secondaryKeywords: ['water intake calculator', 'daily water intake calculator', 'how much water should i drink a day', 'hydration calculator', 'ounces of water per day'],
   country: 'US · UK · CA · AU',
   reviewCycle: 'stable',
   published: '2026-12-16',
@@ -56,6 +56,7 @@ export default {
 <div class="formula">Drinks (L) = Adequate Intake for your group × 0.8
            + exercise hours × your sweat rate (L per hour)</div>
 <p>The report found that about 80% of total water comes from drinks, including caffeinated drinks, and about 20% from food. So the calculator takes 80% of your group's AI as a rest-day drinking target. A woman aged 19 or older gets 2.7 × 0.8 = <strong>2.2 liters</strong>, about 73 fluid ounces or 9 cups.</p>
+<p><strong>In ounces of water per day:</strong> the drinks targets work out to about 100 fl oz for men and 73 fl oz for women aged 19 and over, before exercise. The total-water figures, which include water from food, are about 125 fl oz for men and 91 fl oz for women. One US fluid ounce is 29.57 mL.</p>
 <p>Exercise adds water lost through sweat. Sweat rates differ widely between people, and with intensity, clothing, temperature and humidity, so the calculator offers three rough levels. If you want a personal figure, weigh yourself before and after an hour of exercise without drinking: each kilogram lost is about a liter of sweat.</p>
 
 <h2>Thirst is a good guide for most people</h2>

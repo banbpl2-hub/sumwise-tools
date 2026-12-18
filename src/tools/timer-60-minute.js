@@ -10,7 +10,7 @@ export default {
   // "1 hour timer" (Semrush KD 34) is covered here as a variant, not as a separate page.
   secondaryKeywords: ['60 minutes timer', 'sixty minute timer', 'sixty minutes timer', 'timer 60 minutes', 'timer 60 minute',
     'timer for 60 minutes', 'set a timer for 60 minutes', '60 min timer', '60 minute countdown',
-    '1 hour timer', 'one hour timer', 'timer 1 hour', 'timer for 1 hour', 'set a timer for 1 hour', '1 hr timer'],
+    '1 hour timer', 'one hour timer', 'timer 1 hour', 'timer for 1 hour', 'set a timer for 1 hour', '1 hr timer', 'set timer for one hour'],
   country: 'every country',
   blurb: 'A sixty minute (one hour) countdown with alarm for kids\' daily activity, lessons, meetings and long focus blocks.',
   reviewCycle: 'stable',

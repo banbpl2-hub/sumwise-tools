@@ -3,11 +3,11 @@ export default {
   name: 'Cubic Yard Calculator',
   category: 'construction-calculators',
   primaryKeyword: 'cubic yard calculator',
-  secondaryKeywords: ['cubic yards calculator', 'how many cubic yards do i need', 'cubic feet to cubic yards', 'yardage calculator'],
+  secondaryKeywords: ['cubic yards calculator', 'how many cubic yards do i need', 'cubic feet to cubic yards', 'yardage calculator', 'how to figure mulch yardage', 'how to measure cubic yards for mulch'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Cubic yards for any rectangular or round area: mulch, gravel, soil, sand or concrete, with cubic feet and meters too.',
   title: 'Cubic Yard Calculator: Yards of Mulch, Gravel or Soil',
   description: 'Free cubic yard calculator. Enter length, width and depth to get cubic yards, cubic feet and cubic meters for mulch, gravel, soil, sand or concrete.',
@@ -54,6 +54,10 @@ Cubic meters = cubic yards × 0.7646</div>
 <li><strong>Gravel path:</strong> 40 ft × 3 ft at 4 inches deep is 40 cubic feet, or <strong>1.48 cubic yards</strong>.</li>
 <li><strong>Concrete slab:</strong> 10 ft × 10 ft at 4 inches deep is 33.3 cubic feet, or <strong>1.23 cubic yards</strong>.</li>
 </ul>
+
+<h2>How to figure mulch yardage</h2>
+<p>Mulch is the most common reason people need a yardage calculator. Measure the bed's length and width in feet, decide the depth in inches, and use the rectangle formula above. A 12 × 10 ft bed at 3 inches needs 30 cubic feet, or 1.11 cubic yards. To skip the arithmetic for a quick check, divide the bed's area by the coverage for your depth in the table below: 120 square feet ÷ 108 = 1.11 yards.</p>
+<p>Bagged mulch is sold by the cubic foot, so convert before you buy. One cubic yard is 27 cubic feet, which is 13.5 bags of 2 cubic feet or 9 bags of 3 cubic feet. The 30 cubic feet above is 15 two-cubic-foot bags. For large areas, bulk delivery by the yard is usually cheaper than bags. Compare the price per cubic foot.</p>
 
 <h2>How much extra to order</h2>
 <p>The calculator also shows the volume plus 10%. A margin like that covers uneven ground, material that settles or compacts, and spillage. Loose materials such as mulch and soil settle after they are spread and watered, and gravel compacts under traffic. For concrete, running short in the middle of a pour is costly, so contractors usually order extra. Ask your supplier how they round deliveries: many sell in half or quarter yards and charge a short-load fee on small orders.</p>
