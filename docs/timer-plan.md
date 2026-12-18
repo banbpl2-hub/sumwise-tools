@@ -54,6 +54,9 @@ After the queue is empty: research the next clusters (e.g. 90 second, 16–18, 2
 and use-case timers such as classroom, workout, egg, meditation, sleep, stopwatch) with Semrush, add
 them here with real numbers, then continue. Never invent volumes or KD.
 
+
+> **Pace change (owner, 2026-12-19):** timers are now **1 new page per day** (was 3), to keep the site's total publishing pace safe under Google's scaled content and doorway policies. Prefer a use-case timer when one with verified KD ≤ 29 is available. Each run may also fix up to 3 older pages flagged for keyword repetition.
+
 ## Variety plan (owner decision, 2026-12-18)
 
 Search Console's first data shows timers ranking faster than the finance tools, so timers stay at 3 a day,
