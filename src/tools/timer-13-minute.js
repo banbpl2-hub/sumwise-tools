@@ -34,7 +34,7 @@ export default {
 <figure class="art"><img src="/assets/img/timers/13-minute-timer.svg" alt="13 minute timer clock face with thirteen minutes of the dial shaded" width="400" height="400" loading="lazy"><figcaption>Thirteen minutes sweeps the dial from 12 to just past the 2.</figcaption></figure>
 
 <h2>Timer for 13 minutes: cooking quinoa</h2>
-<p>The Whole Grains Council cooking guide from Oldways lists quinoa at 12 to 15 minutes, using one cup of grain to two cups of water, and a cooking handout from the US Department of Veterans Affairs gives a range of 12 to 20 minutes. Thirteen minutes is a sensible first check inside both ranges. The basic method:</p>
+<p>The Whole Grains Council cooking guide from Oldways lists quinoa at 12 to 15 minutes, using one cup of grain to two cups of water. Thirteen minutes is a sensible first check inside that range. The basic method:</p>
 <ol>
 <li>Rinse the quinoa, then bring it to the boil with the water in a covered pan.</li>
 <li>Turn the heat down to a gentle simmer and press Start.</li>
@@ -74,7 +74,6 @@ export default {
   ],
   sources: [
     { name: 'Oldways Whole Grains Council, Cooking Whole Grains', url: 'https://oldwayspt.org/wp-content/uploads/2024/05/WGC-CookingWholeGrains_1.pdf' },
-    { name: 'US Department of Veterans Affairs Nutrition and Food Services, Cooking Whole Grains', url: 'https://www.nutrition.va.gov/docs/UpdatedPatientEd/CookingWholeGrains2018.pdf' },
     { name: 'Centers for Disease Control and Prevention, How to Measure Physical Activity Intensity', url: 'https://www.cdc.gov/physical-activity-basics/measuring/index.html' },
   ],
 };

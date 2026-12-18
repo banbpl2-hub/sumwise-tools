@@ -87,6 +87,6 @@ Prorated rent = daily rate × days you occupy the unit (counting the first and l
   ],
   sources: [
     { name: 'Consumer Financial Protection Bureau: Help for renters', url: 'https://www.consumerfinance.gov/renters/' },
-    { name: 'Consumer.gov (FTC): What is renting? Leases explained', url: 'https://consumer.gov/node/79476' },
+    { name: 'Federal Trade Commission (consumer.gov): Renting an Apartment or House', url: 'https://www.bulkorder.ftc.gov/system/files/publications/pdf-1024_renting-an-apartment-house.pdf' },
   ],
 };
