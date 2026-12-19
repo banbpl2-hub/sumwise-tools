@@ -182,6 +182,9 @@ export const categories = [
 <li><strong>Plan test dates</strong> so you have time for a retake before application deadlines.</li>
 </ol>
 
+<h2>AP exam score estimates</h2>
+<p>Our <a href="/ap-score-calculator">AP score calculator</a> estimates a 1–5 score from practice-test results. College Board combines weighted multiple-choice and free-response scores into a composite and converts it with cut points it sets for each exam, but it does not publish current conversion tables. The calculator therefore lets you set the section weight from your course’s exam description and adjust the cut points, and labels every result as an estimate.</p>
+
 <h2>Our approach to accuracy</h2>
 <p>For every education tool we separate official rules from our own estimates. We link to College Board’s published explanations and label any approximation on the page itself. When testing organizations change their formats or scoring, we review and update the affected calculators. You can see each page’s last-updated date under its title, and our <a href="/editorial-policy">editorial policy</a> explains the review process.</p>
 <p class="small muted">We are independent and not affiliated with or endorsed by College Board. SAT and Bluebook are trademarks of College Board.</p>`,
@@ -435,6 +438,9 @@ Return on ad spend (ROAS)        = revenue ÷ cost</div>
 <h3>Optimise for the outcome, not the ratio</h3>
 <p>Every ratio can be gamed. A sensational headline lifts CTR while bringing visitors who leave at once. Cutting your audience to only the most eager people lifts conversion rate while shrinking total sales. Use the rates to diagnose, but judge a campaign by its outcome: conversions, revenue and profit for what you spent.</p>
 
+<h2>Lead scoring and Amazon FBA profit</h2>
+<p>Two of our tools go beyond the funnel. The <a href="/lead-score-calculator">lead score calculator</a> scores a lead out of 100 from fit rules (who the lead is) and engagement rules (what they did), the same structure CRM lead-scoring tools use, with group caps and negative points. The <a href="/fba-calculator">Amazon FBA calculator</a> turns a selling price, product cost and the fees Amazon shows for your item into profit, margin, return on cost and a break-even price. Amazon changes its fees, so the calculator uses the figures you enter rather than built-in rates.</p>
+
 <h2>How we build these calculators</h2>
 <p>Each calculator states its formula above or beside the result, uses the definitions published by the major platforms, and lists its sources at the bottom of the page. We do not publish "industry average" benchmarks unless we can cite where they come from and when they were measured, because published averages vary widely by industry, platform, country and year, and an outdated benchmark is worse than none. Your own history is the most useful comparison: track the same metric over time and judge changes against it.</p>
 <p>All calculations run in your browser. Nothing you enter is sent to us or stored.</p>`,
@@ -516,8 +522,8 @@ Board feet  = thickness (in) × width (in) × length (ft) ÷ 12</div>
     slug: 'health-calculators',
     navLabel: 'Health',
     name: 'Health and Fitness Calculators',
-    title: 'Health and Fitness Calculators: FFMI, Water Intake and More',
-    description: 'Free health and fitness calculators based on published research and official guidance: fat-free mass index and daily water intake, with sources on every page.',
+    title: 'Health Calculators: FFMI, Water, Pregnancy and More',
+    description: 'Free health calculators based on published research and official guidance: FFMI, water intake, implantation, dog pregnancy and sobriety, with sources on every page.',
     intro: 'Simple, transparent health and fitness calculators. Each one is based on published research or official guidance, shows its formula and lists its sources. They are for information, not diagnosis.',
     content: `
 <h2>Numbers with their sources attached</h2>
@@ -534,6 +540,12 @@ Normalized FFMI    = FFMI + 6.3 × (1.8 − height in m)</div>
 <h2>Hydration and daily water intake</h2>
 <p>"Drink eight glasses a day" is the best-known hydration rule, but it is not an official recommendation. The official reference values for the United States and Canada come from the National Academies, which in 2004 set <strong>Adequate Intakes</strong> for total water based on what healthy, well-hydrated people actually consume. For adults aged 19 and over, they are 3.7 liters a day for men and 2.7 liters for women, from all drinks and food combined. About 80% typically comes from drinks and 20% from food.</p>
 <p>Our water intake calculator starts from those Adequate Intakes for your age, sex, pregnancy or breastfeeding status, takes off the share that usually comes from food, and adds an allowance for water lost in sweat during exercise. It also explains the report's main conclusion: most healthy people meet their needs by drinking when thirsty and with meals. It covers the important exceptions too, including people whose doctors have asked them to limit fluids, and the danger of drinking very large amounts quickly.</p>
+
+<h2>Pregnancy timing, for people and dogs</h2>
+<p>The <a href="/implantation-calculator">implantation calculator</a> estimates when implantation is likely, 6 to 12 days after ovulation and most often 8 to 10 days, from the NIH Early Pregnancy Study, and shows when a home pregnancy test becomes most reliable. The <a href="/dog-pregnancy-calculator">dog pregnancy calculator</a> gives a whelping window from the breeding date, the LH surge or the start of diestrus, using the Merck Veterinary Manual’s gestation ranges. Both estimate dates only; they cannot confirm a pregnancy.</p>
+
+<h2>Counting sober time</h2>
+<p>The <a href="/sobriety-calculator">sobriety calculator</a> counts sober time in days, weeks, months and years, shows the next milestone and adds up money not spent. It runs entirely in your browser, and the page lists SAMHSA’s free, confidential National Helpline (1-800-662-4357) for anyone looking for support.</p>
 
 <h2>Who these calculators are for</h2>
 <p>The calculators are designed for healthy adults, and the water calculator also covers older children and teenagers using the National Academies' values for those ages. They are a starting point for understanding a measurement or a guideline, and a way to see how the numbers are built.</p>
