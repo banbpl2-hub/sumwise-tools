@@ -1,6 +1,6 @@
 # State paycheck page queue
 
-Owner's rule: primary keyword Semrush KD ≤ 29 (US). Data below: owner's Semrush Bulk Keyword Analysis, 2026-12-19
+Owner's rule: primary keyword Semrush KD ≤ 29 (US); owner-approved exceptions are marked in the row. Data below: owner's Semrush Bulk Keyword Analysis, 2026-12-19
 (volume / KD). Build in order, **3 rows per run**, only rows whose "Not before" date (Asia/Karachi) is today or earlier.
 Mark each built row `built YYYY-MM-DD`. A row whose official withholding method can't be verified is marked
 `skipped: <reason>` and the run moves to the next row.
@@ -71,9 +71,8 @@ LA, OK, CO (batch 6, 22 Dec); TN, NE, NC (batch 10, 26 Dec; NC KD 17 given 2026-
 | 30 | 2027-01-05 | New Hampshire | new hampshire paycheck calculator | 720 / 12 | No tax on wages; interest and dividends tax repealed from 2025 (verify). | todo |
 | 31 | 2027-01-06 | North Dakota | north dakota paycheck calculator | 720 / 9 | ND withholding. | todo |
 | 32 | 2027-01-06 | West Virginia | west virginia paycheck calculator | 480 / 7 | WV withholding. | todo |
+| 33 | 2027-01-07 | California | california paycheck calculator | 27,100 / 34 | **Owner exception to the KD rule (2026-12-19, like the mulch page at KD 33).** Build alone that day. State tax via EDD DE 44 (California Employer’s Guide) Method B exact calculation for 2027, DE 4 allowances; CA SDI employee rate for 2027 (no wage cap since 2024: verify on edd.ca.gov). Secondaries if free in the register: 'paycheck calculator california', 'ca paycheck calculator', 'paycheck calculator for california', 'california salary calculator', 'california take home pay calculator', 'california hourly paycheck calculator', 'los angeles paycheck calculator' (no LA city income tax: say so). | todo |
 
 ## Waiting on owner
-- California: 'california paycheck calculator' is 27,100 / KD 34 (over the rule). Owner to check variants
-  ('ca paycheck calculator', 'paycheck calculator california', 'california salary calculator'); if one is ≤ 29 it
-  becomes the primary (like the 30 minute timer page) and the row is added here. Do not build until then.
+- California: moved into the queue (row 33) on 2026-12-19 as an owner exception to the KD rule.
 - Skipped: 'social security cola 2027 calculator' (20 searches).
