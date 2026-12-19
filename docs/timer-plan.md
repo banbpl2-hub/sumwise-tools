@@ -50,9 +50,15 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 | 19 | timers/1-minute-timer | timer to 1 minute (variant primary; "1 minute timer" KD 30 is a secondary) | needs owner's Semrush KD | — | 1 minute countdown, 1 minute timer | waiting for owner KD |
 | 20 | timers/4-minute-timer | timer for 4 minutes (variant primary; "4 minute timer" KD 32 is a secondary) | needs owner's Semrush KD | — | 4 minute timer | waiting for owner KD |
 
-After the queue is empty: research the next clusters (e.g. 90 second, 16–18, 21–24, 55 minute timers,
-and use-case timers such as classroom, workout, egg, meditation, sleep, stopwatch) with Semrush, add
-them here with real numbers, then continue. Never invent volumes or KD.
+After the queue is empty (owner decision, 2026-12-19): **no more plain "N minute" lengths** without a specific
+real-world use (no 16–18, 21–24 or 55 minute pages). Build USE-CASE timers only: tools that do something a plain
+countdown does not (classroom timer with a big display, interval/tabata/workout timer with rounds, egg timer with
+doneness choices, meditation timer with interval bells, Pomodoro with automatic breaks, stopwatch with laps).
+Research each with Semrush, add it here with real numbers (primary KD ≤ 29), then continue. Never invent volumes or KD.
+
+**Similarity gate:** `npm run build` runs scripts/check-similarity.js and FAILS if any two timer pages share more
+than 15% of their wording, or if more than 35% of a page's wording appears elsewhere among the timers. If it fails,
+rewrite the new page in original words; never loosen the limits.
 
 
 > **Pace change (owner, 2026-12-19):** timers are now **1 new page per day** (was 3), to keep the site's total publishing pace safe under Google's scaled content and doorway policies. Prefer a use-case timer when one with verified KD ≤ 29 is available. Each run may also fix up to 3 older pages flagged for keyword repetition.
