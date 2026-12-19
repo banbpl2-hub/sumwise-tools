@@ -27,6 +27,11 @@ LA, OK, CO (batch 6, 22 Dec); TN, NE, NC (batch 10, 26 Dec; NC KD 17 given 2026-
 - ORIGINAL content per state (no reworded paragraphs from other state pages): how withholding works there with the
   formula, a $60,000 single example table, a second example (married or hourly), state-specific facts box, 5 FAQs,
   sources that load (open each URL first). State-page word gate must pass.
+- **Similarity gate (owner, 2026-12-19):** `npm run build` runs scripts/check-similarity.js, which FAILS if the new
+  page shares more than 20% of its wording with any other state page or more than 35% with all of them (state names
+  and numbers are ignored). No-tax states (NV, SD, WY, AK, NH) are most at risk: build each around that state's own
+  facts (its own payroll deductions, unemployment rules, local quirks, official sources) instead of the Texas/Florida
+  wording. If it fails, rewrite the page; never loosen the limits.
 - Unit test with the worked examples; `npm test`, `npm run build` (set -e; check-html must pass); Playwright QA desktop
   and mobile; commit, push, confirm the Vercel deploy is READY, fetch each new page live (HTTP 200, right title).
 
