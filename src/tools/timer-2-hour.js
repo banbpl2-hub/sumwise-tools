@@ -13,7 +13,7 @@ export default {
   blurb: 'A two hour countdown with alarm for the food safety 2-hour rule, sunscreen reapplication, long study blocks and exams.',
   reviewCycle: 'stable',
   published: '2026-12-17',
-  updated: '2026-12-19',
+  updated: '2026-12-20',
   layout: 'wide',
   title: '2 Hour Timer: Free 120 Minute Countdown with Alarm',
   description: 'Free 2 hour timer with alarm. Count down 120 minutes for the food safety 2-hour rule, sunscreen reapplication, a long study block or a mock exam. No sign-up.',
@@ -34,7 +34,7 @@ export default {
 <figure class="art"><img src="/assets/img/timers/2-hour-timer.svg" alt="2 hour timer clock face with the first two hours of a twelve hour dial shaded" width="400" height="400" loading="lazy"><figcaption>On a twelve-hour dial, two hours fills one sixth of the face, from 12 to 2.</figcaption></figure>
 
 <h2>Timer for 2 hours: the food safety 2-hour rule</h2>
-<p>The US Department of Agriculture's Food Safety and Inspection Service says perishable food should not be left out for more than 2 hours at room temperature, or 1 hour when the temperature is above 90 °F, and that food left out longer should be thrown away. A 2 hour timer is a practical reminder at a buffet, a party or a picnic table:</p>
+<p>The US Department of Agriculture's Food Safety and Inspection Service says perishable food should not be left out for more than 2 hours at room temperature, or 1 hour when the temperature is above 90 °F, and that food left out longer should be thrown away. This countdown is a practical reminder at a buffet, a party or a picnic table:</p>
 <ul>
 <li>Start the timer when the platters go out, not when guests arrive.</li>
 <li>When it rings, put leftovers in the fridge or discard them.</li>
@@ -50,8 +50,8 @@ export default {
 
 <p>For a full MBE practice session or another three-hour exam block, switch to the <a href="/timers/3-hour-timer">3 hour timer</a>.</p>
 
-<h2>2 hours converted</h2>
-<div class="table-scroll"><table><thead><tr><th>2 hours equals</th><th class="num">Value</th></tr></thead><tbody>
+<h2>Two hours converted</h2>
+<div class="table-scroll"><table><thead><tr><th>Two hours equals</th><th class="num">Value</th></tr></thead><tbody>
 <tr><td>Minutes</td><td class="num">120</td></tr>
 <tr><td>Seconds</td><td class="num">7,200</td></tr>
 <tr><td>Share of a day</td><td class="num">1/12 (8.33%)</td></tr>
@@ -68,7 +68,7 @@ export default {
     { q: 'How many minutes and seconds are in 2 hours?', a: '120 minutes, or 7,200 seconds. Two hours is one twelfth of a day.' },
     { q: 'What is the 2-hour rule for food?', a: 'USDA food safety guidance says perishable food should not sit at room temperature for more than 2 hours, or 1 hour when it is above 90 °F. After that it should be discarded.' },
     { q: 'How often should I reapply sunscreen?', a: 'The FDA says at least every two hours, and more often if you are swimming or sweating.' },
-    { q: 'Will a 2 hour timer still ring if my screen locks?', a: 'The countdown stays accurate, but a locked phone or sleeping laptop may stop sound from playing. Keep the screen on and the tab open, or use your device clock app as a backup.' },
+    { q: 'Will the timer still ring if my screen locks?', a: 'The countdown stays accurate, but a locked phone or sleeping laptop may stop sound from playing. Keep the screen on and the tab open, or use your device clock app as a backup.' },
   ],
   sources: [
     { name: 'USDA Food Safety and Inspection Service, Keep Food Safe! Food Safety Basics', url: 'https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe' },

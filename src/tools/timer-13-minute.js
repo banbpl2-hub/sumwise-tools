@@ -13,14 +13,14 @@ export default {
   blurb: 'A thirteen minute countdown with alarm for simmering quinoa, a brisk walking mile and short timed tasks.',
   reviewCycle: 'stable',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-20',
   layout: 'wide',
   title: '13 Minute Timer: Free Countdown for Quinoa and Walks',
   description: 'Free 13 minute timer with alarm. Count down thirteen minutes for simmering quinoa, a brisk walking mile or a short task. Big digits, full screen, no sign-up.',
   h1: '13 Minute Timer',
   lede: 'Press Start and this page counts down thirteen minutes, then sounds an alarm. It sits in the middle of the usual simmering time for quinoa and is about how long a brisk walker takes to cover a mile.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/12-minute-timer', 'timers/15-minute-timer', 'time-card-calculator'],
+  related: ['timers/15-minute-timer', 'timers/19-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 780, name: '13 Minute Timer' }),
   content: `
 <h2>How to use the 13 minute timer</h2>
@@ -52,8 +52,8 @@ export default {
 <li><strong>A focused clean-up.</strong> Pick one space, such as a desk or a car interior, and stop when the alarm goes.</li>
 </ul>
 
-<h2>13 minutes in other units</h2>
-<div class="table-scroll"><table><thead><tr><th>13 minutes equals</th><th class="num">Value</th></tr></thead><tbody>
+<h2>Thirteen minutes in other units</h2>
+<div class="table-scroll"><table><thead><tr><th>Thirteen minutes equals</th><th class="num">Value</th></tr></thead><tbody>
 <tr><td>Seconds</td><td class="num">780</td></tr>
 <tr><td>Hours (decimal)</td><td class="num">0.2167</td></tr>
 <tr><td>Share of an hour</td><td class="num">21.7%</td></tr>
@@ -63,11 +63,11 @@ export default {
 </tbody></table></div>
 
 <h2>Set a timer for 13 minutes on any device</h2>
-<p>In the kitchen, a tablet leaning against the splashback is easier to glance at than a phone in a pocket; choose the bell sound so the alarm carries over the hob fan. Out walking, keep the phone in a pocket or armband with the volume up, because silent mode can block web audio. The timer counts from your device clock, so it stays accurate when you switch apps or tabs. Short work blocks of 13 minutes come to 0.22 of an hour each, and the <a href="/time-card-calculator">time card calculator</a> totals them if you track time for clients.</p>
+<p>In the kitchen, a tablet leaning against the splashback is easier to glance at than a phone in a pocket; choose the bell sound so the alarm carries over the hob fan. Out walking, keep the phone in a pocket or armband with the volume up, because silent mode can block web audio. The timer counts from your device clock, so it stays accurate when you switch apps or tabs. Short work blocks of this length come to 0.22 of an hour each, and the <a href="/time-card-calculator">time card calculator</a> totals them if you track time for clients.</p>
 <p>Prefer a round number? Try the <a href="/timers/15-minute-timer">15 minute timer</a>, or pick another length on the <a href="/timers">online timers</a> page.</p>`,
   faqs: [
     { q: 'How do I start a 13 minute timer?', a: 'Press Start or the space bar on this page. It counts down from 13:00 and rings when the time runs out.' },
-    { q: 'How many seconds are in 13 minutes?', a: '780 seconds. As a decimal, 13 minutes is about 0.2167 hours.' },
+    { q: 'How many seconds are in 13 minutes?', a: '780 seconds. As a decimal, that is about 0.2167 hours.' },
     { q: 'Is 13 minutes long enough to cook quinoa?', a: 'Usually, yes. The Whole Grains Council guide lists 12 to 15 minutes of simmering for one cup of quinoa in two cups of water. Check that the water has been absorbed and add a minute if needed.' },
     { q: 'How fast is a 13 minute mile?', a: 'About 4.6 miles per hour, or roughly 8 minutes 5 seconds per kilometre. That is a brisk walk, well above the 2.5 mph the CDC uses for moderate-intensity walking.' },
     { q: 'Can I change the alarm sound?', a: 'Yes. Open Settings under the timer and choose chime, beep, bell or a silent flash.' },

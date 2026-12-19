@@ -13,7 +13,7 @@ export default {
   blurb: 'A fifty minute countdown with alarm for deep-work blocks, class-length study sessions and workouts.',
   reviewCycle: 'stable',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-20',
   layout: 'wide',
   title: '50 Minute Timer: Free Countdown for Study and Focus',
   description: 'Free 50 minute timer with alarm. Count down fifty minutes for a deep-work block, a class-length study session or a workout. Full screen, big digits, no sign-up.',
@@ -43,13 +43,13 @@ export default {
 </ul>
 
 <h2>Fifty-minute study sessions</h2>
-<p>If your lessons or lectures last around fifty minutes, a 50 minute timer lets you revise in blocks that mirror the length of a real class. Try working through one lecture's notes per block, or sit a past paper section under timed conditions. Students preparing for exams can also run the timer in full screen on a laptop so the time left is visible from across the desk.</p>
+<p>If your lessons or lectures last around fifty minutes, a timer set to the same length lets you revise in blocks that mirror the length of a real class. Try working through one lecture's notes per block, or sit a past paper section under timed conditions. Students preparing for exams can also run the timer in full screen on a laptop so the time left is visible from across the desk.</p>
 
 <h2>Three 50-minute workouts make 150 minutes</h2>
 <p>The Centers for Disease Control and Prevention says adults need at least 150 minutes of moderate-intensity physical activity a week, such as brisk walking, plus at least two days of muscle-strengthening activity. Three sessions of fifty minutes hit that 150-minute total exactly, which suits people who prefer fewer, longer workouts over a daily half hour. Set the timer for a brisk walk, a bike ride or a gym session and let the alarm tell you when you have done your share.</p>
 
-<h2>50 minutes converted</h2>
-<div class="table-scroll"><table><thead><tr><th>50 minutes equals</th><th class="num">Value</th></tr></thead><tbody>
+<h2>Fifty minutes converted</h2>
+<div class="table-scroll"><table><thead><tr><th>Fifty minutes equals</th><th class="num">Value</th></tr></thead><tbody>
 <tr><td>Seconds</td><td class="num">3,000</td></tr>
 <tr><td>Hours (decimal)</td><td class="num">0.8333 (five sixths)</td></tr>
 <tr><td>Share of an hour</td><td class="num">83.3%</td></tr>
@@ -59,13 +59,13 @@ export default {
 </tbody></table></div>
 
 <h2>Set a timer for 50 minutes on any device</h2>
-<p>On a computer, full screen mode (F key) turns the countdown into a large clock you can read from a distance, which helps in a study room or a meeting. On a phone, keep the screen awake and the volume up, and remember that silent mode can mute web audio; the flash-only option still makes the end obvious. The countdown is tied to your device clock, so it keeps correct time in a background tab while you work in another window. If you bill time, 50 minutes is 0.83 of an hour; the <a href="/time-card-calculator">time card calculator</a> adds up several blocks for a timesheet.</p>
+<p>On a computer, full screen mode (F key) turns the countdown into a large clock you can read from a distance, which helps in a study room or a meeting. On a phone, keep the screen awake and the volume up, and remember that silent mode can mute web audio; the flash-only option still makes the end obvious. The countdown is tied to your device clock, so it keeps correct time in a background tab while you work in another window. If you bill time, each block is 0.83 of an hour; the <a href="/time-card-calculator">time card calculator</a> adds up several blocks for a timesheet.</p>
 <p>Want a slightly shorter block? Use the <a href="/timers/45-minute-timer">45 minute timer</a> or the <a href="/timers/40-minute-timer">40 minute timer</a>, or browse every length on the <a href="/timers">online timers</a> page.</p>`,
   faqs: [
     { q: 'How do I set a 50 minute timer?', a: 'Press Start or the space bar on this page. It counts down from 50:00 and plays an alarm when the time is up.' },
-    { q: 'How many seconds are in 50 minutes?', a: '3,000 seconds. In decimal hours, 50 minutes is 0.8333, or five sixths of an hour.' },
-    { q: 'What is the 50/10 method?', a: 'Work for 50 minutes, then take a 10 minute break, so each cycle fills exactly one clock hour. It is a longer variation on timed work blocks such as the 25 minute Pomodoro.' },
-    { q: 'Do three 50 minute workouts meet the activity guideline?', a: 'Three 50 minute sessions add up to 150 minutes, which matches the CDC figure of at least 150 minutes of moderate-intensity activity a week for adults, alongside two days of muscle-strengthening activity.' },
+    { q: 'How many seconds are in 50 minutes?', a: '3,000 seconds. In decimal hours, that is 0.8333, or five sixths of an hour.' },
+    { q: 'What is the 50/10 method?', a: 'Work for fifty minutes, then take a 10 minute break, so each cycle fills exactly one clock hour. It is a longer variation on timed work blocks such as the 25 minute Pomodoro.' },
+    { q: 'Do three fifty-minute workouts meet the activity guideline?', a: 'Three such sessions add up to 150 minutes, which matches the CDC figure of at least 150 minutes of moderate-intensity activity a week for adults, alongside two days of muscle-strengthening activity.' },
     { q: 'Will the timer keep running if I switch tabs?', a: 'Yes. It works from the real clock time, so it stays accurate in a background tab and the alarm still sounds on time as long as the tab stays open.' },
   ],
   sources: [

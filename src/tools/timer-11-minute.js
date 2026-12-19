@@ -20,7 +20,7 @@ export default {
   h1: '11 Minute Timer',
   lede: 'Press Start and this page counts down eleven minutes, then sounds an alarm. Eleven minutes a day is the amount of brisk walking that a large University of Cambridge study linked to a lower risk of early death.',
   script: '/assets/js/ui/timer.js',
-  related: ['timers/12-minute-timer', 'timers/9-minute-timer', 'time-card-calculator'],
+  related: ['timers/12-minute-timer', 'timers/19-minute-timer', 'time-card-calculator'],
   calculator: timerWidget({ seconds: 660, name: '11 Minute Timer' }),
   content: `
 <h2>Starting the 11 minute timer</h2>

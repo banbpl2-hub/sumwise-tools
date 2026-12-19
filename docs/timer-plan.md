@@ -35,6 +35,7 @@ cluster shares one volume; do not add variant volumes together.
 | 2026-12-18 | /timers/11-minute-timer | 11 minute timer (Semrush: KD unverified (OpenSEO 0, vol 22,200 from the 2026-12-13 data); no fresh check possible on 2026-12-18) | 22,200 |
 | 2026-12-18 | /timers/60-minute-timer | 60 minute timer (Semrush: KD unverified (OpenSEO 0, vol 22,200 from the 2026-12-13 data); no fresh check possible on 2026-12-18); "1 hour timer" (Semrush 90,500 / 34) is a secondary | 22,200 |
 | 2026-12-19 | /timers/3-hour-timer | 3 hour timer (Semrush: KD unverified (OpenSEO 0, vol 12,100 from the 2026-12-13 data); on 2026-12-19 Semrush had no API units and OpenSEO had too few credits for a fresh check) | 12,100 |
+| 2026-12-20 | /timers/19-minute-timer | 19 minute timer (Semrush: KD unverified (OpenSEO 0, vol 14,800 from the 2026-12-13 data); on 2026-12-20 Semrush had no API units and OpenSEO had too few credits (11) for a fresh check). Angle: sauna session length (KIHD study), sub-20 5K pace, 20 minute talk slots | 14,800 |
 
 ## Queue (build top to bottom, 1 a day)
 
@@ -45,10 +46,11 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 
 | # | Page slug | Primary keyword | Semrush vol / KD | OpenSEO vol / KD | Cluster variants seen in data | Status |
 |---|---|---|---|---|---|---|
-| 17 | timers/19-minute-timer | 19 minute timer | unverified | 14,800 / 0 | 19 minutes timer | todo |
 | 18 | timers/20-minute-timer | 20 00 timer (variant primary, like the 30 minute page; "20 minute timer" KD 45 is a secondary) | needs owner's Semrush KD | — | 20 minute timer, timer 20 minutes | waiting for owner KD |
 | 19 | timers/1-minute-timer | timer to 1 minute (variant primary; "1 minute timer" KD 30 is a secondary) | needs owner's Semrush KD | — | 1 minute countdown, 1 minute timer | waiting for owner KD |
 | 20 | timers/4-minute-timer | timer for 4 minutes (variant primary; "4 minute timer" KD 32 is a secondary) | needs owner's Semrush KD | — | 4 minute timer | waiting for owner KD |
+
+**Status 2026-12-20:** no `todo` rows are left; the three rows above wait for the owner's Semrush KD. The next run must research use-case clusters, which needs Semrush API units or OpenSEO credits (both were empty on 2026-12-20).
 
 After the queue is empty (owner decision, 2026-12-19): **no more plain "N minute" lengths** without a specific
 real-world use (no 16–18, 21–24 or 55 minute pages). Build USE-CASE timers only: tools that do something a plain
