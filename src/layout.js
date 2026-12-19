@@ -97,6 +97,7 @@ export function page({ title, description, path, crumbs = [], body, schema = [],
 <link rel="canonical" href="${abs(path)}">
 ${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
 ${config.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(config.googleSiteVerification)}">` : ''}
+${path === '/' && config.businessProfileVerification ? `<meta name="business-profile-verification" content="${esc(config.businessProfileVerification)}">` : ''}
 <meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="${esc(config.name)}">
 <meta property="og:title" content="${esc(title)}">
