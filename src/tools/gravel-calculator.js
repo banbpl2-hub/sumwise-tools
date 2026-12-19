@@ -78,6 +78,8 @@ Cubic yards = cubic feet ÷ 27</div>
 <p>Pavers sit on a layer of compacted crushed-stone base topped with a thin bedding layer. The Concrete Masonry and Hardscapes Association recommends a minimum compacted base of <strong>4 inches for walkways and patios</strong> and <strong>6 inches for residential driveways</strong>, in ideal conditions. Weak or wet soils and cold climates call for more. The bedding layer on top is about 1 inch thick in industry tolerance guides.</p>
 <p>Example: a 12 × 12 ft paver patio with a 4 inch base is 48 cubic feet, or 52.8 with 10% extra. At 139 lb per cubic foot that is about <strong>3.7 tons</strong> (2 cubic yards) of base gravel. Many installers also run the base past the edge of the pavers, which adds to the total, so measure the base area, not just the paver area.</p>
 
+<p>Thinking of a poured patio instead of pavers? The <a href="/concrete-slab-cost-calculator">concrete slab cost calculator</a> works out the cubic yards and bags of concrete and compares ready-mix with bagged prices.</p>
+
 <h2>Typical depths</h2>
 <ul>
 <li><strong>Decorative rock in beds:</strong> often 2 to 3 inches, over landscape fabric.</li>

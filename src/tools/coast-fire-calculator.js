@@ -9,7 +9,7 @@ export default {
   blurb: 'See how much you need invested today to coast to retirement, and the age you can stop saving.',
   reviewCycle: 'stable',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   title: 'Coast FIRE Calculator: Find Your Coast FIRE Number',
   description: 'Free Coast FIRE calculator. See the amount you need invested today to coast to retirement, the age you can stop saving, and a year-by-year projection chart.',
   h1: 'Coast FIRE Calculator',
@@ -102,6 +102,8 @@ Projection      P(t) = portfolio × (1 + r)^t + contribution × [(1 + r)^t − 1
 <h2>How to read your result</h2>
 <p>A <strong>green</strong> result means your current investments already meet the Coast FIRE number. You could, on these assumptions, stop retirement saving and let time do the rest. Many people at this stage move to lower-stress work, go part-time or put more money toward shorter-term goals. An <strong>amber</strong> result shows the gap two ways: a one-off lump sum that would close it today, and the yearly saving that would still get you to the full FIRE number on schedule.</p>
 <p>Treat the result as a direction, not a guarantee. Coast FIRE depends heavily on the return you assume. A one-point drop in real return over 30 years can raise your Coast FIRE number by roughly a third. Run the calculator at a cautious and an optimistic return to see your range.</p>
+
+<p>The calculator treats your savings as one portfolio growing at a single rate. If part of it is physical silver, value that part with the <a href="/silver-calculator">silver melt value calculator</a> from its weight, purity and the current spot price.</p>
 
 <h2>Assumptions and limitations</h2>
 <ul>

@@ -7,7 +7,7 @@ export default {
   country: 'US · UK · CA · AU',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Net Promoter Score from response counts or a pasted list of 0–10 ratings, with a margin of error.',
   title: 'NPS Calculator: Net Promoter Score from Survey Results',
   description: 'Free NPS calculator. Enter promoters, passives and detractors, or paste your 0–10 scores, to get your Net Promoter Score and its margin of error.',
@@ -70,6 +70,8 @@ Range: −100 (everyone a detractor) to +100 (everyone a promoter)</div>
 <li><strong>Close the loop.</strong> Follow up with detractors to fix problems, and invite promoters to leave reviews or refer friends.</li>
 <li><strong>Watch who answers.</strong> If only your happiest or angriest customers respond, the score will not represent everyone.</li>
 </ul>
+
+<p>NPS tells you how customers feel after they buy, not how many people noticed you in the first place. For that earlier step, the <a href="/ctr-calculator">click-through rate calculator</a> measures how often an ad, email or search result turns impressions into clicks.</p>
 
 <h2>Limitations</h2>
 <ul>

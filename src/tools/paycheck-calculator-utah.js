@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   blurb: 'Utah take-home pay for 2027 after federal tax, FICA and Utah’s flat 4.45% income tax.',
   title: 'Utah Paycheck Calculator 2027: Take-Home Pay After Tax',
   description: 'Free Utah paycheck calculator for 2027. Estimate take-home pay after federal tax, Social Security, Medicare and Utah’s flat 4.45% income tax, for salary or hourly pay.',
@@ -48,6 +48,8 @@ Utah withholding = gross tax − allowance, not below 0</div>
 <tr><td>Utah income tax</td><td class="num">−$102.69</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,838.00</th></tr></tbody></table></div>
 <p>At $60,000 the allowance has fully phased out: $485 − 1.3% × ($60,000 − $9,348) is below zero. Utah withholding is therefore the full 4.45%: $2,670 a year, or $102.69 per paycheck. Take-home pay is about $47,788 a year.</p>
+
+<p>Utah’s flat rate leaves $1,838.00 per paycheck, $2.30 behind the <a href="/paycheck-calculator/virginia">Virginia paycheck calculator</a> and $102.69 behind <a href="/paycheck-calculator/texas">Texas, where wages are not taxed</a>. Our <a href="/take-home-pay-by-state-2027">study of take-home pay by state</a> has the full table.</p>
 
 <h2>Example: hourly worker, married</h2>
 <p>A married employee filing jointly, earning $21.50 an hour for 80 hours every two weeks, grosses $1,720 per paycheck, or $44,720 a year. Utah's gross tax is $1,990.04. The married allowance of $970 is reduced by 1.3% × ($44,720 − $18,696) = $338.31, leaving $631.69. Utah withholding is $1,358.35 a year, or <strong>$52.24 per paycheck</strong>, and take-home pay is about $1,491.87.</p>

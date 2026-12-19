@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Michigan take-home pay after federal tax, FICA, the 4.25% state tax and optional city income tax such as Detroit’s.',
   title: 'Michigan Paycheck Calculator: Take-Home Pay After Tax',
   description: 'Free Michigan paycheck calculator. Take-home pay after federal tax, FICA, Michigan’s 4.25% flat tax with MI-W4 exemptions, and city income tax.',
@@ -48,6 +48,8 @@ Per paycheck = annual withholding ÷ pay periods</div>
 <tr><td>Michigan income tax</td><td class="num">−$88.43</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,852.26</th></tr></tbody></table></div>
 <p>Michigan tax is ($60,000 − $5,900) × 4.25% = $2,299.25 a year, or $88.43 per paycheck.</p>
+
+<p>In our <a href="/take-home-pay-by-state-2027">2027 comparison of take-home pay by state</a>, Michigan lands between Ohio and Illinois: $34.10 per paycheck less than <a href="/paycheck-calculator/ohio">Ohio take-home pay</a> (before Ohio city taxes) and $20.23 more than the <a href="/paycheck-calculator/illinois">Illinois paycheck calculator</a> gives at the same salary.</p>
 
 <h2>City income tax: Detroit and others</h2>
 <p>If you live or work in a Michigan city with an income tax, your employer withholds it too. The same $60,000 employee living in Detroit pays the 2.4% resident rate: about <strong>$55.38</strong> more per paycheck, for take-home pay of about $1,796.88. In a city with a 1% resident rate, the city tax is about $23.08 and take-home pay about $1,829.18. Enter your city's rate in the <em>City income tax</em> field.</p>

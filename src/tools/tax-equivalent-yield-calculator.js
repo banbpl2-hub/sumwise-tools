@@ -7,7 +7,7 @@ export default {
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   blurb: 'Compare municipal bonds and Treasuries with taxable bonds, CDs and savings on an after-tax basis.',
   title: 'Tax-Equivalent Yield Calculator: Munis and Treasuries',
   description: 'Free tax-equivalent yield calculator. See what a taxable bond, CD or savings account must pay to match a municipal bond or Treasury after federal, state and NIIT taxes.',
@@ -75,6 +75,8 @@ Fully taxable interest rate   = federal rate + state rate + NIIT (3.8% if it app
 
 <h2>How to use the result</h2>
 <p>Use your <strong>marginal</strong> tax rates, the rates on your next dollar of income, not your average rate. Then compare the TEY with the yields on investments of similar risk and maturity. A 10-year AA muni should be compared with a 10-year high-grade corporate bond, not with a savings account. Credit quality, call features and liquidity all matter alongside tax.</p>
+
+<p>Tax-equivalent yield compares income investments. If you trade options instead, the <a href="/option-profit-calculator">option profit calculator</a> shows profit or loss at expiration, breakeven and maximum loss for calls and puts.</p>
 
 <h2>Limitations</h2>
 <ul>

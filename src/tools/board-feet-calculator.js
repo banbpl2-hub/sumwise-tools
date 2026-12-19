@@ -7,7 +7,7 @@ export default {
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Board feet and cost for a whole lumber list: add each size and quantity, get the total.',
   title: 'Board Feet Calculator: Lumber Volume and Cost',
   description: 'Free board feet calculator. Add each board’s thickness, width, length and quantity to total the board feet in your lumber list, with cost at your price per board foot.',
@@ -59,6 +59,8 @@ Total      = board feet per piece × number of pieces</div>
 
 <h2>Converting to metric</h2>
 <p>One board foot is 1/12 of a cubic foot, about 2.36 liters or 0.00236 cubic meters. The calculator shows the total in cubic feet and cubic meters as well, which helps when comparing with suppliers that quote by volume.</p>
+
+<p>Framing a roof? Rafter length depends on the slope, so find it first with the <a href="/roof-pitch-calculator">roof pitch calculator</a>, which also estimates roof area in roofing squares.</p>
 
 <h2>Limitations</h2>
 <ul>

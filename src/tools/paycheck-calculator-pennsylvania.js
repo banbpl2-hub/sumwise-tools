@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-19',
   blurb: 'Pennsylvania take-home pay after federal tax, FICA, the 3.07% state tax, local earned income tax, LST and the employee UC contribution.',
   title: 'Paycheck Calculator PA: Pennsylvania Take-Home Pay',
   description: 'Free Pennsylvania paycheck calculator. Take-home pay after federal tax, FICA, PA’s 3.07% tax, local EIT (incl. Philadelphia), LST and UC.',
@@ -49,6 +49,8 @@ PA UC (employee)  = 0.07% × gross wages</div>
 <tr><td>PA unemployment (0.07%)</td><td class="num">−$1.62</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,845.14</th></tr></tbody></table></div>
 <p>If the workplace also charges the $52 Local Services Tax, take-home falls to about $1,843.14 (the calculator spreads it evenly; many employers deduct it in equal amounts each pay period).</p>
+
+<p>Leave out the local tax and Pennsylvania’s 3.07% plus the 0.07% unemployment contribution leaves $1,868.22 on a $60,000 salary, $18.14 less than the <a href="/paycheck-calculator/ohio">Ohio paycheck calculator</a> shows. Local earned income taxes in both states can change that order; see the notes in our <a href="/take-home-pay-by-state-2027">take-home pay by state study</a>.</p>
 
 <h2>Philadelphia: the Wage Tax</h2>
 <p>Philadelphia is outside the statewide local EIT system and levies its own Wage Tax. From July 1, 2026 the rate is <strong>3.735% for residents</strong> and <strong>3.425% for nonresidents</strong> who work in the city. The same $60,000 employee living in Philadelphia pays about $86.19 per paycheck in Wage Tax instead of $23.08, for take-home pay of about <strong>$1,782.03</strong>. Enter 3.735 or 3.425 in the <em>Local earned income tax</em> field to see your figure. The city has been cutting the rate a little each July, so check the current rate on phila.gov.</p>

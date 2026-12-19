@@ -13,7 +13,7 @@ export default {
   blurb: 'A two hour countdown with alarm for the food safety 2-hour rule, sunscreen reapplication, long study blocks and exams.',
   reviewCycle: 'stable',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-19',
   layout: 'wide',
   title: '2 Hour Timer: Free 120 Minute Countdown with Alarm',
   description: 'Free 2 hour timer with alarm. Count down 120 minutes for the food safety 2-hour rule, sunscreen reapplication, a long study block or a mock exam. No sign-up.',
@@ -47,6 +47,8 @@ export default {
 
 <h2>Long study blocks, exams and screen breaks</h2>
 <p>If your exam or mock paper is two hours long, this timer lets you sit a full practice paper under real conditions. It also works as an upper bound for a deep revision session: one long block with a planned stop is often more productive than an open-ended evening. If you split the time, two 50-minute blocks with breaks fit inside it, as does a feature-length film.</p>
+
+<p>For a full MBE practice session or another three-hour exam block, switch to the <a href="/timers/3-hour-timer">3 hour timer</a>.</p>
 
 <h2>2 hours converted</h2>
 <div class="table-scroll"><table><thead><tr><th>2 hours equals</th><th class="num">Value</th></tr></thead><tbody>

@@ -53,6 +53,8 @@ Per paycheck    = Georgia tax ÷ pay periods per year</div>
 <tr><th>Take-home pay</th><th class="num">$1,854.32</th></tr></tbody></table></div>
 <p>Georgia's share: ($60,000 − $15,000) × 4.99% = $2,245.50 a year, or $86.37 per paycheck. Take-home pay is about $48,212 a year.</p>
 
+<p>How does Georgia stack up? Our <a href="/take-home-pay-by-state-2027">study of 2027 take-home pay by state</a> ran the same $60,000 salary through every state we cover. Moving the job to Florida adds $86.37 per paycheck (<a href="/paycheck-calculator/florida">Florida paycheck calculator</a>), while Alabama withholding leaves $10.26 less (<a href="/paycheck-calculator/alabama">Alabama take-home pay</a>).</p>
+
 <h2>How much tax is deducted from a paycheck in Georgia?</h2>
 <p>In the $60,000 example above, $453.37 comes out of each $2,307.69 paycheck: $190.46 federal income tax, $176.54 Social Security and Medicare, and $86.37 Georgia income tax. That is about 19.6% of gross pay, and Georgia's share is under 4% of it. Because the standard deduction is subtracted first, Georgia takes a smaller share of a small paycheck than of a large one, even though the rate is flat. Use the calculator as a paycheck estimator for your own pay, or read its yearly Georgia line as a Georgia income tax estimator for wages.</p>
 

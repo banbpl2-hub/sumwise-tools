@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Static financial calculator website (no runtime dependencies; esbuild only minifies at build time)",
   "scripts": {
-    "build": "node scripts/build.js && node scripts/check-html.js && node scripts/check-similarity.js && node scripts/minify.js && node scripts/indexnow.js",
+    "build": "node scripts/build.js && node scripts/check-html.js && node scripts/check-links.js && node scripts/check-similarity.js && node scripts/minify.js && node scripts/indexnow.js",
     "dev": "node scripts/build.js && node scripts/serve.js",
     "test": "node --test test/*.test.js"
   },

@@ -9,7 +9,7 @@ export default {
   blurb: 'Estimate annual and monthly property tax from your home value, exemptions and local rate.',
   reviewCycle: 'regulated',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   title: 'Property Tax Calculator: Estimate Annual and Monthly Tax',
   description: 'Estimate annual and monthly property tax from home value, assessment ratio, exemptions and your local rate (% or mills). Compare with the US average.',
   h1: 'Property Tax Calculator',
@@ -88,6 +88,8 @@ Effective rate = annual tax ÷ market value</div>
 <li>Your mortgage escrow statement, which shows what your lender collects for taxes each month.</li>
 <li>If you are buying, the listing’s tax history or the seller’s disclosure. Remember that a sale can trigger reassessment in some states, so the seller’s bill may understate yours.</li>
 </ul>
+
+<p>Property tax is often paid through a mortgage escrow account. If you put a lump sum toward the loan, the <a href="/mortgage-recast-calculator">mortgage recast calculator</a> shows the new principal and interest payment; the escrow part for taxes and insurance does not shrink with a recast. Renting instead, and moving in or out partway through a month? The <a href="/prorated-rent-calculator">prorated rent calculator</a> works out the partial month.</p>
 
 <h2>Limitations</h2>
 <p>This is a planning estimate. It does not know your parcel’s official assessment, future rate changes, phase-ins, caps, credits or penalties. Payment schedules, whether annual, semi-annual or quarterly, vary by county. For a binding figure, contact your local assessor or tax collector. This page is not tax or legal advice.</p>`,

@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-19',
   blurb: 'Ohio take-home pay after federal tax, FICA, Ohio withholding with IT 4 exemptions, and city and school district income taxes.',
   title: 'Paycheck Calculator Ohio: Take-Home Pay After Tax',
   description: 'Free Ohio paycheck calculator. Take-home pay after federal tax, FICA, Ohio withholding with IT 4 exemptions, and city and school district taxes.',
@@ -47,6 +47,8 @@ Over $100,000:        about $2,628 + 3.4% of the amount over $100,000
 <tr><td>Ohio income tax</td><td class="num">−$54.33</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,886.36</th></tr></tbody></table></div>
 <p>The taxable wage is $60,000 − $650 = $59,350, so annual withholding is $416.80 + 2.99% × $33,300 = $1,412.47, or $54.33 per paycheck.</p>
+
+<p>Before any city tax, Ohio comes out ahead of its neighbors to the east and north: $18.14 more per paycheck than the <a href="/paycheck-calculator/pennsylvania">Pennsylvania paycheck calculator</a> and $34.10 more than <a href="/paycheck-calculator/michigan">Michigan take-home pay</a>. Every state is side by side in our <a href="/take-home-pay-by-state-2027">2027 take-home pay study</a>.</p>
 
 <h2>Add your city income tax</h2>
 <p>For most Ohio workers the city tax is as large as the state tax, or larger. At a 2.5% city rate, the same employee pays another $57.69 per paycheck and takes home about <strong>$1,828.67</strong>. With a 2% city tax and a 1% school district tax, local taxes are $69.23 and take-home pay is about $1,817.13. Your employer usually withholds tax for the city where you work. If you live in a different city that also taxes income, you may owe it the difference, depending on the credit your home city gives for tax paid to your work city. Check your city's current rate with its tax department or the Regional Income Tax Agency (RITA) or Central Collection Agency (CCA) if your city uses one.</p>

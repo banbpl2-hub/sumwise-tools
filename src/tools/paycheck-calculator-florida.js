@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Florida take-home pay for 2027 after federal tax, Social Security and Medicare. Florida has no state income tax.',
   title: 'Paycheck Calculator Florida 2027: Take-Home Pay After Tax',
   description: 'Free Florida paycheck calculator for 2027. Florida has no state income tax, so see take-home pay after federal tax, Social Security and Medicare for salary or hourly pay.',
@@ -42,6 +42,8 @@ export default {
 <tr><td>Florida income tax</td><td class="num">None</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,786.18</th></tr></tbody></table></div>
 <p>That is about $46,441 a year. A head of household on the same salary takes home $1,828.79 per paycheck, because the head-of-household withholding schedule taxes less of the first part of income.</p>
+
+<p>At $60,000, a Florida worker keeps $1,940.69 every two weeks, more than in either neighboring state: $86.37 more than <a href="/paycheck-calculator/georgia">take-home pay in Georgia</a> and $96.63 more than the <a href="/paycheck-calculator/alabama">Alabama paycheck calculator</a> shows. The full ranking is in our <a href="/take-home-pay-by-state-2027">take-home pay by state comparison</a>.</p>
 
 <h2>Example: minimum wage worker</h2>
 <p>From September 30, 2026, Florida's minimum wage is $15.00 an hour. A full-time employee working 80 hours every two weeks earns $1,200.00 gross. Federal income tax is $57.54, Social Security $74.40 and Medicare $17.40, leaving <strong>$1,050.66</strong> per paycheck, about $27,317 a year. Overtime over 40 hours in a workweek is paid at time and a half under federal law; add overtime hours in the hourly fields to include it.</p>

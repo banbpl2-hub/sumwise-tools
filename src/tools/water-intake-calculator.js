@@ -7,7 +7,7 @@ export default {
   country: 'US · UK · CA · AU',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'How much to drink a day, based on the National Academies’ Adequate Intakes, plus an allowance for exercise.',
   title: 'How Much Water to Drink a Day Calculator',
   description: 'How much water should you drink a day? Based on the National Academies’ Adequate Intakes by age and sex, minus water from food, plus exercise.',
@@ -64,6 +64,8 @@ export default {
 
 <h2>What about "8 glasses a day" or "half your body weight"?</h2>
 <p>"Eight 8-ounce glasses" (64 oz, about 1.9 L) is a popular rule of thumb, as is drinking half your body weight in pounds as ounces of water. Neither is an official recommendation. The AI-based figures above come from the National Academies and account for differences by age, sex, pregnancy and breastfeeding.</p>
+
+<p>If you are training for size or strength, the <a href="/ffmi-calculator">FFMI calculator</a> turns height, weight and body fat into a fat-free mass index, a measure of lean mass relative to height.</p>
 
 <h2>When to ask a doctor</h2>
 <p>Some people need to <strong>limit</strong> fluids, including people with heart failure or certain kidney or liver conditions, and some medicines affect fluid balance. If your doctor has given you a fluid target, follow it instead of this calculator. Drinking very large amounts quickly, especially during long endurance events, can dilute blood sodium to dangerous levels (hyponatremia). More water is not always better.</p>`,

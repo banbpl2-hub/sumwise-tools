@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-19',
   blurb: 'Illinois take-home pay after federal tax, FICA and the 4.95% state tax with IL-W-4 allowances.',
   title: 'Paycheck Calculator Illinois: Take-Home Pay After Tax',
   description: 'Free Illinois paycheck calculator. Take-home pay after federal tax, Social Security, Medicare and Illinois’s flat 4.95% tax with IL-W-4 allowances.',
@@ -45,6 +45,8 @@ Per paycheck = annual withholding ÷ pay periods</div>
 <tr><td>Illinois income tax</td><td class="num">−$108.66</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,832.03</th></tr></tbody></table></div>
 <p>Illinois tax is ($60,000 − $2,925) × 4.95% = $2,825.21 a year, or $108.66 per paycheck. Using the booklet's per-paycheck method gives the same answer: $2,925 ÷ 26 = $112.50 off each check, then 4.95% of the rest.</p>
+
+<p>The flat 4.95% leaves Illinois workers with less than nearby Michigan or Ohio. In our <a href="/take-home-pay-by-state-2027">2027 state take-home pay study</a>, the same salary pays $1,852.26 per check with the <a href="/paycheck-calculator/michigan">Michigan paycheck calculator</a> and $1,886.36 in <a href="/paycheck-calculator/ohio">Ohio, before any city tax</a>, against $1,832.03 here. <a href="/paycheck-calculator/massachusetts">Massachusetts take-home pay</a> comes out $5.04 lower still.</p>
 
 <h2>Example: married with two children, $100,000</h2>
 <p>A married employee filing jointly, paid $100,000 twice a month ($4,166.67 per paycheck), claiming four basic allowances (self, spouse and two children) has federal income tax of $312.67, Social Security of $258.33, Medicare of $60.42 and Illinois tax of <strong>$182.12</strong>. Take-home pay is about $3,353.13 per paycheck.</p>

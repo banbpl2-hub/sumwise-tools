@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   blurb: 'Virginia take-home pay for 2027 after federal tax, FICA and Virginia’s 2%–5.75% income tax.',
   title: 'Virginia Paycheck Calculator 2027: Take-Home Pay After Tax',
   description: 'Free Virginia paycheck calculator for 2027. Estimate take-home pay after federal tax, Social Security, Medicare and Virginia income tax, for salary or hourly pay.',
@@ -53,6 +53,8 @@ Per paycheck       = W ÷ pay periods per year</div>
 <tr><td>Virginia income tax</td><td class="num">−$100.39</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,840.30</th></tr></tbody></table></div>
 <p>Virginia's share works out like this: $60,000 − $9,200 − $930 = $49,870 of taxable income. The tax is $720 + 5.75% × $32,870 = $2,610.03 a year, or $100.39 per paycheck. Take-home pay is about $47,848 a year.</p>
+
+<p>Against other states in our <a href="/take-home-pay-by-state-2027">2027 take-home pay study</a>, <a href="/paycheck-calculator/georgia">Georgia take-home pay</a> is $14.02 higher per paycheck on the same salary, and the <a href="/paycheck-calculator/utah">Utah paycheck calculator</a> comes out $2.30 lower.</p>
 
 <h2>Example: married, $90,000, with a 401(k)</h2>
 <p>An employee filing jointly on the W-4, claiming two Virginia exemptions, earning $90,000 and putting $200 of each biweekly paycheck into a traditional 401(k), takes home about <strong>$2,625.09 per paycheck</strong>. Virginia tax is $153.18 of that. The 401(k) contribution reduces the wages used for both federal and Virginia income tax, but not for Social Security and Medicare.</p>

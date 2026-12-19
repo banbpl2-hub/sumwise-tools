@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-17',
-  updated: '2026-12-17',
+  updated: '2026-12-19',
   blurb: 'Massachusetts take-home pay after federal tax, FICA, the 5% state tax under Circular M, the 4% surtax and the PFML deduction.',
   title: 'Massachusetts Paycheck Calculator: Take-Home Pay',
   description: 'Free Massachusetts paycheck calculator. Take-home pay after federal tax, FICA, the 5% state tax with M-4 exemptions, the 4% surtax and PFML.',
@@ -50,6 +50,8 @@ Withholding   = 5% × taxable wages (+ 4% on the part over $1,107,750)
 <tr><td>Paid Family and Medical Leave (0.46%)</td><td class="num">−$10.62</td></tr>
 <tr><th>Take-home pay</th><th class="num">$1,826.99</th></tr></tbody></table></div>
 <p>Massachusetts tax is ($60,000 − $2,000 − $4,400) × 5% = $2,680 a year, or $103.08 per paycheck. That is about 4.5% of gross pay: a little below the headline 5% rate, because of the FICA deduction and the exemption.</p>
+
+<p>In our <a href="/take-home-pay-by-state-2027">take-home pay by state study</a>, that is $113.70 per paycheck less than the <a href="/paycheck-calculator/texas">Texas paycheck calculator</a> gives on the same salary, and $41.23 less than <a href="/paycheck-calculator/pennsylvania">Pennsylvania, which also withholds an employee contribution</a>.</p>
 
 <h2>Paid Family and Medical Leave (PFML)</h2>
 <p>Massachusetts PFML provides paid leave for your own serious health condition, to care for a family member, or to bond with a new child. It is funded by a contribution of 0.88% of eligible wages for employers with 25 or more covered workers. From January 1, 2027, the most an employer can deduct from employees is 0.46% of wages: 0.18% for medical leave and 0.28% for family leave. Contributions stop once your wages for the year reach the Social Security wage base ($192,300 in 2027). Some employers pay the employee share themselves. The calculator always includes it, so if your employer covers it, add the PFML line back to your take-home pay.</p>

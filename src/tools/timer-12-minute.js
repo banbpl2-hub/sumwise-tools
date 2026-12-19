@@ -13,7 +13,7 @@ export default {
   blurb: 'A twelve minute countdown with alarm for the Cooper run test, interval sets, quizzes and focused tasks.',
   reviewCycle: 'stable',
   published: '2026-12-15',
-  updated: '2026-12-15',
+  updated: '2026-12-19',
   layout: 'wide',
   title: '12 Minute Timer: Free Countdown for Runs, Quizzes and Tasks',
   description: 'Free 12 minute timer with alarm. Run a twelve minute countdown for the Cooper run test, an interval session, a class quiz or a focused task. Full screen, no sign-up.',
@@ -44,6 +44,8 @@ export default {
 <p>For a short test in class or a practice section at home, twelve minutes is long enough for a handful of questions with time to check answers. Show the countdown full screen so the whole room can see it.</p>
 <h3>Starting a task you are putting off</h3>
 <p>Commit to just twelve minutes on the job you are avoiding, such as an email backlog or a pile of paperwork. When the alarm goes, decide whether to stop or carry on. Often the hardest part was starting.</p>
+
+<p>Prefer a walk to a run? The <a href="/timers/11-minute-timer">11 minute timer</a> is set up for the daily brisk walk from the Cambridge physical activity study.</p>
 
 <h2>Twelve minutes in other units</h2>
 <div class="table-scroll"><table><thead><tr><th>12 minutes equals</th><th class="num">Value</th></tr></thead><tbody>

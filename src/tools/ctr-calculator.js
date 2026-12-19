@@ -7,7 +7,7 @@ export default {
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Click-through rate from clicks and impressions, plus CPC, CPM and the clicks you need to hit a target CTR.',
   title: 'CTR Calculator: Click-Through Rate, CPC and CPM',
   description: 'Free CTR calculator. Work out click-through rate from clicks and impressions, add ad spend for CPC and CPM, and see how many clicks you need to reach a target CTR.',
@@ -71,6 +71,8 @@ Clicks needed for a target CTR   = impressions × target CTR, rounded up</div>
 
 <h2>CTR is not the goal on its own</h2>
 <p>A clickbait headline can raise CTR while bringing visitors who leave immediately. Judge CTR alongside what happens after the click: conversion rate, cost per conversion and revenue. A 1% CTR that brings buyers beats a 5% CTR that brings nobody. Use CTR to diagnose whether people are noticing and choosing you, then use later-funnel metrics to decide whether it is working.</p>
+
+<p>Clicks measure interest, not satisfaction. To find out whether the customers you win would recommend you, survey them and score the answers with the <a href="/nps-calculator">Net Promoter Score calculator</a>.</p>
 
 <h2>Limitations</h2>
 <ul>

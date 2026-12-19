@@ -11,7 +11,7 @@ export default {
   country: 'US',
   reviewCycle: 'regulated',
   published: '2026-12-12',
-  updated: '2026-12-12',
+  updated: '2026-12-19',
   blurb: 'Alabama take-home pay after federal tax, FICA, Alabama’s 2%–5% income tax and city occupational taxes.',
   title: 'Alabama Paycheck Calculator 2027: Take-Home Pay After Tax',
   description: 'Free Alabama paycheck calculator. Estimate take-home pay after federal tax, Social Security, Medicare, Alabama income tax and city occupational taxes like Birmingham’s.',
@@ -61,6 +61,8 @@ export default {
 <tr><th>Take-home pay</th><th class="num">$1,844.06</th></tr></tbody></table></div>
 <p>Alabama's share: $60,000 − $2,500 standard deduction − $4,952 federal withholding − $1,500 personal exemption = $51,048 taxable. The tax is $110 + 5% × $48,048 = $2,512.40 a year, or $96.63 per paycheck. If the job is in Birmingham, the 1% occupational tax takes another $23.08, leaving about $1,820.98.</p>
 <p>A married employee (status M) with two dependents earning $21.63 an hour for 80 hours every two weeks, about $45,000 a year, pays roughly $61.94 in Alabama tax per paycheck and takes home about <strong>$1,490.74</strong>.</p>
+
+<p>Across the state line the same $60,000 goes further. Our <a href="/take-home-pay-by-state-2027">2027 take-home pay by state study</a> puts it at $1,854.32 per paycheck with the <a href="/paycheck-calculator/georgia">Georgia paycheck calculator</a>, $10.26 more than in Alabama, and at $1,940.69 in <a href="/paycheck-calculator/florida">Florida, which does not tax wages</a>.</p>
 
 <h2>City occupational taxes</h2>
 <p>About two dozen Alabama cities charge an occupational tax: a flat percentage of wages that employers withhold on top of state tax. Rates run up to 2%. Birmingham charges 1%, Gadsden 2%, and Opelika lowered its rate from 1.5% to 1% in 2025. Rates and the rules on who owes them are set by each city's ordinance, so ask your employer or the city which rate applies to you, then enter it in the calculator.</p>

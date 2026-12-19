@@ -85,6 +85,8 @@ export default {
 <h2>Hourly payroll calculator: salary vs. hourly pay</h2>
 <p>Choose <strong>By the hour</strong> to use this as an hourly payroll calculator, for your own paycheck or an employee’s. Gross pay per paycheck is the hourly rate times regular hours, plus overtime hours at 1.5× the rate. For example, 4 overtime hours at $22 an hour add 4 × $33 = $132, so 80 regular hours plus 4 overtime hours gross $1,892. Someone earning $22 an hour for 80 hours every two weeks grosses $1,760 and, filing single with no state tax, takes home about $1,500.62. If you track hours on a time sheet, our <a href="/time-card-calculator">time card calculator</a> totals your week, including overtime, before you estimate taxes here.</p>
 
+<p>Physicians and other clinicians paid on productivity often earn per work RVU rather than per hour. The <a href="/rvu-calculator">RVU calculator</a> turns RVUs into a Medicare payment and wRVU pay; enter that yearly figure here as a salary to see the take-home amount.</p>
+
 <h2>Limitations</h2>
 <ul>
 <li>Results are estimates of <em>withholding</em>, not your final tax bill. Your actual tax is settled when you file your return.</li>

@@ -7,7 +7,7 @@ export default {
   country: 'US · UK · CA · AU',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-19',
   blurb: 'Fat-free mass index from height, weight and body fat, with the height-normalized score used in research.',
   title: 'FFMI Calculator: Fat-Free Mass Index (Normalized)',
   description: 'Free FFMI calculator. Work out your fat-free mass index and height-normalized FFMI from height, weight and body fat, in US or metric units.',
@@ -66,6 +66,8 @@ Normalized FFMI    = FFMI + 6.3 × (1.8 − height in m)</div>
 
 <h2>Your body fat estimate matters most</h2>
 <p>FFMI is only as accurate as your body fat percentage. Bathroom scales, calipers and tape-measure formulas can each be several percentage points off, and a 5-point error in body fat shifts FFMI by more than a full point. For comparisons over time, use the same method, at the same time of day and under similar conditions. DEXA scans are more consistent but still have error.</p>
+
+<p>Hard training also raises how much you need to drink. The <a href="/water-intake-calculator">daily water intake calculator</a> starts from the National Academies’ Adequate Intakes and adds an allowance for exercise.</p>
 
 <h2>Limitations</h2>
 <ul>

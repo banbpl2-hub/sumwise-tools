@@ -50,6 +50,8 @@ export default {
 <tr><th>Take-home pay</th><th class="num">$1,940.69</th></tr></tbody></table></div>
 <p>That is about $50,458 a year, or 84% of gross pay. The same worker in Utah, with its 4.45% flat tax, would take home $1,838.00 per paycheck, about $102.69 less every two weeks.</p>
 
+<p>The <a href="/paycheck-calculator/florida">Florida paycheck calculator</a> gives exactly the same $1,940.69, since neither state taxes wages. Against a state with an income tax the gap is real: <a href="/paycheck-calculator/massachusetts">Massachusetts take-home pay</a> is $113.70 lower per paycheck. More states are compared in our <a href="/take-home-pay-by-state-2027">take-home pay by state study</a>.</p>
+
 <h2>Example: hourly worker in Texas</h2>
 <p>A single employee earning $20 an hour for 40 hours a week, paid weekly, grosses $800 per paycheck, or $41,600 a year. Federal income tax is $52.77, Social Security $49.60 and Medicare $11.60, so take-home pay is <strong>$686.03 a week</strong>. If you work overtime, enter the extra hours in the hourly fields: federal law requires time and a half for hours over 40 in a workweek for non-exempt employees, and Texas follows the federal rule.</p>
 
