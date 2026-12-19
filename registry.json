@@ -535,6 +535,22 @@
   },
   {
     "type": "tool",
+    "name": "New Jersey Paycheck Calculator",
+    "url": "/paycheck-calculator/new-jersey",
+    "category": "Payroll and Time Card Calculators",
+    "primaryKeyword": "nj paycheck calculator",
+    "secondaryKeywords": "nj salary calculator; nj tax calculator; paycheck calculator nj; new jersey paycheck calculator; nj income tax calculator; paycheck calculator new jersey; new jersey income tax calculator; new jersey salary calculator; nj payroll calculator; nj take home pay calculator; nj paycheck tax calculator; new jersey take home pay calculator; new jersey payroll calculator; nj hourly paycheck calculator; nj net pay calculator",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "review": "regulated",
+    "words": 1063,
+    "title": "NJ Paycheck Calculator: New Jersey Take-Home Pay",
+    "description": "Free NJ paycheck calculator for 2027. New Jersey take-home pay after federal tax, FICA, NJ withholding (rate tables A–E) and UI, TDI and FLI."
+  },
+  {
+    "type": "tool",
     "name": "Ohio Paycheck Calculator",
     "url": "/paycheck-calculator/ohio",
     "category": "Payroll and Time Card Calculators",
@@ -615,6 +631,22 @@
   },
   {
     "type": "tool",
+    "name": "Washington Paycheck Calculator",
+    "url": "/paycheck-calculator/washington",
+    "category": "Payroll and Time Card Calculators",
+    "primaryKeyword": "washington paycheck calculator",
+    "secondaryKeywords": "paycheck calculator washington; wa paycheck calculator; washington state paycheck calculator; paycheck calculator wa; washington salary calculator; washington take home pay calculator; washington state salary calculator; wa salary calculator; seattle paycheck calculator; seattle salary calculator",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "review": "regulated",
+    "words": 1002,
+    "title": "Washington Paycheck Calculator: WA Take-Home Pay 2027",
+    "description": "Free Washington paycheck calculator for 2027. Take-home pay after federal tax, FICA, Paid Family and Medical Leave and WA Cares. No state income tax."
+  },
+  {
+    "type": "tool",
     "name": "Paycheck Calculator",
     "url": "/paycheck-calculator",
     "category": "Payroll and Time Card Calculators",
@@ -625,7 +657,7 @@
     "published": "2026-12-12",
     "updated": "2026-12-19",
     "review": "regulated",
-    "words": 1572,
+    "words": 1575,
     "title": "Paycheck Calculator 2027: Salary and Hourly Take-Home Pay",
     "description": "Free 2027 paycheck calculator. See take-home pay after federal income tax, Social Security, Medicare, state tax and deductions, for salary or hourly pay."
   },
@@ -1193,7 +1225,7 @@
     "primaryKeyword": "payroll calculators",
     "country": "",
     "status": "built – awaiting deploy",
-    "words": 1177,
+    "words": 1180,
     "title": "Payroll Calculators: Paychecks, Hours and Overtime",
     "description": "Free payroll calculators for US employers and workers: weekly time cards, overtime under the FLSA, decimal hours and gross pay. Print or export, with no sign-up."
   },
@@ -1373,8 +1405,8 @@
     "name": "Take-Home Pay by State 2027: $60,000 Salary Compared",
     "url": "/take-home-pay-by-state-2027",
     "status": "built – awaiting deploy",
-    "words": 831,
+    "words": 918,
     "title": "Take-Home Pay by State 2027: $60,000 Salary Compared",
-    "description": "Take-home pay by state for 2027: a $60,000 salary nets $50,458 in Texas but $47,502 in Massachusetts. Data for 11 states at five salaries."
+    "description": "Take-home pay by state for 2027: a $60,000 salary nets $50,458 in Texas but $47,502 in Massachusetts. Data for 13 states at five salaries."
   }
 ]

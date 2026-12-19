@@ -176,4 +176,42 @@ export const STATES = {
       note: 'Surtax threshold is indexed yearly; update when the 2027 Circular M is final. PFML employee share 0.18% medical + 0.28% family for 2027.',
     },
   },
+  // New Jersey: NJ-WT percentage method tables (wages paid on and after October 1, 2020; still current in the
+  // September 2025 NJ-WT). $1,000 per NJ-W4 allowance (annual). 2027 worker contributions from NJDOL.
+  newjersey: {
+    name: 'New Jersey', abbr: 'NJ', type: 'nj', allowance: 1000,
+    tables: {
+      A: [[0, 0, 0.015], [20000, 300, 0.02], [35000, 600, 0.039], [40000, 795, 0.061], [75000, 2930, 0.07], [500000, 32680, 0.099], [1000000, 82180, 0.118]],
+      B: [[0, 0, 0.015], [20000, 300, 0.02], [50000, 900, 0.027], [70000, 1440, 0.039], [80000, 1830, 0.061], [150000, 6100, 0.07], [500000, 30600, 0.099], [1000000, 80100, 0.118]],
+      C: [[0, 0, 0.015], [20000, 300, 0.023], [40000, 760, 0.028], [50000, 1040, 0.035], [60000, 1390, 0.056], [150000, 6430, 0.066], [500000, 29530, 0.099], [1000000, 79030, 0.118]],
+      D: [[0, 0, 0.015], [20000, 300, 0.027], [40000, 840, 0.034], [50000, 1180, 0.043], [60000, 1610, 0.056], [150000, 6650, 0.065], [500000, 29400, 0.099], [1000000, 78900, 0.118]],
+      E: [[0, 0, 0.015], [20000, 300, 0.02], [35000, 600, 0.058], [100000, 4370, 0.065], [500000, 30370, 0.099], [1000000, 79870, 0.118]],
+    },
+    employeeContribution: [
+      { key: 'ui', rate: 0.00425, cap: 46400, label: 'NJ unemployment & workforce (UI/WF/SWF) 0.425%' },
+      { key: 'tdi', rate: 0.0024, cap: 177100, label: 'NJ disability insurance (TDI) 0.24%' },
+      { key: 'fli', rate: 0.0024, cap: 177100, label: 'NJ family leave insurance (FLI) 0.24%' },
+    ],
+    meta: {
+      source: 'NJ Division of Taxation, Tables for Percentage Method of Withholding (wages paid on and after October 1, 2020) and NJ-WT (September 2025); NJ Department of Labor 2027 worker contribution rates and wage bases',
+      urls: ['https://nj.gov/treasury/taxation/pdf/withholdingtables.pdf', 'https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf', 'https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml'],
+      verified: '2026-12-19', reviewBy: '2027-03-31',
+      note: 'Withholding tables unchanged since October 2020; check NJ-WT for a 2027 revision. Worker rates 2027: UI 0.3825% + WF/SWF 0.0425% on $46,400; TDI 0.24% and FLI 0.24% on $177,100.',
+    },
+  },
+  // Washington: no personal income tax on wages. Employee-paid Paid Family & Medical Leave (70.7% of 1.2% in 2027,
+  // capped at the Social Security wage base) and WA Cares Fund (0.58% of gross wages, no cap).
+  washington: {
+    name: 'Washington', abbr: 'WA', type: 'none',
+    employeeContribution: [
+      { key: 'pfml', rate: 0.012 * 0.707, cap: 192300, label: 'WA paid family & medical leave 0.848%' },
+      { key: 'wacares', rate: 0.0058, label: 'WA Cares Fund 0.58%' },
+    ],
+    meta: {
+      source: 'Washington Employment Security Department: Paid Leave 2027 updates (1.2%, employee share 70.7%) and WA Cares Fund employer information (0.58%)',
+      urls: ['https://paidleave.wa.gov/updates', 'https://wacaresfund.wa.gov/employers', 'https://esd.wa.gov/node/3525'],
+      verified: '2026-12-19', reviewBy: '2027-12-31',
+      note: 'PFML premium is set each year; WA Cares 0.58% is set in statute and has no wage cap. Exempt workers can skip WA Cares in the calculator.',
+    },
+  },
 };

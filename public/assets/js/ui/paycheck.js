@@ -1,4 +1,4 @@
-import { paycheck, grossFromHourly, STATES, TAX_YEAR } from '../calc/paycheck.js';
+import { paycheck, grossFromHourly, stateContributions, STATES, TAX_YEAR } from '../calc/paycheck.js';
 import { money, pct, readNum, radio, $, $$, debounce } from './format.js';
 
 const COLORS = { net: '#0f5c4d', federal: '#b4761c', fica: '#8a94a0', state: '#5b7fa6', deductions: '#c9c3b3' };
@@ -24,7 +24,9 @@ function run() {
       : state === 'pennsylvania' ? { localRate: opt('pc-pa-eit'), localFlat: opt('pc-pa-lst') }
       : state === 'illinois' ? { ilBasic: opt('pc-il-l1'), ilAdditional: opt('pc-il-l2') }
       : state === 'ohio' ? { ohExemptions: opt('pc-oh-ex'), localRate: opt('pc-oh-city'), localRate2: opt('pc-oh-sd') }
-      : state === 'massachusetts' ? { maExemptions: opt('pc-ma-ex'), maBlind: opt('pc-ma-blind'), maHoh: $('#pc-ma-hoh').checked } : {},
+      : state === 'massachusetts' ? { maExemptions: opt('pc-ma-ex'), maBlind: opt('pc-ma-blind'), maHoh: $('#pc-ma-hoh').checked }
+      : state === 'newjersey' ? { njAllowances: opt('pc-nj-allow'), njTable: $('#pc-nj-table').value || undefined }
+      : state === 'washington' ? { exempt: { wacares: $('#pc-wa-exempt').checked } } : {},
   };
   const err = $('#pc-err');
   if (Object.values(inputs).some((v) => typeof v === 'number' && Number.isNaN(v)) || Object.values(inputs.stateOpts).some((v) => typeof v === 'number' && Number.isNaN(v))) {
@@ -44,7 +46,7 @@ function run() {
   ];
   if (state) rows.push([`${STATES[state].name} income tax`, STATES[state].type === 'none' ? 'None' : `− ${m2(p.state)}`]);
   if (p.local) rows.push([({ michigan: 'City income tax', pennsylvania: 'Local EIT + Local Services Tax', ohio: 'City + school district tax' })[state] || 'City occupational tax', `− ${m2(p.local)}`]);
-  if (p.stateOther) rows.push([STATES[state].employeeContribution.label, `− ${m2(p.stateOther)}`]);
+  if (p.stateOther) for (const c of stateContributions(state, r.annual.ficaWages, inputs.stateOpts)) if (c.annual > 0) rows.push([c.label, `− ${m2(c.annual / periods)}`]);
   if (p.retirement) rows.push(['401(k) / 403(b)', `− ${m2(p.retirement)}`]);
   if (p.health) rows.push(['Pre-tax benefits', `− ${m2(p.health)}`]);
   if (p.postTax) rows.push(['After-tax deductions', `− ${m2(p.postTax)}`]);

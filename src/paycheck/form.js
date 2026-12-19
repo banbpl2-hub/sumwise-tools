@@ -7,8 +7,8 @@ export function paycheckForm(state = null) {
     ? `<input type="hidden" id="pc-state" value="${state}">`
     : `<div class="field"><label for="pc-state">State</label><select id="pc-state">
         <option value="">Federal only (no state income tax)</option>
-        <option value="alabama">Alabama</option><option value="florida">Florida (no state income tax)</option><option value="georgia">Georgia</option><option value="illinois">Illinois</option><option value="massachusetts">Massachusetts</option><option value="michigan">Michigan</option><option value="ohio">Ohio</option><option value="pennsylvania">Pennsylvania</option><option value="texas">Texas (no state income tax)</option><option value="utah">Utah</option><option value="virginia">Virginia</option></select>
-        <span class="hint">Choose "Federal only" for states without a wage income tax, such as Washington or Nevada.</span></div>`;
+        <option value="alabama">Alabama</option><option value="florida">Florida (no state income tax)</option><option value="georgia">Georgia</option><option value="illinois">Illinois</option><option value="massachusetts">Massachusetts</option><option value="michigan">Michigan</option><option value="newjersey">New Jersey</option><option value="ohio">Ohio</option><option value="pennsylvania">Pennsylvania</option><option value="texas">Texas (no state income tax)</option><option value="utah">Utah</option><option value="virginia">Virginia</option><option value="washington">Washington (no state income tax)</option></select>
+        <span class="hint">Choose "Federal only" for states without a wage income tax, such as Nevada or South Dakota.</span></div>`;
   const vaFields = `<div class="row2" data-state-only="virginia"${state === 'virginia' ? '' : ' hidden'}>
       <div class="field"><label for="pc-va-ex">Virginia exemptions (Form VA-4)</label><input id="pc-va-ex" type="number" min="0" max="20" step="1" value="1"><span class="hint">You, spouse, dependents</span></div>
       <div class="field"><label for="pc-va-ab">Age 65+ / blind exemptions</label><input id="pc-va-ab" type="number" min="0" max="4" step="1" value="0"></div></div>`;
@@ -45,6 +45,12 @@ export function paycheckForm(state = null) {
       ${num('pc-ma-ex', 'Exemptions (Form M-4)', '1', 'A spouse you claim counts as 4')}
       ${num('pc-ma-blind', 'Blind (you and/or spouse)', '0', '', 2)}
       <div class="field"><label><input type="checkbox" id="pc-ma-hoh"> Head of household (M-4)</label></div></div>`;
+  const njFields = `<div class="row2" data-state-only="newjersey"${show('newjersey')}>
+      ${num('pc-nj-allow', 'NJ-W4 allowances', '1', '$1,000 a year each: you, spouse, dependents')}
+      <div class="field"><label for="pc-nj-table">Rate table (NJ-W4 Line 3)</label><select id="pc-nj-table">
+        <option value="">From filing status (A or B)</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select><span class="hint">Only if you chose a letter from the NJ-W4 wage chart</span></div></div>`;
+  const waFields = `<div data-state-only="washington"${show('washington')}>
+      <div class="field"><label><input type="checkbox" id="pc-wa-exempt"> I have an approved WA Cares exemption</label></div></div>`;
   return `
 <form class="panel" id="pc-form" novalidate aria-labelledby="pc-in">
   <h2 id="pc-in">Your pay</h2>
@@ -67,7 +73,7 @@ export function paycheckForm(state = null) {
   </div>
   ${vaFields}
   ${gaFields}
-  ${alFields}${miFields}${paFields}${ilFields}${ohFields}${maFields}
+  ${alFields}${miFields}${paFields}${ilFields}${ohFields}${maFields}${njFields}${waFields}
   <details class="data-table" style="margin:4px 0 12px"><summary>Deductions and W-4 details (optional)</summary>
     <div style="padding-top:10px">
       <div class="row2">${money('pc-401k', '401(k) / 403(b) per paycheck', '', 'Traditional (pre-tax) only')}${money('pc-health', 'Health, dental, FSA, HSA per paycheck', '', 'Pre-tax (section 125) benefits')}</div>

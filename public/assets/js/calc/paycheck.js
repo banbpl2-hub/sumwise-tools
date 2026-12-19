@@ -68,12 +68,27 @@ export function stateIncomeTax(stateKey, wages, opts = {}) {
     const tax = taxable * s.rate + Math.max(0, taxable - s.surtaxThreshold) * s.surtaxRate;
     return Math.max(0, tax - (opts.maHoh ? s.hohCredit : 0) - (opts.maBlind || 0) * s.blindCredit);
   }
+  if (s.type === 'nj') { // NJ-WT percentage method: (NJ wages − $1,000 × NJ-W4 allowances) → rate table A–E
+    // NJ excludes 401(k) deferrals but generally not section 125 benefits, so add those back to income-tax wages.
+    const njWages = wages + Math.max(0, (opts.annualGross ?? wages) - (opts.ficaWages ?? wages));
+    const table = opts.njTable || (['mfj', 'hoh'].includes(opts.status) ? 'B' : 'A');
+    const taxable = Math.max(0, njWages - (opts.njAllowances ?? 1) * s.allowance);
+    return fromSchedule(s.tables[table] || s.tables.A, taxable);
+  }
   if (s.type === 'utah') {
     const k = opts.status === 'mfj' ? 'married' : 'single';
     const allowance = Math.max(0, s.allowance[k] - Math.max(0, wages - s.threshold[k]) * s.phaseoutRate);
     return Math.max(0, wages * s.rate - allowance);
   }
   return 0;
+}
+
+// List of employee contributions for a state: [{ key, label, annual }]. `stateOpts.exempt` = { key: true } skips one (e.g. WA Cares exemption).
+export function stateContributions(stateKey, ficaWages, opts = {}) {
+  const c = stateKey && STATES[stateKey]?.employeeContribution;
+  if (!c) return [];
+  return [].concat(c).filter((x) => !(opts.exempt && opts.exempt[x.key]))
+    .map((x) => ({ key: x.key, label: x.label, annual: x.rate * Math.min(Math.max(0, ficaWages), x.cap ?? Infinity) }));
 }
 
 export function grossFromHourly({ rate, hours, overtimeHours = 0, overtimeMultiplier = 1.5 }) {
@@ -93,12 +108,11 @@ export function paycheck({
   const fedAnnual = federalIncomeTax({ wages: incomeWages, status, step2, credits, otherIncome, deductions });
   const { ss, medicare } = ficaTaxes(ficaWages);
   const fedWithheldAnnual = fedAnnual + extraWithholding * periods;
-  const stateAnnual = state ? stateIncomeTax(state, incomeWages, { status, federal: fedWithheldAnnual, ficaWages, ficaTax: ss + medicare, ...stateOpts }) : 0;
+  const stateAnnual = state ? stateIncomeTax(state, incomeWages, { status, federal: fedWithheldAnnual, ficaWages, annualGross, ficaTax: ss + medicare, ...stateOpts }) : 0;
   // Local wage taxes (city/occupational/EIT/school district) as a % of gross wages, plus flat yearly local taxes (e.g. PA Local Services Tax).
   const localAnnual = (stateOpts.localRate || 0) / 100 * annualGross + (stateOpts.localRate2 || 0) / 100 * annualGross + (stateOpts.localFlat || 0);
-  // Employee-paid state payroll contributions (PA unemployment, MA paid family & medical leave).
-  const contrib = state && STATES[state]?.employeeContribution;
-  const contribAnnual = contrib ? contrib.rate * Math.min(ficaWages, contrib.cap ?? Infinity) : 0;
+  // Employee-paid state payroll contributions (PA unemployment, MA/WA paid leave, NJ UI/TDI/FLI, WA Cares).
+  const contribAnnual = stateContributions(state, ficaWages, stateOpts).reduce((t, c) => t + c.annual, 0);
   const per = {
     gross: round2(gross),
     federal: round2(fedAnnual / periods + extraWithholding),

@@ -7,6 +7,7 @@ export const STUDY_STATES = [
   ['michigan', 'Michigan', { miExemptions: 1 }], ['alabama', 'Alabama', { alStatus: 'S', dependents: 0 }],
   ['virginia', 'Virginia', { exemptions: 1, ageBlind: 0 }], ['utah', 'Utah', {}],
   ['illinois', 'Illinois', { ilBasic: 1 }], ['massachusetts', 'Massachusetts', { maExemptions: 1 }],
+  ['newjersey', 'New Jersey', { njAllowances: 1 }], ['washington', 'Washington', {}],
 ];
 export const STUDY_SALARIES = [40000, 60000, 80000, 100000, 150000];
 
@@ -15,7 +16,7 @@ export function studyRows() {
   for (const [key, name, opts] of STUDY_STATES) for (const salary of STUDY_SALARIES) {
     const p = paycheck({ gross: salary / 26, periods: 26, status: 'single', state: key, stateOpts: opts }).per;
     const y = (v) => Math.round((v || 0) * 26 * 100) / 100; // per-paycheck amounts × 26, so every row adds up
-    rows.push({ key, name, salary, federal: y(p.federal), fica: y(p.socialSecurity ?? p.ss) + y(p.medicare), state: y(p.state) + y(p.stateOther), net: y(p.net), perPaycheck: p.net });
+    rows.push({ key, name, salary, federal: y(p.federal), fica: y(p.socialSecurity ?? p.ss) + y(p.medicare), state: y(p.state) + y(p.stateOther), incomeTax: y(p.state), net: y(p.net), perPaycheck: p.net });
   }
   return rows;
 }
@@ -27,7 +28,7 @@ export function studyCsv() {
 }
 
 const $ = (v, d = 0) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
-const LINK = { texas: 'texas', florida: 'florida', ohio: 'ohio', pennsylvania: 'pennsylvania', georgia: 'georgia', michigan: 'michigan', alabama: 'alabama', virginia: 'virginia', utah: 'utah', illinois: 'illinois', massachusetts: 'massachusetts' };
+const LINK = { texas: 'texas', florida: 'florida', ohio: 'ohio', pennsylvania: 'pennsylvania', georgia: 'georgia', michigan: 'michigan', alabama: 'alabama', virginia: 'virginia', utah: 'utah', illinois: 'illinois', massachusetts: 'massachusetts', newjersey: 'new-jersey', washington: 'washington' };
 
 export function studyPage(config) {
   const rows = studyRows();
@@ -36,7 +37,10 @@ export function studyPage(config) {
   const top = r60[0], low = r60.at(-1);
   const gap = top.net - low.net;
   const noTax = r60.filter((r) => r.state === 0).map((r) => r.name).join(' and ');
-  const taxed = r60.filter((r) => r.state > 0);
+  const taxed = r60.filter((r) => r.incomeTax > 0);
+  const n = STUDY_STATES.length;
+  const wa = r60.find((r) => r.key === 'washington');
+  const lowTax = [...taxed].sort((a, b) => a.incomeTax - b.incomeTax)[0];
   const r150 = at(150000);
   const lowest150 = r150.at(-1);
   const pa = r60.find((r) => r.key === 'pennsylvania');
@@ -48,19 +52,20 @@ ${STUDY_STATES.map(([key, name]) => `<tr><td>${name}</td>${STUDY_SALARIES.map((s
 </tbody></table></div>`;
   const body = `
 <p class="muted small">By <a href="/${config.author.slug}" rel="author">${config.author.name}</a> · Published December 18, 2026 · Figures for 2027 paychecks</p>
-<p class="lede">How much of a $60,000 salary actually reaches your bank account depends on where you work. We ran the same salary through our paycheck calculators for 11 states, using 2027 federal withholding and each state's current withholding rules. ${noTax}, which have no state income tax, come out on top; ${low.name} comes last, ${$(gap)} a year (${$(gap / 26, 2)} per paycheck) behind.</p>
+<p class="lede">How much of a $60,000 salary actually reaches your bank account depends on where you work. We ran the same salary through our paycheck calculators for ${n} states, using 2027 federal withholding and each state's current withholding rules. ${noTax}, which have no state income tax, come out on top; ${low.name} comes last, ${$(gap)} a year (${$(gap / 26, 2)} per paycheck) behind.</p>
 
 <h2>Key findings</h2>
 <ul>
 <li><strong>${noTax} keep the most:</strong> ${$(top.net)} a year on a $60,000 salary, because neither state taxes wages.</li>
 <li><strong>${low.name} keeps the least</strong> of the states we cover: ${$(low.net)}, after the 5% state income tax and the employee Paid Family and Medical Leave contribution.</li>
 <li><strong>The spread is ${$(gap)} a year</strong>, about ${(gap / 60000 * 100).toFixed(1)}% of the salary, for exactly the same job and pay.</li>
-<li><strong>Ohio has the lowest state withholding</strong> of the states with an income tax, at ${$(r60.find((r) => r.key === 'ohio').state)} a year, before any city or school district tax.</li>
+<li><strong>${lowTax.name} has the lowest state income tax withholding</strong> of the states with an income tax, at ${$(lowTax.incomeTax)} a year${lowTax.key === 'ohio' ? ', before any city or school district tax' : ''}.</li>
+<li><strong>No income tax is not the same as no deductions:</strong> Washington has no state income tax, but its Paid Family and Medical Leave and WA Cares contributions take ${$(wa.state)} a year, so it ranks below Texas and Florida.</li>
 <li><strong>At $150,000 the gap grows:</strong> ${r150[0].name} workers take home ${$(r150[0].net)}, versus ${$(lowest150.net)} in ${lowest150.name}.</li>
 </ul>
 
 <h2>Take-home pay on a $60,000 salary, by state (2027)</h2>
-<p>Single filer, paid every two weeks, standard W-4, one state exemption or allowance where the state uses them, no retirement or health deductions. “State tax + contributions” includes required employee contributions withheld by the state: Pennsylvania unemployment insurance (0.07%) and Massachusetts Paid Family and Medical Leave (0.46%).</p>
+<p>Single filer, paid every two weeks, standard W-4, one state exemption or allowance where the state uses them, no retirement or health deductions. “State tax + contributions” includes required employee contributions withheld by the state: Pennsylvania unemployment insurance (0.07%), Massachusetts Paid Family and Medical Leave (0.46%), New Jersey unemployment, disability and family leave insurance (0.905% in total), and Washington Paid Family and Medical Leave (0.848%) and WA Cares (0.58%).</p>
 ${table60}
 <p>Every state pays the same federal income tax (${$(top.federal)}) and Social Security and Medicare (${$(top.fica)}) at this salary, so the whole difference comes from state withholding.</p>
 
@@ -86,7 +91,7 @@ ${grid}
 <li><strong>Social Security and Medicare:</strong> 6.2% up to the 2027 wage base of $192,300, and 1.45%.</li>
 <li><strong>States:</strong> each state's official employer withholding formula, as described and sourced on its calculator page, with one exemption or allowance for the employee where the state uses them.</li>
 <li><strong>Pay:</strong> salary divided into 26 biweekly paychecks; annual figures are per-paycheck amounts times 26, so they may differ by a few cents from a full-year calculation.</li>
-<li><strong>Coverage:</strong> the 11 states that have a Tally &amp; Tick paycheck calculator. We will add states as we publish their calculators.</li>
+<li><strong>Coverage:</strong> the ${n} states that have a Tally &amp; Tick paycheck calculator. We will add states as we publish their calculators.</li>
 </ul>
 <p>You can reproduce any figure with the <a href="/paycheck-calculator">paycheck calculator</a>: choose the state, enter the salary, and leave the other fields at their defaults.</p>
 
@@ -104,11 +109,11 @@ ${grid}
     slug: 'take-home-pay-by-state-2027',
     title: 'Take-Home Pay by State 2027: $60,000 Salary Compared',
     h1: 'Take-Home Pay by State in 2027: How Far $60,000 Goes',
-    description: `Take-home pay by state for 2027: a $60,000 salary nets ${$(top.net)} in ${top.name} but ${$(low.net)} in ${low.name}. Data for 11 states at five salaries.`,
+    description: `Take-home pay by state for 2027: a $60,000 salary nets ${$(top.net)} in ${top.name} but ${$(low.net)} in ${low.name}. Data for ${n} states at five salaries.`,
     schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: 'Take-Home Pay by State in 2027: How Far $60,000 Goes',
-      datePublished: '2026-12-18', dateModified: '2026-12-18', author: { '@type': 'Person', name: config.author.name, url: config.url + '/' + config.author.slug },
+      datePublished: '2026-12-18', dateModified: '2026-12-19', author: { '@type': 'Person', name: config.author.name, url: config.url + '/' + config.author.slug },
       publisher: { '@type': 'Organization', name: config.name, url: config.url + '/' } },
-    { '@context': 'https://schema.org', '@type': 'Dataset', name: 'Take-home pay by state, 2027', description: 'Annual take-home pay after 2027 federal withholding, Social Security, Medicare and state withholding, for 11 US states at five salary levels.',
+    { '@context': 'https://schema.org', '@type': 'Dataset', name: 'Take-home pay by state, 2027', description: 'Annual take-home pay after 2027 federal withholding, Social Security, Medicare and state withholding, for ' + n + ' US states at five salary levels.',
       url: config.url + '/take-home-pay-by-state-2027', creator: { '@type': 'Organization', name: config.name },
       distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: config.url + '/data/take-home-pay-by-state-2027.csv' }] }],
     body,
