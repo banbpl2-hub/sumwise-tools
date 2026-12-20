@@ -27,7 +27,7 @@ export default {
   // Leave empty until you have the IDs. Nothing loads while blank.
   googleSiteVerification: '',      // Search Console HTML-tag value
   businessProfileVerification: 'o_s6rWSYFspWxRJQHT4Kie7jsJJVzsPpy9Z07R7X2Vg', // ChatGPT business verification (homepage only), added 2026-12-19
-  ga4MeasurementId: '',            // e.g. G-XXXXXXX
+  ga4MeasurementId: 'G-0C2YCZXL6M', // Google Analytics 4, added 2026-12-20 (consent mode: denied by default in EEA/UK/CH)
   adsenseClient: '',               // e.g. ca-pub-1234567890123456
   consentMessage: false,           // set true once Google's EEA/UK consent message (AdSense > Privacy & messaging) is published
   showAdPlaceholders: false,       // true = show grey boxes where ads will go (for layout review)

@@ -95,7 +95,7 @@ export const pages = [
     // Written to match what the site actually does. Sections switch automatically when AdSense
     // (config.adsenseClient) or a consent message (config.consentMessage) is turned on.
     body: `
-<p class="muted small">Last updated December 18, 2026</p>
+<p class="muted small">Last updated December 20, 2026</p>
 <h2>Summary</h2>
 <p>${N} is a free website of calculators and online timers, run by ${AUTHOR_NAME}. The calculators and timers run entirely in your web browser: the numbers you type are not sent to us or stored on our servers. We do not ask you to create an account, and the site has no sign-up or payment forms.</p>
 <h2>Who is responsible for your data</h2>
@@ -109,7 +109,11 @@ export const pages = [
 <h2>Cookies</h2>
 ${config.adsenseClient
   ? '<p>We do not set cookies ourselves. Our advertising partner, Google, uses cookies and similar technologies as described in the Advertising section below.</p>'
-  : '<p>We do not currently set any cookies, and we do not use analytics or advertising tools. If that changes, we will update this policy before the change takes effect.</p>'}
+  : config.ga4MeasurementId
+    ? '<p>We do not set advertising cookies. Google Analytics sets cookies to count visits, as described in the Analytics section below. In the European Economic Area, the United Kingdom and Switzerland, these cookies are not set unless you give consent.</p>'
+    : '<p>We do not currently set any cookies, and we do not use analytics or advertising tools. If that changes, we will update this policy before the change takes effect.</p>'}
+${config.ga4MeasurementId ? `<h2>Analytics</h2>
+<p>We use Google Analytics 4 to understand how many people visit the site, which pages they use and how they found us, so we can improve our calculators and timers. Google Analytics collects information such as the pages you view, your approximate location (country or city, from your IP address), your device and browser, and the website that referred you. We do not send Google the numbers you type into our calculators. Google processes this data as described in <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow">how Google uses information from sites that use its services</a>. In the European Economic Area, the United Kingdom and Switzerland, Google Analytics runs in a consent mode that does not set analytics cookies unless you give consent. You can also block Google Analytics with the <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow">Google Analytics opt-out browser add-on</a>.</p>` : ''}
 <h2>Advertising</h2>
 ${config.adsenseClient
   ? `<p>We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads to users based on their visits to this and/or other sites on the internet. You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" rel="nofollow">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" rel="nofollow">www.aboutads.info</a>. Learn more about <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow">how Google uses information from sites that use its services</a>.</p>
@@ -120,7 +124,7 @@ ${config.consentMessage ? '<p>Visitors in the European Economic Area, the United
 <h2>How long we keep data</h2>
 <p>We keep emails only as long as needed to deal with your message and any follow-up. Server logs are kept by our hosting provider for a limited period under its own retention rules.</p>
 <h2>Where data is processed</h2>
-<p>Our hosting, email-forwarding and email providers may process data in the United States and other countries, which may have data protection laws different from those where you live.</p>
+<p>Our hosting, email-forwarding, email and analytics providers may process data in the United States and other countries, which may have data protection laws different from those where you live.</p>
 <h2>Your choices and rights</h2>
 <p>Depending on where you live, you may have rights to access, correct or delete personal data we hold about you, or to object to or restrict how it is used. To make a request, email ${E}. We do not sell personal data.</p>
 <h2>Children</h2>

@@ -81,8 +81,10 @@ export function page({ title, description, path, crumbs = [], body, schema = [],
   const fullTitle = path === '/' || branded.length > 60 ? title : branded; // keep the full title under 60 characters (owner's SEO rule)
   const allSchema = [...schema];
   if (crumbs.length > 1) allSchema.push(breadcrumbSchema(crumbs));
+  // EEA, UK and Switzerland: analytics and ad storage stay denied until a consent message grants them.
+  const CONSENT_REGIONS = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
   const ga = config.ga4MeasurementId
-    ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${config.ga4MeasurementId}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${config.ga4MeasurementId}');</script>`
+    ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:${JSON.stringify(CONSENT_REGIONS)}});gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('js',new Date());gtag('config','${config.ga4MeasurementId}');</script><script async src="https://www.googletagmanager.com/gtag/js?id=${config.ga4MeasurementId}"></script>`
     : '';
   const ads = config.adsenseClient
     ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${config.adsenseClient}" crossorigin="anonymous"></script>`
