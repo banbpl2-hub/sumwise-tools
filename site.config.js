@@ -11,6 +11,7 @@ export default {
   // sitemap and Open Graph. Must match the live domain exactly.
   url: 'https://www.tallyandtick.com',
   locale: 'en_US',
+  linkedinPage: 'https://www.linkedin.com/company/tallyandtick/', // Organization sameAs + footer link, added 2026-12-20
   contactEmail: 'hello@tallyandtick.com', // forwarded to the owner's Gmail via ImprovMX
 
   // Named author shown on every tool page and in schema (E-E-A-T).

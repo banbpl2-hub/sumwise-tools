@@ -189,6 +189,7 @@ for (const p of pages) {
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': config.url + '/#website', name: config.name, url: config.url + '/',
       description: config.tagline, inLanguage: 'en', publisher: { '@id': ORG_ID } },
     { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: config.name, url: config.url + '/', logo: abs('/favicon.svg'), email: config.contactEmail,
+      ...(config.linkedinPage ? { sameAs: [config.linkedinPage] } : {}),
       founder: { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR.name, url: abs('/' + AUTHOR.slug) } },
   ];
   out('/', page({ title: `Free Online Calculators & Timers | ${config.name}`, description: 'Free calculators that show their formulas: paycheck by state, Coast FIRE, mortgage, construction, GPA and SAT tools, plus online timers for any length of time.', path: '/', body, schema }));

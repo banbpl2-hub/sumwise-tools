@@ -60,7 +60,7 @@ function footer() {
     </div>
     <div><p class="footer-h">Calculators &amp; timers</p><ul class="footer-links">${cats}</ul></div>
     <div><p class="footer-h">Company</p><ul class="footer-links">
-      <li><a href="/about">About us</a></li><li><a href="/editorial-policy">Editorial policy</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <li><a href="/about">About us</a></li><li><a href="/editorial-policy">Editorial policy</a></li><li><a href="/contact">Contact</a></li>${config.linkedinPage ? `<li><a href="${config.linkedinPage}" rel="noopener" target="_blank">LinkedIn</a></li>` : ''}</ul></div>
     <div><p class="footer-h">Legal</p><ul class="footer-links">
       <li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/terms">Terms and conditions</a></li><li><a href="/disclaimer">Disclaimer</a></li></ul></div>
   </div>
