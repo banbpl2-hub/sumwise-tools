@@ -3,11 +3,11 @@ export default {
   name: 'Concrete Slab Cost Calculator',
   category: 'construction-calculators',
   primaryKeyword: 'concrete slab cost calculator',
-  secondaryKeywords: ['concrete slab calculator', 'concrete cost calculator', 'how much concrete do i need for a slab', 'bags of concrete calculator', 'concrete patio cost calculator', 'estimate cost of concrete slab'],
+  secondaryKeywords: ['concrete slab calculator', 'concrete cost calculator', 'how much concrete do i need for a slab', 'bags of concrete calculator', 'concrete patio cost calculator', 'estimate cost of concrete slab', 'quikrete concrete calculator'],
   country: 'US',
   reviewCycle: 'stable',
   published: '2026-12-16',
-  updated: '2026-12-16',
+  updated: '2026-12-20',
   blurb: 'Concrete volume, bag count and cost for a slab, comparing ready-mix by the yard with bagged mix.',
   title: 'Concrete Slab Cost Calculator: Yards, Bags and Price',
   description: 'Free concrete slab cost calculator. Work out cubic yards and bags of concrete for a slab, then compare ready-mix and bagged costs at your local prices.',
@@ -50,7 +50,7 @@ Bags        = cubic feet ÷ bag yield, rounded up
               (80 lb ≈ 0.60 ft³, 60 lb ≈ 0.45 ft³, 50 lb ≈ 0.375 ft³, 40 lb ≈ 0.30 ft³)
 Cost        = cubic yards × ready-mix price  (or bags × bag price)
             + other costs per sq ft × area</div>
-<p>The bag yields are the figures Quikrete publishes for its standard concrete mix. Other brands are similar, but check the bag. An 80 lb bag yielding 0.60 cubic feet means 45 bags make one cubic yard.</p>
+<p>The bag yields are the figures Quikrete publishes for its standard concrete mix, so the bag count works as a Quikrete concrete calculator too. Other brands are similar, but check the bag. An 80 lb bag yielding 0.60 cubic feet means 45 bags make one cubic yard.</p>
 
 <h2>Example: a 10 × 10 patio</h2>
 <p>A 10 ft × 10 ft slab, 4 inches thick, is 33.3 cubic feet. With 10% waste that is 36.7 cubic feet, or <strong>1.36 cubic yards</strong>, or 62 bags of 80 lb mix. That many bags weighs nearly 5,000 pounds and means a lot of mixing by hand, so for slabs this size many people compare a ready-mix delivery, including any short-load fee, against the bag price before deciding.</p>

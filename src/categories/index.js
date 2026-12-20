@@ -110,6 +110,7 @@ export const categories = [
 <tr><td>Add up a week of clock-in and clock-out times</td><td><a href="/time-card-calculator">Time card calculator</a></td><td>Total hours, h:mm and decimal</td></tr>
 <tr><td>Check overtime for a 40+ hour week</td><td><a href="/time-card-calculator">Time card calculator</a></td><td>Regular, overtime and double-time split</td></tr>
 <tr><td>Estimate gross pay before deductions</td><td><a href="/time-card-calculator">Time card calculator</a> with hourly wage</td><td>Regular pay, overtime pay, total</td></tr>
+<tr><td>Work out PTO per paycheck and what unused hours are worth</td><td><a href="/pto-calculator">PTO calculator</a></td><td>Accrual per pay period and per hour, balance with a cap, payout value</td></tr>
 <tr><td>Keep a record for payroll</td><td>Print or CSV export</td><td>Printable time card, spreadsheet file</td></tr>
 <tr><td>See take-home pay after taxes</td><td><a href="/paycheck-calculator">Paycheck calculator</a></td><td>Net pay after federal, FICA and state tax</td></tr>
 <tr><td>Take-home pay in a specific state</td><td>State paycheck calculators: <a href="/paycheck-calculator/alabama">Alabama</a>, <a href="/paycheck-calculator/florida">Florida</a>, <a href="/paycheck-calculator/georgia">Georgia</a>, <a href="/paycheck-calculator/illinois">Illinois</a>, <a href="/paycheck-calculator/massachusetts">Massachusetts</a>, <a href="/paycheck-calculator/michigan">Michigan</a>, <a href="/paycheck-calculator/new-jersey">New Jersey</a>, <a href="/paycheck-calculator/ohio">Ohio</a>, <a href="/paycheck-calculator/pennsylvania">Pennsylvania</a>, <a href="/paycheck-calculator/texas">Texas</a>, <a href="/paycheck-calculator/utah">Utah</a>, <a href="/paycheck-calculator/virginia">Virginia</a>, <a href="/paycheck-calculator/washington">Washington</a></td><td>State withholding with official formulas</td></tr>
@@ -310,6 +311,8 @@ where i = annual rate ÷ 12 and n = number of monthly payments</div>
 <tr><td>My rate is in mills. What does that mean?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, mills mode</td><td>Automatic mills-to-percent conversion</td></tr>
 <tr><td>How much will the overtime deduction save me?</td><td><a href="/no-tax-on-overtime-calculator">No tax on overtime calculator</a></td><td>Qualified overtime, deduction after the cap and phase-out, tax saved</td></tr>
 <tr><td>Is my tax high or low?</td><td><a href="/property-tax-calculator">Property tax calculator</a>, comparison</td><td>Your effective rate vs. the US average</td></tr>
+<tr><td>How much sales tax will I pay in Texas?</td><td><a href="/texas-sales-tax-calculator">Texas sales tax calculator</a></td><td>State and local tax, total, or the price before tax</td></tr>
+<tr><td>How much VA disability back pay am I owed?</td><td><a href="/va-back-pay-calculator">VA back pay calculator</a></td><td>Months owed at VA’s rate for each year, with dependents</td></tr>
 <tr><td>Is a muni bond or Treasury better than a taxable bond for me?</td><td><a href="/tax-equivalent-yield-calculator">Tax-equivalent yield calculator</a></td><td>The taxable yield needed to match it after tax</td></tr>
 </tbody></table></div>
 
@@ -498,6 +501,10 @@ Board feet  = thickness (in) × width (in) × length (ft) ÷ 12</div>
 <p>The <a href="/tank-volume-calculator">tank volume calculator</a> finds the gallons in vertical, horizontal, rectangular and capsule tanks, including how much is left in a partly filled horizontal tank, where the depth on a dipstick is not proportional to the volume.</p>
 <h3>Wire size and voltage drop</h3>
 <p>The <a href="/wire-gauge-calculator">wire gauge calculator</a> finds the smallest copper or aluminum conductor that keeps voltage drop within your limit on a long run. It is one of two checks: the wire must also meet the electrical code's ampacity rules.</p>
+<h3>Rafters</h3>
+<p>The <a href="/rafter-calculator">rafter calculator</a> turns a building span and roof pitch into common rafter length, deducting half the ridge board and adding the overhang tail. Pair it with the <a href="/roof-pitch-calculator">roof pitch calculator</a> if you only know rise and run.</p>
+<h3>Rebar</h3>
+<p>The <a href="/rebar-calculator">rebar calculator</a> counts reinforcing bars for a slab grid at your spacing and edge cover, then converts the total to 20-foot sticks and pounds using ASTM A615 bar weights.</p>
 
 <h2>Measuring tips</h2>
 <p>Measure in feet for length and width and in inches for depth, and write each number down as you go. Break odd shapes into rectangles and circles and add them up. For a bed or path with uneven depth, measure the depth in several places and use the average. Round measurements up slightly rather than down: a few extra inches on a large area costs little, while a shortfall means a second delivery charge.</p>
@@ -600,6 +607,9 @@ Melt value     = troy ounces × spot price per troy ounce</div>
 <p>Counterfeit bars and coins exist, and purity stamps can be wrong. Buy from established dealers, keep receipts and assay cards, and have valuable items tested before selling or buying privately. Physical metal also has to be stored and insured somewhere safe, which is a real cost that paper investments do not carry. Factor it in when you compare holding metal with other ways of saving.</p>
 <h2>Bonds and taxes: tax-equivalent yield</h2>
 <p>Municipal bonds and US Treasuries pay interest that is partly exempt from tax, so their headline yields are not directly comparable with CDs, corporate bonds or savings accounts. The <strong>tax-equivalent yield</strong> converts a tax-advantaged yield into the fully taxable yield that would leave you with the same income after tax. Our tax-equivalent yield calculator, which sits in our tax section, handles in-state and out-of-state municipal bonds, Treasuries' state-tax exemption and the 3.8% net investment income tax. It is the right tool when you are choosing between a muni fund and a high-yield savings account.</p>
+
+<h2>Dividend ETFs and reinvestment</h2>
+<p>Dividend funds pay out part of their return as cash, usually every quarter. Reinvesting those payments buys more shares, which pay dividends of their own, so income grows faster than the dividend rate alone. The <a href="/schd-dividend-calculator">SCHD dividend calculator</a> projects this for the Schwab U.S. Dividend Equity ETF using the price, yield and growth assumptions you enter, with or without reinvestment.</p>
 
 <h2>Comparing investments fairly</h2>
 <p>Most mistakes in comparing investments come from comparing unlike things. A few habits help:</p>
