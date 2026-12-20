@@ -13,7 +13,7 @@ export default {
   blurb: 'An eleven minute countdown with alarm for a daily brisk walk, short tasks, quizzes and kitchen jobs.',
   reviewCycle: 'stable',
   published: '2026-12-18',
-  updated: '2026-12-18',
+  updated: '2026-12-21',
   layout: 'wide',
   title: '11 Minute Timer: Free Countdown for an 11 Minute Walk',
   description: 'Free 11 minute timer with alarm. Time the daily 11 minute brisk walk from the Cambridge study, a quick task or a class activity. Full screen, no sign-up.',
@@ -39,7 +39,7 @@ export default {
 <ul>
 <li><strong>Walk out for five and a half minutes, then turn back.</strong> When the display passes 5:30, head home and the alarm will ring close to your door.</li>
 <li><strong>Keep the pace up.</strong> Moderate intensity means walking with purpose, faster than a stroll; a common rule of thumb is that you can still talk but would struggle to sing.</li>
-<li><strong>Every day adds up.</strong> Seven walks of 11 minutes make 77 minutes, just over the 75-minute weekly total in the study.</li>
+<li><strong>Every day adds up.</strong> Seven of these walks make 77 minutes, just over the 75-minute weekly total in the study.</li>
 </ul>
 <p>This is a summary of published research, not personal medical advice. If you have a health condition, ask your doctor what kind of activity suits you.</p>
 
@@ -47,7 +47,7 @@ export default {
 <p>Eleven minutes is a useful odd length for teachers, because it is short enough for a quiz or a quick-write and different enough from ten that students notice the change. At home it suits a fast clean-up before guests arrive, a stretch after sitting at a desk, or a short tutoring problem set. In the kitchen it covers jobs like simmering a sauce or resting meat, but always follow the time on your recipe or packet. If you need a bit more time, the <strong>+1 min</strong> button extends the countdown without starting over.</p>
 
 <h2>11 minutes converted</h2>
-<div class="table-scroll"><table><thead><tr><th>11 minutes equals</th><th class="num">Value</th></tr></thead><tbody>
+<div class="table-scroll"><table><thead><tr><th>Eleven minutes equals</th><th class="num">Value</th></tr></thead><tbody>
 <tr><td>Seconds</td><td class="num">660</td></tr>
 <tr><td>Hours (decimal)</td><td class="num">0.1833</td></tr>
 <tr><td>Share of an hour</td><td class="num">18.3%</td></tr>
@@ -57,13 +57,13 @@ export default {
 </tbody></table></div>
 
 <h2>Set a timer for 11 minutes on any device</h2>
-<p>For a walk, open the page on your phone before you leave, turn the volume up and press Start; the screen-awake feature means you can glance at the time left without unlocking. Silent mode can mute web sounds on some phones, so the vibrating and flashing alarm is a useful backup. On a classroom projector, press F for full screen. The countdown runs from the device clock, so it stays accurate even if you switch to another app or tab for a moment. If you are tracking time for work, 11 minutes is 0.18 of an hour; the <a href="/time-card-calculator">time card calculator</a> totals several entries.</p>
+<p>For a walk, open the page on your phone before you leave, turn the volume up and press Start; the screen-awake feature means you can glance at the time left without unlocking. Silent mode can mute web sounds on some phones, so the vibrating and flashing alarm is a useful backup. On a classroom projector, press F for full screen. The countdown runs from the device clock, so it stays accurate even if you switch to another app or tab for a moment. If you are tracking time for work, eleven minutes is 0.18 of an hour; the <a href="/time-card-calculator">time card calculator</a> totals several entries.</p>
 <p>Neighbouring lengths: the <a href="/timers/9-minute-timer">9 minute timer</a> and the <a href="/timers/12-minute-timer">12 minute timer</a>, or see every option on the <a href="/timers">online timers</a> page.</p>`,
   faqs: [
     { q: 'How do I set an 11 minute timer?', a: 'Press Start or the space bar. The timer counts down from 11:00 and plays an alarm at zero.' },
     { q: 'Is 11 minutes of walking a day enough?', a: 'A 2023 University of Cambridge review in the British Journal of Sports Medicine found 11 minutes a day (75 minutes a week) of moderate activity such as brisk walking was linked to a 23% lower risk of early death. More activity brings further benefit, and it is not a substitute for medical advice.' },
-    { q: 'How many seconds are in 11 minutes?', a: '660 seconds. As a decimal, 11 minutes is 0.1833 of an hour.' },
-    { q: 'What is half of 11 minutes?', a: '5 minutes 30 seconds, a handy turn-around point if you walk out and back.' },
+    { q: 'How many seconds are in 11 minutes?', a: '660 seconds. As a decimal, that is 0.1833 of an hour.' },
+    { q: 'What is half of 11 minutes?', a: 'Five and a half minutes (5:30), a handy turn-around point if you walk out and back.' },
     { q: 'Will the alarm work if my screen turns off?', a: 'The timer asks supported browsers to keep the screen on while it runs. If the phone locks or the tab closes, sound may not play, so keep the page open.' },
   ],
   sources: [
