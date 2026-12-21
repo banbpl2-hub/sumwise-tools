@@ -170,7 +170,15 @@ export const categories = [
 <li><a href="/sat-score-calculator">SAT score calculator</a>: adds section scores, checks College Board benchmarks and gives a clearly labelled estimate from correct answers.</li>
 <li><a href="/act-score-calculator">ACT score calculator</a>: works out the ACT Composite and STEM score from section scores.</li>
 <li><a href="/gpa-calculator-high-school">High school GPA calculator</a>: weighted and unweighted GPA, with honors and AP/IB bonuses.</li>
+<li><a href="/uf-gpa-calculator">UF GPA calculator</a>: estimates the core, weighted GPA the University of Florida recalculates for applicants, and works out a UF college GPA on its plus/minus scale.</li>
 <li><a href="/parallel-resistor-calculator">Parallel resistor calculator</a>: equivalent resistance, branch currents and power for physics and electronics homework, checked against an OpenStax textbook example.</li>
+</ul>
+
+<h2>Math and statistics homework</h2>
+<p>Two calculators help with the algebra and statistics that come up in high school and college courses. Both show their working, so they are useful for checking an answer, not only for getting one.</p>
+<ul>
+<li><a href="/radical-calculator">Radical calculator</a>: simplifies square roots, cube roots and higher roots to simplest radical form by prime factorisation, with each step and the decimal value.</li>
+<li><a href="/standard-error-calculator">Standard error calculator</a>: the standard error of a mean from raw data or from a standard deviation and sample size, or of a proportion, with the formula and a confidence interval.</li>
 </ul>
 
 <h2>A smarter SAT prep routine</h2>
@@ -680,6 +688,9 @@ Average depth = (shallow end + deep end) ÷ 2</div>
 <p>A simple log makes household math easier next time. For a pool, note the volume once you have measured it, and record each test result and chemical addition with the date. Patterns such as salt slowly dropping after heavy rain or pH rising after refills become obvious, and you dose less by guesswork. For a rental, keep the lease, every receipt and photos of the unit at move-in and move-out. If a question comes up later about a prorated charge or a deposit deduction, the paperwork settles it quickly.</p>
 <h2>Cars: wheel offset</h2>
 <p>New wheels change more than looks. A different width or offset moves the wheel in toward the suspension or out toward the fender, and a few millimeters can decide whether it rubs. The <a href="/wheel-offset-calculator">wheel offset calculator</a> compares your current wheel with the one you are considering, converts offset in millimeters to backspacing in inches, and shows how far each edge moves. Confirm fitment for your exact vehicle with the wheel retailer before you buy.</p>
+
+<h2>Lighting: recessed light layouts</h2>
+<p>Recessed lights are hard to move once the holes are cut, so the layout is worth planning on paper. The <a href="/recessed-lighting-calculator">recessed lighting calculator</a> spaces lights using the common ceiling-height ÷ 2 rule, shows how far the outer row sits from the walls, and checks the total lumens against recommended footcandle ranges for each type of room, so you can see whether to choose brighter fixtures, dimmer ones or a different count.</p>
 
 <h2>Related calculators</h2>
 <p>Planning a project around the house? The construction section covers cubic yards of mulch or soil, gravel and stone for paths and bases, concrete slabs, roof pitch and lumber in board feet. Our property tax calculator estimates the tax on a home from its assessed value and your local rate.</p>

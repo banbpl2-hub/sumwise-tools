@@ -743,6 +743,22 @@
   },
   {
     "type": "tool",
+    "name": "Radical Calculator",
+    "url": "/radical-calculator",
+    "category": "Education and Test Score Calculators",
+    "primaryKeyword": "radical calculator",
+    "secondaryKeywords": "simplify radicals calculator; simplest radical form calculator; square root simplifier; simplify square roots; cube root simplifier",
+    "country": "US · UK · CA · AU",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "review": "stable",
+    "words": 679,
+    "title": "Radical Calculator: Simplify Square and Nth Roots",
+    "description": "Free radical calculator. Simplify square roots, cube roots and nth roots to simplest radical form, with step-by-step prime factoring and the decimal value."
+  },
+  {
+    "type": "tool",
     "name": "Rafter Calculator",
     "url": "/rafter-calculator",
     "category": "Construction and Landscaping Calculators",
@@ -772,6 +788,22 @@
     "words": 657,
     "title": "Rebar Calculator: Reinforcement Steel for a Slab",
     "description": "Free rebar calculator. Count reinforcement steel for a concrete slab grid: bars each way, linear feet, sticks to buy and weight for #3 to #8 rebar."
+  },
+  {
+    "type": "tool",
+    "name": "Recessed Lighting Calculator",
+    "url": "/recessed-lighting-calculator",
+    "category": "Home, Pool and Car Calculators",
+    "primaryKeyword": "recessed lighting calculator",
+    "secondaryKeywords": "how many recessed lights do i need; recessed lighting spacing calculator; recessed lighting layout calculator; can light spacing; how far apart should recessed lights be",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "review": "stable",
+    "words": 836,
+    "title": "Recessed Lighting Calculator: How Many Lights and Spacing",
+    "description": "Free recessed lighting calculator. Find how many can lights a room needs, the spacing between them and from the walls, and the lumens to aim for by room type."
   },
   {
     "type": "tool",
@@ -868,6 +900,22 @@
     "words": 717,
     "title": "Sobriety Calculator: How Long Have I Been Sober?",
     "description": "Free sobriety calculator. Count your sober time in days, weeks, months and years, see your next milestone date, and add up the money you have saved."
+  },
+  {
+    "type": "tool",
+    "name": "Standard Error Calculator",
+    "url": "/standard-error-calculator",
+    "category": "Education and Test Score Calculators",
+    "primaryKeyword": "standard error calculator",
+    "secondaryKeywords": "standard error of the mean calculator; sem calculator; standard error formula; standard error of proportion calculator; how to calculate standard error",
+    "country": "US · UK · CA · AU",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "review": "stable",
+    "words": 716,
+    "title": "Standard Error Calculator: Mean and Proportion",
+    "description": "Free standard error calculator. Find the standard error of the mean from raw data or from SD and n, or of a proportion, with formulas and a confidence interval."
   },
   {
     "type": "tool",
@@ -1255,6 +1303,22 @@
   },
   {
     "type": "tool",
+    "name": "UF GPA Calculator",
+    "url": "/uf-gpa-calculator",
+    "category": "Education and Test Score Calculators",
+    "primaryKeyword": "uf gpa calculator",
+    "secondaryKeywords": "university of florida gpa calculator; uf weighted gpa calculator; uf recalculated gpa; uf core gpa; uf gpa scale",
+    "country": "US",
+    "status": "built – awaiting deploy",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "review": "annual",
+    "words": 793,
+    "title": "UF GPA Calculator: Recalculated Core GPA and UF Scale",
+    "description": "Free UF GPA calculator. Estimate the core weighted GPA UF Admissions uses for applicants, or calculate a University of Florida GPA on its plus/minus grade scale."
+  },
+  {
+    "type": "tool",
     "name": "VA Back Pay Calculator",
     "url": "/va-back-pay-calculator",
     "category": "Tax Calculators",
@@ -1349,7 +1413,7 @@
     "primaryKeyword": "education calculators",
     "country": "",
     "status": "built – awaiting deploy",
-    "words": 1143,
+    "words": 1262,
     "title": "Education and Test Score Calculators: SAT Scores and More",
     "description": "Free education calculators: total and understand SAT section scores, check College Board benchmarks and estimate practice-test results honestly."
   },
@@ -1445,7 +1509,7 @@
     "primaryKeyword": "home calculators",
     "country": "",
     "status": "built – awaiting deploy",
-    "words": 1106,
+    "words": 1180,
     "title": "Home Calculators: Pool, Rent and Wheel Offset",
     "description": "Free home calculators with formulas shown: pool volume and salt, prorated rent for a partial month, and wheel offset and backspacing for new car wheels."
   },
