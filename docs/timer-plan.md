@@ -54,6 +54,8 @@ Status: `todo` → `built YYYY-MM-DD` (built rows move to the Built table). Chec
 
 **Status 2026-12-21:** still blocked. Semrush returned "no API units" and OpenSEO had 2 credits (a check of the 8 use-case candidates needs about 17). No page was built; the run only trimmed keyword repetition on the 11 and 35 minute timers (both now under 3%).
 
+**Status 2026-12-22:** still blocked. Semrush returned "no API units"; OpenSEO had 2 credits (one keyword check needs about 16). No page was built. The build showed no keyword-repetition WARN lines, so no older pages needed fixing.
+
 After the queue is empty (owner decision, 2026-12-19): **no more plain "N minute" lengths** without a specific
 real-world use (no 16–18, 21–24 or 55 minute pages). Build USE-CASE timers only: tools that do something a plain
 countdown does not (classroom timer with a big display, interval/tabata/workout timer with rounds, egg timer with
