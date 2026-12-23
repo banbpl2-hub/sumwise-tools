@@ -184,6 +184,9 @@ for (const p of pages) {
 <div><h3>Real sources</h3><p class="muted">Rules come from the Department of Labor, College Board, the SEC and similar official sources, linked on every page.</p></div>
 <div><h3>Honest estimates</h3><p class="muted">Where official data does not exist, we say so. We never fill gaps with made-up rates or conversion tables.</p></div>
 </div></section>
+<section class="section" aria-label="Featured on" style="text-align:center"><p class="small muted" style="margin-bottom:8px">Featured on</p>
+<a href="https://fazier.com/launches/www.tallyandtick.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&amp;theme=light" width="250" alt="Fazier badge" loading="lazy"></a>
+</section>
 </div>`;
   const schema = [
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': config.url + '/#website', name: config.name, url: config.url + '/',
