@@ -216,7 +216,8 @@
   {
     "type": "tool",
     "name": "Dog Pregnancy Calculator",
-    "url": "/dog-pregnancy-calculator",
+    "url": null,
+    "noindexUrl": "/dog-pregnancy-calculator",
     "category": "Health and Fitness Calculators",
     "primaryKeyword": "dog pregnancy calculator",
     "secondaryKeywords": "dog due date calculator; dog gestation calculator; whelping calculator; how long are dogs pregnant; puppy due date calculator",
@@ -248,7 +249,8 @@
   {
     "type": "tool",
     "name": "FFMI Calculator",
-    "url": "/ffmi-calculator",
+    "url": null,
+    "noindexUrl": "/ffmi-calculator",
     "category": "Health and Fitness Calculators",
     "primaryKeyword": "ffmi calculator",
     "secondaryKeywords": "fat free mass index calculator; ffmi formula; normalized ffmi; fat-free mass index",
@@ -296,7 +298,8 @@
   {
     "type": "tool",
     "name": "Implantation Calculator",
-    "url": "/implantation-calculator",
+    "url": null,
+    "noindexUrl": "/implantation-calculator",
     "category": "Health and Fitness Calculators",
     "primaryKeyword": "implantation calculator",
     "secondaryKeywords": "calculate my implantation; implantation date calculator; when does implantation occur; days past ovulation implantation; implantation window",
@@ -312,7 +315,8 @@
   {
     "type": "tool",
     "name": "AI Lead Score Calculator",
-    "url": "/lead-score-calculator",
+    "url": null,
+    "noindexUrl": "/lead-score-calculator",
     "category": "Marketing Calculators",
     "primaryKeyword": "ai lead score calculator",
     "secondaryKeywords": "lead score calculator; lead scoring calculator; lead scoring model; how to calculate lead score; lead scoring template",
@@ -888,7 +892,8 @@
   {
     "type": "tool",
     "name": "Sobriety Calculator",
-    "url": "/sobriety-calculator",
+    "url": null,
+    "noindexUrl": "/sobriety-calculator",
     "category": "Health and Fitness Calculators",
     "primaryKeyword": "sobriety calculator",
     "secondaryKeywords": "sober calculator; how long have i been sober; sobriety counter; sober days calculator; sobriety date calculator",
@@ -984,7 +989,8 @@
   {
     "type": "tool",
     "name": "11 Minute Timer",
-    "url": "/timers/11-minute-timer",
+    "url": null,
+    "noindexUrl": "/timers/11-minute-timer",
     "category": "Online Timers",
     "primaryKeyword": "11 minute timer",
     "secondaryKeywords": "11 minutes timer; eleven minute timer; eleven minutes timer; timer 11 minutes; timer 11 minute; timer for 11 minutes; set a timer for 11 minutes; 11 min timer; 11 minute countdown",
@@ -1048,7 +1054,8 @@
   {
     "type": "tool",
     "name": "19 Minute Timer",
-    "url": "/timers/19-minute-timer",
+    "url": null,
+    "noindexUrl": "/timers/19-minute-timer",
     "category": "Online Timers",
     "primaryKeyword": "19 minute timer",
     "secondaryKeywords": "19 minutes timer; nineteen minute timer; nineteen minutes timer; timer 19 minutes; timer 19 minute; timer for 19 minutes; set a timer for 19 minutes; 19 min timer; 19 minute countdown",
@@ -1112,7 +1119,8 @@
   {
     "type": "tool",
     "name": "3 Hour Timer",
-    "url": "/timers/3-hour-timer",
+    "url": null,
+    "noindexUrl": "/timers/3-hour-timer",
     "category": "Online Timers",
     "primaryKeyword": "3 hour timer",
     "secondaryKeywords": "3 hours timer; three hour timer; three hours timer; timer 3 hours; timer 3 hour; timer for 3 hours; set a timer for 3 hours; 3 hr timer; 3 hour countdown; 180 minute timer; timer 180 minutes",
@@ -1224,7 +1232,8 @@
   {
     "type": "tool",
     "name": "6 Minute Timer",
-    "url": "/timers/6-minute-timer",
+    "url": null,
+    "noindexUrl": "/timers/6-minute-timer",
     "category": "Online Timers",
     "primaryKeyword": "6 minute timer",
     "secondaryKeywords": "6 minutes timer; 6-minute timer; six minute timer; six minutes timer; timer 6 minutes; timer 6 minute; timer for 6 minutes; time 6 minutes; time for 6 minutes; set a timer for 6 minutes; set timer 6 minutes; 6 min timer; 6 minute countdown",
@@ -1352,7 +1361,8 @@
   {
     "type": "tool",
     "name": "Wheel Offset Calculator",
-    "url": "/wheel-offset-calculator",
+    "url": null,
+    "noindexUrl": "/wheel-offset-calculator",
     "category": "Home, Pool and Car Calculators",
     "primaryKeyword": "wheel offset calculator",
     "secondaryKeywords": "backspacing calculator; wheel backspacing calculator; offset to backspacing; wheel fitment calculator",
