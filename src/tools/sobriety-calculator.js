@@ -1,4 +1,6 @@
 export default {
+  // 2026-12-28: hidden from Google (noindex, out of sitemap) during the indexing recovery; page stays live.
+  noindex: true,
   slug: 'sobriety-calculator',
   name: 'Sobriety Calculator',
   category: 'health-calculators',

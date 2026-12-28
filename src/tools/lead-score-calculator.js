@@ -3,6 +3,8 @@ const rule = (group, label, points, met) => `<div class="row2" data-rule="${grou
       <div class="affix post" style="max-width:150px"><input type="number" inputmode="numeric" step="1" value="${points}" aria-label="Points for: ${label}"><span class="suf">pts</span></div></div>`;
 
 export default {
+  // 2026-12-28: hidden from Google (noindex, out of sitemap) during the indexing recovery; page stays live.
+  noindex: true,
   slug: 'lead-score-calculator',
   name: 'AI Lead Score Calculator',
   category: 'marketing-calculators',

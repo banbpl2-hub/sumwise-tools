@@ -1,6 +1,8 @@
 import { timerWidget } from '../timer/widget.js';
 
 export default {
+  // 2026-12-28: hidden from Google (noindex, out of sitemap) during the indexing recovery; page stays live.
+  noindex: true,
   slug: 'timers/3-hour-timer',
   name: '3 Hour Timer',
   category: 'timers',

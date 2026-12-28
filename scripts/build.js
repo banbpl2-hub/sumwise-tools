@@ -115,7 +115,7 @@ ${sources}
     publisher: { '@type': 'Organization', '@id': ORG_ID, name: config.name, url: config.url + '/' },
   }];
   if (t.faqs?.length) schema.push(faqSchema(t.faqs));
-  out(path, page({ title: t.title, description: t.description, path, crumbs, body, schema, scripts: [t.script] }));
+  out(path, page({ title: t.title, description: t.description, path, crumbs, body, schema, scripts: [t.script], noindex: !!t.noindex }));
   const wc = words(t.content) + words(faqHtml(t.faqs));
   if (wc < 500) errors.push(`${t.slug}: only ${wc} words of content (min 500)`);
   { // KEYWORD STUFFING GUARD (Semrush audit 2026-12-18): the head term of the primary keyword, e.g. "15 minute" in
@@ -133,7 +133,7 @@ ${sources}
     if ((t.sources || []).length < 2) errors.push(`${t.slug}: needs at least 2 official sources`);
     if ((t.faqs || []).length < 4) errors.push(`${t.slug}: needs at least 4 FAQs`);
   }
-  registry.push({ type: 'tool', name: t.name, url: path, category: cat.name, primaryKeyword: t.primaryKeyword, secondaryKeywords: t.secondaryKeywords.join('; '),
+  registry.push({ type: 'tool', name: t.name, url: t.noindex ? null : path, noindexUrl: t.noindex ? path : undefined, category: cat.name, primaryKeyword: t.primaryKeyword, secondaryKeywords: t.secondaryKeywords.join('; '),
     country: t.country, status: 'built – awaiting deploy', published: t.published, updated: t.updated, review: t.reviewCycle, words: wc, title: t.title, description: t.description });
 }
 
@@ -213,7 +213,7 @@ writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${c
 {
   const line = (t) => `- [${t.name}](${abs('/' + t.slug)}): ${t.description}`;
   const sections = categories.map((c) => {
-    const items = tools.filter((t) => t.category === c.slug);
+    const items = tools.filter((t) => t.category === c.slug && !t.noindex);
     return items.length ? `## ${c.name}\n\n${items.map(line).join('\n')}` : '';
   }).filter(Boolean);
   writeFileSync(join(dist, 'llms.txt'), `# ${config.name}\n\n> Free calculators and online timers for the US, UK, Canada and Australia. Every calculator shows its formula, assumptions and official sources. Results are estimates, not financial, tax or legal advice.\n\n${sections.join('\n\n')}\n\n## Data and studies\n\n- [Take-home pay by state, 2027](${abs('/take-home-pay-by-state-2027')}): 2027 take-home pay after federal, FICA and state withholding for the states we cover, with a CSV download.\n`);
@@ -229,6 +229,6 @@ dup('title'); dup('description');
 for (const r of indexable) if (r.description && (r.description.length < 70 || r.description.length > 170)) warnings.push(`${r.url}: meta description ${r.description.length} chars`);
 
 console.log(`Built ${indexable.length} pages → dist/`);
-for (const r of registry.filter((r) => r.words)) console.log(`  ${r.url.padEnd(28)} ${String(r.words).padStart(5)} words`);
+for (const r of registry.filter((r) => r.words)) console.log(`  ${(r.url || r.noindexUrl + " (noindex)").padEnd(28)} ${String(r.words).padStart(5)} words`);
 warnings.forEach((w) => console.warn('WARN', w));
 if (errors.length) { errors.forEach((e) => console.error('ERROR', e)); process.exit(1); }
